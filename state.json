@@ -2,8 +2,14 @@
   "loop": {
     "objective": "settle every open CycleQ2 theorem obligation, with independent verification; start from the certificates already computed",
     "backlog_repo": "pageman/hodge-cycleq2-research",
-    "last_scan": "2026-12-21T09:54:57Z",
-    "next_task": null,
+    "last_scan": "2026-12-21T09:58:04Z",
+    "next_task": {
+      "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
+      "issue": 3,
+      "action": "prove",
+      "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_monomials_impossible",
+      "selected": "2026-12-21T09:58:04Z"
+    },
     "runs": [],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
     "seeded_from": "hodge_repo/PUBLICATIONS.md and RESULTS_cluster_a.md, read on 21 December 2026"
@@ -30,9 +36,9 @@
     "3f8b747a-4e5a-5ca9-a797-216be9834012": {
       "issue": 3,
       "action": "prove",
-      "status": "open",
-      "attempts": 0,
-      "last_update": null,
+      "status": "in_progress",
+      "attempts": 1,
+      "last_update": "2026-12-21T09:58:04Z",
       "note": "Ten exact certificates, one per degree-three character-zero monomial, each re-derived on 16 December 2026 with the corrected rational elimination and each carrying an explicit separating witness; ranks 2081-2234 with augmented rank one higher in every case. Data: hodge_repo/cq2_denoms_sweep2.out; write-up: CQ2_GLOBAL_CERTIFICATE.md section 1. What remains is packaging the witnesses and filing the card.",
       "readiness": "certificate_verified"
     },

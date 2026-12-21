@@ -1,0 +1,53 @@
+[    0.0s] certificates to check: 10 (J = 0..9)
+[    0.4s] J=0  S = XX4^3   certificate rows 131   columns 2516
+[    0.5s]     model fidelity checked on 80 columns
+[    1.4s]     annihilates all 2516 columns exactly
+[    1.4s]     right-hand side value 12/110591  (certificate file records 3/110591)
+[    1.7s] J=1  S = XX3^1*X4^1*X5^1   certificate rows 97   columns 2516
+[    1.8s]     model fidelity checked on 80 columns
+[    2.7s]     annihilates all 2516 columns exactly
+[    2.7s]     right-hand side value -15925152/276481  (certificate file records -3981288/276481)
+[    3.0s] J=2  S = XX2^1*X3^2   certificate rows 152   columns 2516
+[    3.1s]     model fidelity checked on 80 columns
+[    3.8s]     annihilates all 2516 columns exactly
+[    3.8s]     right-hand side value 166338722303081/423360  (certificate file records 166338722303081/1693440)
+[    4.1s] J=3  S = XX2^3   certificate rows 154   columns 2516
+[    4.2s]     model fidelity checked on 80 columns
+[    5.0s]     annihilates all 2516 columns exactly
+[    5.0s]     right-hand side value 1824772/124415  (certificate file records 456193/124415)
+[    5.3s] J=4  S = XX1^1*X3^1*X4^1   certificate rows 130   columns 2516
+[    5.4s]     model fidelity checked on 80 columns
+[    6.2s]     annihilates all 2516 columns exactly
+[    6.2s]     right-hand side value 995314/5  (certificate file records 497657/10)
+[    6.5s] J=5  S = XX0^1*X4^2   certificate rows 157   columns 2516
+[    6.7s]     model fidelity checked on 80 columns
+[    7.6s]     annihilates all 2516 columns exactly
+[    7.6s]     right-hand side value -55296/7  (certificate file records -13824/7)
+[    7.8s] J=6  S = XX0^1*X3^1*X5^1   certificate rows 190   columns 2516
+[    8.0s]     model fidelity checked on 80 columns
+[    8.9s]     annihilates all 2516 columns exactly
+[    8.9s]     right-hand side value -41018203/532512  (certificate file records -41018203/2130048)
+[    9.1s] J=7  S = XX0^1*X1^1*X3^1   certificate rows 174   columns 2516
+[    9.3s]     model fidelity checked on 80 columns
+[   10.2s]     annihilates all 2516 columns exactly
+[   10.2s]     right-hand side value -165884/5  (certificate file records -41471/5)
+[   10.5s] J=8  S = XX0^2*X4^1   certificate rows 156   columns 2516
+[   10.6s]     model fidelity checked on 80 columns
+[   11.6s]     annihilates all 2516 columns exactly
+[   11.6s]     right-hand side value 8  (certificate file records 2)
+[   11.9s] J=9  S = XX0^3   certificate rows 151   columns 2516
+[   12.0s]     model fidelity checked on 80 columns
+[   12.9s]     annihilates all 2516 columns exactly
+[   12.9s]     right-hand side value 3  (certificate file records 3/4)
+[   12.9s] 
+[   12.9s] SUMMARY: 10/10 monomials certified infeasible over Q
+[   12.9s]    J=0  PASS
+[   12.9s]    J=1  PASS
+[   12.9s]    J=2  PASS
+[   12.9s]    J=3  PASS
+[   12.9s]    J=4  PASS
+[   12.9s]    J=5  PASS
+[   12.9s]    J=6  PASS
+[   12.9s]    J=7  PASS
+[   12.9s]    J=8  PASS
+[   12.9s]    J=9  PASS

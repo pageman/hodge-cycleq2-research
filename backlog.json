@@ -26,7 +26,10 @@
       "url": "https://prove2.me/theorems/88303bcf-a6f3-5a2c-89d3-6452c799b347",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/1",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "5205f8d4d2ff38ba1445c87430005b2e38ef0da68b8f91a1c135cdedd8d980c7"
+      "statement_sha256": "5205f8d4d2ff38ba1445c87430005b2e38ef0da68b8f91a1c135cdedd8d980c7",
+      "readiness": "needs_rederivation",
+      "readiness_rank": 1,
+      "prior_work": "The certificate for the sum of the ten monomials (A of size 12745 x 2516) was computed with the defective elimination and its figures are withdrawn; the instance has not been re-derived, so the claim that the obstruction is not an artefact of monomial denominators is unverified for S0."
     },
     {
       "issue": 2,
@@ -37,7 +40,10 @@
       "url": "https://prove2.me/theorems/cbdcdbc9-3698-53f6-b431-49d4c4342407",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/2",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "555d03d04a9ce38350dd73a827cfdd9c2c62a981c6571766ee3bcb9c6cb03f02"
+      "statement_sha256": "555d03d04a9ce38350dd73a827cfdd9c2c62a981c6571766ee3bcb9c6cb03f02",
+      "readiness": "certificate_ready",
+      "readiness_rank": 0,
+      "prior_work": "Exact full-system certificate for the pole-order-two upgrade S = X2^6: A of size 15424 x 7143 with 224848 nonzero integer entries, rank over F101 equal to the column count 7143, and b outside the image with witness row 7144. Not yet filed on the service. Confirm the figures against the corrected elimination before packaging."
     },
     {
       "issue": 3,
@@ -48,7 +54,10 @@
       "url": "https://prove2.me/theorems/3f8b747a-4e5a-5ca9-a797-216be9834012",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/3",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "4e9fe8eab9a4d17ea0e5e7e7d5964c5babfc07e90606dfad8285e1313c7bcbe9"
+      "statement_sha256": "4e9fe8eab9a4d17ea0e5e7e7d5964c5babfc07e90606dfad8285e1313c7bcbe9",
+      "readiness": "certificate_ready",
+      "readiness_rank": 0,
+      "prior_work": "Ten exact certificates, one per degree-three character-zero monomial, each re-derived on 16 December 2026 with the corrected rational elimination and each carrying an explicit separating witness; ranks 2081-2234 with augmented rank one higher in every case. Data: hodge_repo/cq2_denoms_sweep2.out; write-up: CQ2_GLOBAL_CERTIFICATE.md section 1. What remains is packaging the witnesses and filing the card."
     },
     {
       "issue": 4,
@@ -59,7 +68,10 @@
       "url": "https://prove2.me/theorems/2d117452-dcc3-5f8e-80d1-7957fa27e6cb",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/4",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "80b5e3f699aa74b9976d52e6c4e3178f3ef9334e4ea97a0e33c390e9d1ed0632"
+      "statement_sha256": "80b5e3f699aa74b9976d52e6c4e3178f3ef9334e4ea97a0e33c390e9d1ed0632",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 5,
@@ -70,7 +82,10 @@
       "url": "https://prove2.me/theorems/1cec39f4-325a-5a78-8734-814eae25602e",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/5",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "d960565bfbb9437a5b99fc14ad7bc2f49552429f392b4d26f3f270bb0f8b9cf0"
+      "statement_sha256": "d960565bfbb9437a5b99fc14ad7bc2f49552429f392b4d26f3f270bb0f8b9cf0",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 6,
@@ -81,7 +96,10 @@
       "url": "https://prove2.me/theorems/d6ea2bae-7c19-5545-a2fb-c136b8ce13df",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/6",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "b30b0e315a371c686c5e4d2bdde82ef1d9558977d49c79b1bf44d4b5457879c9"
+      "statement_sha256": "b30b0e315a371c686c5e4d2bdde82ef1d9558977d49c79b1bf44d4b5457879c9",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 7,
@@ -92,7 +110,10 @@
       "url": "https://prove2.me/theorems/ddf26d01-c628-5b76-a06d-24d85e834bf3",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/7",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "d1a46a49ed00cc7acfa0274c3ca8c6d7d52df1e2ec436275bc376e1a61d0ad91"
+      "statement_sha256": "d1a46a49ed00cc7acfa0274c3ca8c6d7d52df1e2ec436275bc376e1a61d0ad91",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 8,
@@ -103,7 +124,10 @@
       "url": "https://prove2.me/theorems/ead9e89c-8b71-45cc-80de-348bc740af4d",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/8",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "b970bff79c0dff85b90c3c35f4bd2acbeff51553184907278009dbc4c27772fd"
+      "statement_sha256": "b970bff79c0dff85b90c3c35f4bd2acbeff51553184907278009dbc4c27772fd",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 9,
@@ -114,7 +138,10 @@
       "url": "https://prove2.me/theorems/75f1477a-2df3-4a0d-bd43-85d9e80c9fd2",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/9",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "cef5894eb20c0400de963f6fbb6b2b9f9b77780c27353a155de18ccd8a3d692b"
+      "statement_sha256": "cef5894eb20c0400de963f6fbb6b2b9f9b77780c27353a155de18ccd8a3d692b",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 10,
@@ -125,7 +152,10 @@
       "url": "https://prove2.me/theorems/b05510bf-69e8-48d8-865e-765723de92d3",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/10",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "0d0da55b334d1457b580749aea4e0cb3b17ea37071955a84c597937b82947851"
+      "statement_sha256": "0d0da55b334d1457b580749aea4e0cb3b17ea37071955a84c597937b82947851",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 11,
@@ -136,7 +166,10 @@
       "url": "https://prove2.me/theorems/0582016f-408c-4e7a-90fd-8ea1ed63a4a8",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/11",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "11816a9d7729f2ad5d033a57af8eb0e57bbcc202aaef0be595501cf535761bf5"
+      "statement_sha256": "11816a9d7729f2ad5d033a57af8eb0e57bbcc202aaef0be595501cf535761bf5",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 12,
@@ -147,7 +180,10 @@
       "url": "https://prove2.me/theorems/cd0e702e-90b6-4690-b91e-916b938e42ba",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/12",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "4e591977cf5d939645af1acadf1c66eb454a34dd988cf9abeef8fc768db828a4"
+      "statement_sha256": "4e591977cf5d939645af1acadf1c66eb454a34dd988cf9abeef8fc768db828a4",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 13,
@@ -158,7 +194,10 @@
       "url": "https://prove2.me/theorems/7b27688f-7333-4ba0-bdb7-5018424f042a",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/13",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "ffd610053484ea129da9418183bd6d0ee681de6a86858d67d17963b1d80bcba6"
+      "statement_sha256": "ffd610053484ea129da9418183bd6d0ee681de6a86858d67d17963b1d80bcba6",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 14,
@@ -169,7 +208,10 @@
       "url": "https://prove2.me/theorems/221e8d25-8ee6-41e1-bdb1-778ad8bba90b",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/14",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "2bed8ba08f30e689a2c2b7f6ba34cd9ee74e50258a86e75d4879db13a4f6515b"
+      "statement_sha256": "2bed8ba08f30e689a2c2b7f6ba34cd9ee74e50258a86e75d4879db13a4f6515b",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 15,
@@ -180,7 +222,10 @@
       "url": "https://prove2.me/theorems/4398e664-eecd-4664-8d8b-40e86cf90547",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/15",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "f315c09700e1df7d0012bb956b15f4a0baebf192373e3c3a775ced8629099c76"
+      "statement_sha256": "f315c09700e1df7d0012bb956b15f4a0baebf192373e3c3a775ced8629099c76",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 16,
@@ -191,7 +236,10 @@
       "url": "https://prove2.me/theorems/feca3e76-ea56-4c69-820b-2e7f349acc7c",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/16",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "60b2287c0872401684534bc270652bb9efef8ecabec9a45908509f6bdcd2f662"
+      "statement_sha256": "60b2287c0872401684534bc270652bb9efef8ecabec9a45908509f6bdcd2f662",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 17,
@@ -202,7 +250,10 @@
       "url": "https://prove2.me/theorems/e160c92a-a560-4c02-822f-2583a4b40581",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/17",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "7d5fa3d1d7fc592be1b227ecfe020f056a35b4882d485463ed17a58bf3e1bc00"
+      "statement_sha256": "7d5fa3d1d7fc592be1b227ecfe020f056a35b4882d485463ed17a58bf3e1bc00",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 18,
@@ -213,7 +264,10 @@
       "url": "https://prove2.me/theorems/1c6a9211-fa79-4c82-a030-57040c803b1d",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/18",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "ac09c2e5b441a8a95e343f243e5d26a550f6490d7313c85c3066bf9272d58d45"
+      "statement_sha256": "ac09c2e5b441a8a95e343f243e5d26a550f6490d7313c85c3066bf9272d58d45",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 19,
@@ -224,7 +278,10 @@
       "url": "https://prove2.me/theorems/d92115d2-1e48-404b-91e3-4bdea762dc05",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/19",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "cb2b6da94e9945ee0c93544a05ec3cd9278fb953928ddd780208445c280281d2"
+      "statement_sha256": "cb2b6da94e9945ee0c93544a05ec3cd9278fb953928ddd780208445c280281d2",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 20,
@@ -235,7 +292,10 @@
       "url": "https://prove2.me/theorems/7405ae1e-4da6-44d0-9df9-da4a7b87f553",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/20",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "777047d4caec7fd1f0b79ed15b754e1db030ccead3239f037270497427019818"
+      "statement_sha256": "777047d4caec7fd1f0b79ed15b754e1db030ccead3239f037270497427019818",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 21,
@@ -246,7 +306,10 @@
       "url": "https://prove2.me/theorems/a699465f-226c-481a-a463-dec519829f92",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/21",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "dd0880dfb68313e1e77ea2847a01ed8bd9ace4c2f9dde36f1779b24e1d314eed"
+      "statement_sha256": "dd0880dfb68313e1e77ea2847a01ed8bd9ace4c2f9dde36f1779b24e1d314eed",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 22,
@@ -257,7 +320,10 @@
       "url": "https://prove2.me/theorems/0cdf2da2-2b63-4982-a800-bd09e6c89c46",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/22",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "a1dd1ef23426ac6a6b9593bf1e05beaf0328ccb143d25bc1c676fe4c048c68d9"
+      "statement_sha256": "a1dd1ef23426ac6a6b9593bf1e05beaf0328ccb143d25bc1c676fe4c048c68d9",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 23,
@@ -268,7 +334,10 @@
       "url": "https://prove2.me/theorems/25fa130d-5045-4da3-b123-536fc5c69a4a",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/23",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "5944aa33ba47bb15e02673b3296ebc18b28494d4b594d99fe4b9db7dbb027cfd"
+      "statement_sha256": "5944aa33ba47bb15e02673b3296ebc18b28494d4b594d99fe4b9db7dbb027cfd",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 24,
@@ -279,7 +348,10 @@
       "url": "https://prove2.me/theorems/9d6b8844-bf65-41ca-91c2-d58c37bc0f39",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/24",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "5aff92f8ebd34cb5c25357cef9af9b138927af8b52bbec2ef3c34e62414340fb"
+      "statement_sha256": "5aff92f8ebd34cb5c25357cef9af9b138927af8b52bbec2ef3c34e62414340fb",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     },
     {
       "issue": 25,
@@ -290,7 +362,10 @@
       "url": "https://prove2.me/theorems/e1b484fe-a669-4584-8d96-580dd070803a",
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/25",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "statement_sha256": "65abb2aa021d900e56d2b66c679a1b00fbc956c31c471ea8ef8447d5fcdd54a8"
+      "statement_sha256": "65abb2aa021d900e56d2b66c679a1b00fbc956c31c471ea8ef8447d5fcdd54a8",
+      "readiness": "untouched",
+      "readiness_rank": 2,
+      "prior_work": "No prior pass has started this card."
     }
   ]
 }

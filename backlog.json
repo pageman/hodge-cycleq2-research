@@ -28,7 +28,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "5205f8d4d2ff38ba1445c87430005b2e38ef0da68b8f91a1c135cdedd8d980c7",
       "readiness": "needs_rederivation",
-      "readiness_rank": 1,
+      "readiness_rank": 2,
       "prior_work": "The certificate for the sum of the ten monomials (A of size 12745 x 2516) was computed with the defective elimination and its figures are withdrawn; the instance has not been re-derived, so the claim that the obstruction is not an artefact of monomial denominators is unverified for S0."
     },
     {
@@ -42,7 +42,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "555d03d04a9ce38350dd73a827cfdd9c2c62a981c6571766ee3bcb9c6cb03f02",
       "readiness": "certificate_ready",
-      "readiness_rank": 0,
+      "readiness_rank": 1,
       "prior_work": "Exact full-system certificate for the pole-order-two upgrade S = X2^6: A of size 15424 x 7143 with 224848 nonzero integer entries, rank over F101 equal to the column count 7143, and b outside the image with witness row 7144. Not yet filed on the service. Confirm the figures against the corrected elimination before packaging."
     },
     {
@@ -70,7 +70,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "80b5e3f699aa74b9976d52e6c4e3178f3ef9334e4ea97a0e33c390e9d1ed0632",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -84,7 +84,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "d960565bfbb9437a5b99fc14ad7bc2f49552429f392b4d26f3f270bb0f8b9cf0",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -98,7 +98,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "b30b0e315a371c686c5e4d2bdde82ef1d9558977d49c79b1bf44d4b5457879c9",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -112,7 +112,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "d1a46a49ed00cc7acfa0274c3ca8c6d7d52df1e2ec436275bc376e1a61d0ad91",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -126,7 +126,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "b970bff79c0dff85b90c3c35f4bd2acbeff51553184907278009dbc4c27772fd",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -140,7 +140,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "cef5894eb20c0400de963f6fbb6b2b9f9b77780c27353a155de18ccd8a3d692b",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -154,7 +154,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "0d0da55b334d1457b580749aea4e0cb3b17ea37071955a84c597937b82947851",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -168,7 +168,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "11816a9d7729f2ad5d033a57af8eb0e57bbcc202aaef0be595501cf535761bf5",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -182,7 +182,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "4e591977cf5d939645af1acadf1c66eb454a34dd988cf9abeef8fc768db828a4",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -196,7 +196,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "ffd610053484ea129da9418183bd6d0ee681de6a86858d67d17963b1d80bcba6",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -210,7 +210,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "2bed8ba08f30e689a2c2b7f6ba34cd9ee74e50258a86e75d4879db13a4f6515b",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -224,7 +224,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "f315c09700e1df7d0012bb956b15f4a0baebf192373e3c3a775ced8629099c76",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -238,7 +238,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "60b2287c0872401684534bc270652bb9efef8ecabec9a45908509f6bdcd2f662",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -252,7 +252,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "7d5fa3d1d7fc592be1b227ecfe020f056a35b4882d485463ed17a58bf3e1bc00",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -266,7 +266,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "ac09c2e5b441a8a95e343f243e5d26a550f6490d7313c85c3066bf9272d58d45",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -280,7 +280,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "cb2b6da94e9945ee0c93544a05ec3cd9278fb953928ddd780208445c280281d2",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -294,7 +294,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "777047d4caec7fd1f0b79ed15b754e1db030ccead3239f037270497427019818",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -308,7 +308,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "dd0880dfb68313e1e77ea2847a01ed8bd9ace4c2f9dde36f1779b24e1d314eed",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -322,7 +322,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "a1dd1ef23426ac6a6b9593bf1e05beaf0328ccb143d25bc1c676fe4c048c68d9",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -336,7 +336,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "5944aa33ba47bb15e02673b3296ebc18b28494d4b594d99fe4b9db7dbb027cfd",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -350,7 +350,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "5aff92f8ebd34cb5c25357cef9af9b138927af8b52bbec2ef3c34e62414340fb",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     },
     {
@@ -364,7 +364,7 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "65abb2aa021d900e56d2b66c679a1b00fbc956c31c471ea8ef8447d5fcdd54a8",
       "readiness": "untouched",
-      "readiness_rank": 2,
+      "readiness_rank": 3,
       "prior_work": "No prior pass has started this card."
     }
   ]

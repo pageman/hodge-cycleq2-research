@@ -1,0 +1,21 @@
+[    9.7s]     transcriptions agree on all 2516 columns
+[   16.6s]     certificate annihilates every column; inhomogeneous value 3/110591 (file records 3/110591, model scale 4)
+[   26.2s]     transcriptions agree on all 2516 columns
+[   34.0s]     certificate annihilates every column; inhomogeneous value -3981288/276481 (file records -3981288/276481, model scale 4)
+[   43.3s]     transcriptions agree on all 2516 columns
+[   51.3s]     certificate annihilates every column; inhomogeneous value 166338722303081/1693440 (file records 166338722303081/1693440, model scale 4)
+[   62.0s]     transcriptions agree on all 2516 columns
+[   69.0s]     certificate annihilates every column; inhomogeneous value 456193/124415 (file records 456193/124415, model scale 4)
+[   79.6s]     transcriptions agree on all 2516 columns
+[   87.1s]     certificate annihilates every column; inhomogeneous value 497657/10 (file records 497657/10, model scale 4)
+[   99.1s]     transcriptions agree on all 2516 columns
+[  107.0s]     certificate annihilates every column; inhomogeneous value -13824/7 (file records -13824/7, model scale 4)
+[  112.5s]     transcriptions agree on all 2516 columns
+[  115.4s]     certificate annihilates every column; inhomogeneous value -41018203/2130048 (file records -41018203/2130048, model scale 4)
+[  119.2s]     transcriptions agree on all 2516 columns
+[  122.2s]     certificate annihilates every column; inhomogeneous value -41471/5 (file records -41471/5, model scale 4)
+[  126.0s]     transcriptions agree on all 2516 columns
+[  128.8s]     certificate annihilates every column; inhomogeneous value 2 (file records 2, model scale 4)
+[  132.6s]     transcriptions agree on all 2516 columns
+[  135.4s]     certificate annihilates every column; inhomogeneous value 3/4 (file records 3/4, model scale 4)
+[  135.4s] SUMMARY: 10/10 monomials pass the cross-check

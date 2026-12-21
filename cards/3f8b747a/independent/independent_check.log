@@ -1,0 +1,172 @@
+
+==============================================================================
+INDEPENDENT VERIFICATION -- card 3f8b747a
+==============================================================================
+degree-three character-zero monomials: no numerators exist
+started 2026-12-21 10:31:02 UTC
+checker: independent_check.py (written by the verifier; the author's verify_certificates.py was not read or imported)
+
+==============================================================================
+5.0  Artefacts under test
+==============================================================================
+  shadow_J0.json  sha256=a01fb0578de82319  S_exp=[0, 0, 0, 0, 3, 0]  cert_rows=131  chart_slots=136  f2_slots=31
+  shadow_J1.json  sha256=cb2c1752e4487eda  S_exp=[0, 0, 0, 1, 1, 1]  cert_rows=97  chart_slots=86  f2_slots=24
+  shadow_J2.json  sha256=322dabeffcd50540  S_exp=[0, 0, 1, 2, 0, 0]  cert_rows=152  chart_slots=173  f2_slots=29
+  shadow_J3.json  sha256=95172bc4770455ee  S_exp=[0, 0, 3, 0, 0, 0]  cert_rows=154  chart_slots=171  f2_slots=35
+  shadow_J4.json  sha256=0a593f4cc5240a8e  S_exp=[0, 1, 0, 1, 1, 0]  cert_rows=130  chart_slots=144  f2_slots=29
+  shadow_J5.json  sha256=414447e650365883  S_exp=[1, 0, 0, 0, 2, 0]  cert_rows=157  chart_slots=155  f2_slots=36
+  shadow_J6.json  sha256=bacf6854cdc9b6dd  S_exp=[1, 0, 0, 1, 0, 1]  cert_rows=190  chart_slots=183  f2_slots=42
+  shadow_J7.json  sha256=aa4fef4b72caf10b  S_exp=[1, 1, 0, 1, 0, 0]  cert_rows=174  chart_slots=177  f2_slots=33
+  shadow_J8.json  sha256=90d2c5d0d9f7aed2  S_exp=[2, 0, 0, 0, 1, 0]  cert_rows=156  chart_slots=152  f2_slots=38
+  shadow_J9.json  sha256=d30e0a97323c269e  S_exp=[3, 0, 0, 0, 0, 0]  cert_rows=151  chart_slots=143  f2_slots=41
+  cq2.py                             sha256=95b27718ae72b28c
+  cq2_x2cube_psi_raw.json            sha256=fd9772108abf78e3
+  cq2_x2cube_psi_table.json          sha256=7bdbecf6feaa9777
+  _gen_leanpkg.py                    sha256=f637d3caaae74c15
+  _psi_check.py                      sha256=090547b7136c808b
+
+==============================================================================
+5.1  Transcription directly from the Lean sources
+==============================================================================
+sixthRootWeight (parsed from Def_...CycleQ2Character.lean) : (2, 1, 0, 3, 2, 1)
+F (parsed from Def_HodgeComputerCycleQ2.lean):
+     X[0, 0, 0, 0, 0, 6]   coeff 1
+     X[0, 0, 0, 0, 6, 0]   coeff 1
+     X[0, 0, 0, 6, 0, 0]   coeff 1
+     X[0, 0, 6, 0, 0, 0]   coeff 1
+     X[0, 3, 1, 0, 1, 1]   coeff 1/2
+     X[0, 6, 0, 0, 0, 0]   coeff 1
+     X[1, 0, 3, 1, 0, 1]   coeff 1/2
+     X[3, 1, 0, 1, 1, 0]   coeff 1/2
+     X[6, 0, 0, 0, 0, 0]   coeff 1
+A (parsed)      : [((2, 2, 3, 2, 2, 1), Fraction(1, 1))]
+sparseSource (parsed from Def_...CycleQ2SparseSource.lean):
+     X[1, 2, 6, 3, 2, 2]   coeff 1/2
+     X[6, 2, 3, 2, 2, 1]   coeff -9
+Lean text check: numeratorCharacter = 5 + sixthRootWeight j.succ                : True
+Lean text check: chartDivergence body matches the transcribed formula           : True
+Lean text check: gradedLinear = chartDivergence - F^2*Q, gradedInhomogeneous = -S^2*sparseSource : True
+Lean text check: normal F = pderiv 0 F                                          : True
+deg F = 6 (character 0);  deg A = 12;  deg sparseSource = 16 (character 1)
+normal F = pderiv 0 F = [((0, 0, 3, 1, 0, 1), Fraction(1, 2)), ((2, 1, 0, 1, 1, 0), Fraction(3, 2)), ((5, 0, 0, 0, 0, 0), Fraction(6, 1))]
+
+==============================================================================
+5.2  Cross-check: my Lean transcription  vs  hodge_repo/cq2.py
+==============================================================================
+cq2.py agrees with the Lean transcription (up to its global 4x scaling) on F, sparseSource, the unknown set and sampled columns for all ten J : True
+
+==============================================================================
+5.3  Reducer cross-checks (division by F^2)
+==============================================================================
+red2(F^2 * X^q) == 0 on 429 sampled degree-10 q : True
+red2(p*q) == red2(red2(p)*red2(q)) on 25 random degree-22 pairs (canonical normal form) : True
+red2(p*q) == red2(p)*red2(q) unreduced (the raw product of remainders is itself generally unreduced) : False
+red2 is additive on 25 random degree-22 pairs : True
+
+==============================================================================
+5.4  The ten monomials
+==============================================================================
+degree-3 monomials of character 0: 10
+the ten S_exp are distinct and exhaust the degree-3 character-0 monomials -> OK
+
+==============================================================================
+5.5  Per-monomial certificate verification (EXHAUSTIVE)
+==============================================================================
+chart system columns : W j = X^m for every degree-10 monomial m of character numeratorCharacter j, j = 0..4
+F^2 multiples       : F^2 * X^q for every degree-10 monomial q (3003 of them)
+Q of any other degree gives F^2*Q of degree != 22, on which psi (supported in degree 22) vanishes identically.
+
+  J   S_exp             cols  psi(col)=0   psi(F^2Q)=0   psi(rhs)                 !=0  slots  f2slots  VERDICT
+  note: J=0: 5 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  0   [0, 0, 0, 0, 3, 0]  2516  OK           OK            3/110591              yes   OK     OK       PASS
+       cert rows 131 | chart_slots 136 | f2_slots 31 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=1: 3 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  1   [0, 0, 0, 1, 1, 1]  2516  OK           OK            -3981288/276481       yes   OK     OK       PASS
+       cert rows 97 | chart_slots 86 | f2_slots 24 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=2: 2 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  2   [0, 0, 1, 2, 0, 0]  2516  OK           OK            166338722303081/1693440 yes   OK     OK       PASS
+       cert rows 152 | chart_slots 173 | f2_slots 29 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=3: 3 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  3   [0, 0, 3, 0, 0, 0]  2516  OK           OK            456193/124415         yes   OK     OK       PASS
+       cert rows 154 | chart_slots 171 | f2_slots 35 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=4: 11 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  4   [0, 1, 0, 1, 1, 0]  2516  OK           OK            497657/10             yes   OK     OK       PASS
+       cert rows 130 | chart_slots 144 | f2_slots 29 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=5: 4 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  5   [1, 0, 0, 0, 2, 0]  2516  OK           OK            -13824/7              yes   OK     OK       PASS
+       cert rows 157 | chart_slots 155 | f2_slots 36 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=6: 2 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  6   [1, 0, 0, 1, 0, 1]  2516  OK           OK            -41018203/2130048     yes   OK     OK       PASS
+       cert rows 190 | chart_slots 183 | f2_slots 42 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  note: J=7: 7 chart slots correspond to columns whose table-monomial contributions cancel to zero (legal extra slots, all with total 0)
+  7   [1, 1, 0, 1, 0, 0]  2516  OK           OK            -41471/5              yes   OK     OK       PASS
+       cert rows 174 | chart_slots 177 | f2_slots 33 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  8   [2, 0, 0, 0, 1, 0]  2516  OK           OK            2                     yes   OK     OK       PASS
+       cert rows 156 | chart_slots 152 | f2_slots 38 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+  9   [3, 0, 0, 0, 0, 0]  2516  OK           OK            3/4                   yes   OK     OK       PASS
+       cert rows 151 | chart_slots 143 | f2_slots 41 | columns checked 2516/2516 (exhaustive) | F^2 multiples checked 3003/3003 (exhaustive)
+
+==============================================================================
+5.5b  Adversarial probes
+==============================================================================
+A. degree/character forced on Q:
+   chartDivergence (a column) : degree 22, character [1]
+   F^2 : degree 12, character [0] ; S^2*sparseSource : degree 22, character [1]
+   => F^2 * Q must have degree 22 and character 1, so deg Q = 10 and character(Q) = 1 (F^2 has degree 12, character 0)
+B. teeth of the certificate (perturb one weight, expect breakage):
+   J=0 : perturbing the weight of [1, 3, 1, 1, 7, 9] by 1/1000 breaks the annihilation on 2 of 2516 columns and 3 of 3003 F^2 multiples
+   J=3 : perturbing the weight of [1, 3, 5, 1, 5, 7] by 1/1000 breaks the annihilation on 2 of 2516 columns and 3 of 3003 F^2 multiples
+   J=9 : perturbing the weight of [2, 3, 4, 2, 1, 10] by 1/1000 breaks the annihilation on 5 of 2516 columns and 3 of 3003 F^2 multiples
+C. strengthening: psi annihilates columns from degree-10 numerators of ANY character
+   J=0 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=1 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=2 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=3 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=4 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=5 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=6 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=7 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=8 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+   J=9 : 15015 columns from ALL 3003 degree-10 numerators (5 x 3003 = 15015 columns) not annihilated : 0
+
+==============================================================================
+5.6  Lean-side data for J = 3  (S = X2^3)
+==============================================================================
+cq2_x2cube_psi_raw.json   : 145 rows
+cq2_x2cube_psi_table.json : 126 rows
+shadow_J3.json cert_rows  : 154 rows
+raw rows: all degree 22 : True ; all integral : True ; characters [1]
+shadow_J3 rows: all degree 22 : True ; characters [1]
+support(shadow_J3) == support(raw) : False
+   in shadow only : [(0, 1, 10, 4, 5, 2), (0, 1, 12, 4, 1, 4), (0, 4, 11, 4, 0, 3), (2, 2, 7, 4, 0, 7), (2, 2, 7, 4, 6, 1), (2, 2, 9, 4, 2, 3), (2, 2, 13, 4, 0, 1), (2, 5, 8, 4, 1, 2), (2, 8, 7, 4, 0, 1), (14, 2, 1, 4, 0, 1)]
+   in raw only    : [(3, 3, 5, 3, 5, 3)]
+shadow_J3 cert == (non-zero scalar) * raw cert : False  [candidate scalar 132547978519693/6844957190806797603127774736640]
+  note: the 145-row raw Lean table and the shadow_J3 certificate are NOT the same functional up to a non-zero scalar
+psi_table.json (126 rows) checked against the REDUCED (mod F^2) columns of J=3: not annihilated 0 / 2516
+   -> the 126-row table is a different artefact (a dual vector with 'support_rows'/'rank_Q' metadata), not a certificate for the raw chart system.
+  raw 145-row table            : columns not annihilated 0/2516 ; F^2 multiples not annihilated 0/3003 ; psi(rhs) = 225921215321919936
+  shadow_J3 cert               : columns not annihilated 0/2516 ; F^2 multiples not annihilated 0/3003 ; psi(rhs) = 456193/124415
+  psi_table.json 126 rows      : columns not annihilated 1/2516 ; F^2 multiples not annihilated 13/3003 ; psi(rhs) = 112960607660959968
+  ** DISCREPANCY: psi_table.json 126 rows is not a valid certificate for J=3 (columns 1, F^2 multiples 13, psi(rhs) 112960607660959968) -- this file is NOT the certificate used by _gen_leanpkg.py (which reads the 145-row raw table); it is a different, auxiliary artefact read only for diagnostics by _psi_check.py
+
+==============================================================================
+5.7  Summary
+==============================================================================
+  J   S_exp             cols   psi(col)=0   psi(F^2Q)=0   psi(rhs)                  !=0  slots  f2slots  VERDICT
+  0   [0, 0, 0, 0, 3, 0]  2516   yes         yes           3/110591               yes  ok     ok      PASS
+  1   [0, 0, 0, 1, 1, 1]  2516   yes         yes           -3981288/276481        yes  ok     ok      PASS
+  2   [0, 0, 1, 2, 0, 0]  2516   yes         yes           166338722303081/1693440 yes  ok     ok      PASS
+  3   [0, 0, 3, 0, 0, 0]  2516   yes         yes           456193/124415          yes  ok     ok      PASS
+  4   [0, 1, 0, 1, 1, 0]  2516   yes         yes           497657/10              yes  ok     ok      PASS
+  5   [1, 0, 0, 0, 2, 0]  2516   yes         yes           -13824/7               yes  ok     ok      PASS
+  6   [1, 0, 0, 1, 0, 1]  2516   yes         yes           -41018203/2130048      yes  ok     ok      PASS
+  7   [1, 1, 0, 1, 0, 0]  2516   yes         yes           -41471/5               yes  ok     ok      PASS
+  8   [2, 0, 0, 0, 1, 0]  2516   yes         yes           2                      yes  ok     ok      PASS
+  9   [3, 0, 0, 0, 0, 0]  2516   yes         yes           3/4                    yes  ok     ok      PASS
+
+OVERALL: every check on the ten certificates passed
+
+DISCREPANCIES found in auxiliary artefacts (not the ten certificates):
+   ! psi_table.json 126 rows is not a valid certificate for J=3 (columns 1, F^2 multiples 13, psi(rhs) 112960607660959968) -- this file is NOT the certificate used by _gen_leanpkg.py (which reads the 145-row raw table); it is a different, auxiliary artefact read only for diagnostics by _psi_check.py
+elapsed 236.6 s
+exit=0

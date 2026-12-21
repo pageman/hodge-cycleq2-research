@@ -37,6 +37,23 @@ or the slot arithmetic of the generator:
 
 Result: 10 of 10 monomials certified infeasible over Q.
 Log: verify/verify_certificates.log. Checker: verify/verify_certificates.py.
+A second, independent check was run the same day by a separate agent that did not
+write these artefacts and did not read the checker above. It transcribed the
+platform model directly from the Lean sources (the definitions of F, the sixth-root
+weights, the characters, chartDivergence, gradedLinear and sparseSource), checked
+the reducer by F^2, and then verified, for each of the ten monomials and
+exhaustively, that the certificate annihilates all 2516 chart columns and all 3003
+multiples F^2 * X^q while not annihilating the right-hand side. It also perturbed
+single certificate weights and confirmed that the annihilation breaks, and checked
+that the certificate annihilates the columns of degree-10 numerators of any
+character. Its verdict: every check on the ten certificates passed.
+Files: independent/.
+
+One discrepancy was found and is recorded in that log: the auxiliary 126-row file
+cq2_x2cube_psi_table.json is not a valid certificate. It is not the file the Lean
+pipeline reads (the pipeline reads the 145-row cq2_x2cube_psi_raw.json), so the ten
+certificates are unaffected, but the next iteration must not read it.
+
 
 ## Files
 

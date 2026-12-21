@@ -22,6 +22,12 @@
         "status": "in_progress",
         "note": "independent verification by a separate agent, model transcribed from the Lean sources, exhaustive over all 2516 chart columns and all 3003 F^2 multiples per monomial, with perturbation and strengthening probes: every check on the ten certificates passed (commit b84a79e547b9). One recorded discrepancy: the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; the pipeline reads the 145-row cq2_x2cube_psi_raw.json.",
         "at": "2026-12-21T10:36:33Z"
+      },
+      {
+        "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
+        "status": "in_progress",
+        "note": "independent verifier final verdict PASS (all ten certificates valid, exhaustive over 2516 columns and 3003 F^2 multiples each; model transcribed from the Lean sources; perturbation and strengthening probes pass). Three recorded discrepancies: D1 the 145-row raw table and the shadow_J3 certificate are different functionals, both valid for X2^3, so each branch of the combined proof needs its own valid certificate; D2 the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; D3 the card's Lean theorem is still sorry - monomials_statement.lean is the file to fill in. Plan and README corrected; evidence committed at 4be5580f64bc.",
+        "at": "2026-12-21T10:45:23Z"
       }
     ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
@@ -51,8 +57,8 @@
       "action": "prove",
       "status": "in_progress",
       "attempts": 1,
-      "last_update": "2026-12-21T10:36:33Z",
-      "note": "independent verification by a separate agent, model transcribed from the Lean sources, exhaustive over all 2516 chart columns and all 3003 F^2 multiples per monomial, with perturbation and strengthening probes: every check on the ten certificates passed (commit b84a79e547b9). One recorded discrepancy: the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; the pipeline reads the 145-row cq2_x2cube_psi_raw.json.",
+      "last_update": "2026-12-21T10:45:23Z",
+      "note": "independent verifier final verdict PASS (all ten certificates valid, exhaustive over 2516 columns and 3003 F^2 multiples each; model transcribed from the Lean sources; perturbation and strengthening probes pass). Three recorded discrepancies: D1 the 145-row raw table and the shadow_J3 certificate are different functionals, both valid for X2^3, so each branch of the combined proof needs its own valid certificate; D2 the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; D3 the card's Lean theorem is still sorry - monomials_statement.lean is the file to fill in. Plan and README corrected; evidence committed at 4be5580f64bc.",
       "readiness": "certificate_verified"
     },
     "2d117452-dcc3-5f8e-80d1-7957fa27e6cb": {

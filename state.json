@@ -10,7 +10,14 @@
       "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_monomials_impossible",
       "selected": "2026-12-21T09:58:04Z"
     },
-    "runs": [],
+    "runs": [
+      {
+        "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
+        "status": "in_progress",
+        "note": "attempt 1 (2026-12-21): the numeric core of the card is independently verified - all ten monomials certified infeasible over Q, every one of the 2516 columns checked exactly in rational arithmetic, by a checker that does not reuse the elimination or the slot arithmetic of the generator; the two independent transcriptions of the platform model agree on all 2516 columns for all ten monomials (factor 4 of Fint=2F, src_int=4*src); the X2^3 Lean template compiles clean under Lean 4.33.1 + Mathlib 0df444a3 in 7m02s. Artefacts committed under cards/3f8b747a (96c07b512b5f, 2b9f9916ea64, 773bacafb88f) with README.md and NEXT_STEP.md. Remaining: parameterise the three Lean generators by J, emit the nine remaining monomials, combine the ten proofs by disjunction elimination, check the axioms; filing on the service is blocked because both prove2.me API keys return 401.",
+        "at": "2026-12-21T10:16:39Z"
+      }
+    ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
     "seeded_from": "hodge_repo/PUBLICATIONS.md and RESULTS_cluster_a.md, read on 21 December 2026"
   },
@@ -38,8 +45,8 @@
       "action": "prove",
       "status": "in_progress",
       "attempts": 1,
-      "last_update": "2026-12-21T09:58:04Z",
-      "note": "Ten exact certificates, one per degree-three character-zero monomial, each re-derived on 16 December 2026 with the corrected rational elimination and each carrying an explicit separating witness; ranks 2081-2234 with augmented rank one higher in every case. Data: hodge_repo/cq2_denoms_sweep2.out; write-up: CQ2_GLOBAL_CERTIFICATE.md section 1. What remains is packaging the witnesses and filing the card.",
+      "last_update": "2026-12-21T10:16:39Z",
+      "note": "attempt 1 (2026-12-21): the numeric core of the card is independently verified - all ten monomials certified infeasible over Q, every one of the 2516 columns checked exactly in rational arithmetic, by a checker that does not reuse the elimination or the slot arithmetic of the generator; the two independent transcriptions of the platform model agree on all 2516 columns for all ten monomials (factor 4 of Fint=2F, src_int=4*src); the X2^3 Lean template compiles clean under Lean 4.33.1 + Mathlib 0df444a3 in 7m02s. Artefacts committed under cards/3f8b747a (96c07b512b5f, 2b9f9916ea64, 773bacafb88f) with README.md and NEXT_STEP.md. Remaining: parameterise the three Lean generators by J, emit the nine remaining monomials, combine the ten proofs by disjunction elimination, check the axioms; filing on the service is blocked because both prove2.me API keys return 401.",
       "readiness": "certificate_verified"
     },
     "2d117452-dcc3-5f8e-80d1-7957fa27e6cb": {

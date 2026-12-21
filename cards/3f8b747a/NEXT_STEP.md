@@ -36,10 +36,18 @@ One Lean 4 file, under Lean 4.33.1 with Mathlib at
 ## The work, in order
 
 1. Parameterise the three generators by J and read the certificate from
-   certificates/shadow_J{J}.json instead of cq2_x2cube_psi_raw.json. The Lean data
+   certificates/shadow_J{J}.json for the nine monomials that have no raw table;
+   for J = 3 the raw table already in the pipeline stays as it is. The Lean data
    block becomes a direct transcription of that JSON: the certificate rows are the
    weights, the chart slots are the slot sums, the F^2 slots are the F^2 side, and
    rhs is the inhomogeneous value.
+
+   Note (independent verification, discrepancy D1): the 145-row raw table and the
+   certificate encoded in shadow_J3.json are NOT the same functional, up to any
+   scalar - their supports differ and the ratios on the common support points take
+   69 distinct values. Both are independently valid certificates for S = X2^3, and
+   _gen_leanpkg.py uses the raw one. Each branch therefore needs one valid
+   certificate for its own monomial, and the branches may use different ones.
 2. Emit one solution file per monomial, each shaped like the template, and compile
    each with the project harness (check2.sh, which sets Lean 4.33.1 and the pinned
    Mathlib and reports the exit status). Measured: the X2^3 template compiles in
@@ -69,3 +77,22 @@ One Lean 4 file, under Lean 4.33.1 with Mathlib at
 - The X2^3 template and the nine other monomials use different functionals. A
   combined proof must not reuse one functional for all ten; each branch needs its own
   certificate.
+- The card's own Lean statement, monomials_statement.lean, still ends with sorry.
+  That file is the theorem to be proved and it is committed here as
+  lean/monomials_statement.lean; the finished file must replace the sorry and
+  carry the proof.
+
+## What the independent verification found
+
+The verifier, working from the Lean sources, recorded three discrepancies. None of
+them invalidates the card, and all three are recorded in independent/VERDICT.md.
+
+  D1  the 145-row raw table and the shadow_J3 certificate are different
+      functionals, both valid for X2^3; see step 1 above
+  D2  the auxiliary 126-row cq2_x2cube_psi_table.json is not a valid certificate:
+      it fails to annihilate 1 of 2516 columns and 13 of 3003 F^2 multiples, and
+      its psi(rhs) disagrees with the expected value stored in the same file. It is
+      not the file the Lean pipeline reads, so the certificates are unaffected, but
+      the generators must not read it.
+  D3  the card's Lean theorem is still sorry; what is verified so far is the
+      certificate data, not a machine-checked Lean proof.

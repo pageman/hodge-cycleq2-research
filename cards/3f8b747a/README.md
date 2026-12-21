@@ -77,10 +77,12 @@ certificates are unaffected, but the next iteration must not read it.
 The Lean-level proof of the card's own statement. The card's statement is the
 disjunction over the ten monomials, in the platform's AmbientPoly terms; the package
 above establishes the mathematical content of each disjunct by exact computation, and
-the Lean template shows how one disjunct is formalised. The remaining work is to
-generalise the generator pipeline (the Lean data emitter, the generated rfl lemmas
-and the closing argument, currently written for X2^3 only) to the other nine
-monomials, and to combine the ten proofs by disjunction elimination.
+the Lean template shows how one disjunct is formalised. The statement file itself,
+monomials_statement.lean, still ends with sorry, and no Lean proof of the card's
+theorem exists yet. The remaining work is to generalise the generator pipeline (the
+Lean data emitter, the generated rfl lemmas and the closing argument, currently
+written for X2^3 only) to the other nine monomials, and to combine the ten proofs by
+disjunction elimination.
 
 Filing on the service (acceptance-test step 3) cannot run yet: the prove2.me API key
 currently returns 401 for both stored credentials. That step needs a reissued key.

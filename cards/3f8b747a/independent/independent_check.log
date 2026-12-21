@@ -3,8 +3,26 @@
 INDEPENDENT VERIFICATION -- card 3f8b747a
 ==============================================================================
 degree-three character-zero monomials: no numerators exist
-started 2026-12-21 10:31:02 UTC
+started 2026-12-21 10:38:54 UTC
 checker: independent_check.py (written by the verifier; the author's verify_certificates.py was not read or imported)
+
+==============================================================================
+5.0  Artefacts under test and the Lean statement of the card
+==============================================================================
+Lean statement monomials_statement.lean : 10 disjuncts in S
+   statement S#0 = [0, 0, 0, 0, 3, 0]
+   statement S#1 = [0, 0, 0, 1, 1, 1]
+   statement S#2 = [0, 0, 1, 2, 0, 0]
+   statement S#3 = [0, 0, 3, 0, 0, 0]
+   statement S#4 = [0, 1, 0, 1, 1, 0]
+   statement S#5 = [1, 0, 0, 0, 2, 0]
+   statement S#6 = [1, 0, 0, 1, 0, 1]
+   statement S#7 = [1, 1, 0, 1, 0, 0]
+   statement S#8 = [2, 0, 0, 0, 1, 0]
+   statement S#9 = [3, 0, 0, 0, 0, 0]
+shadow_J<J>.S_exp == the J-th disjunct of the Lean statement for all ten J : True
+statement hypotheses: (W j).IsHomogeneous (3+7) = 10, Q.IsHomogeneous (2*3+4) = 10, IsCharacter 0 S, IsCharacter 1 Q, IsCharacter (numeratorCharacter j) (W j), S.IsHomogeneous 3, S.totalDegree = 3, IsRelPrime F S, gradedLinear S W Q = gradedInhomogeneous S
+NOTE: the statement file ends in 'by ... sorry' -- the Lean theorem itself is still a placeholder; the artefacts under test are the certificate DATA that discharges it.
 
 ==============================================================================
 5.0  Artefacts under test
@@ -67,6 +85,7 @@ red2 is additive on 25 random degree-22 pairs : True
 5.4  The ten monomials
 ==============================================================================
 degree-3 monomials of character 0: 10
+IsRelPrime F S holds for all ten S (no variable of S divides F) : True
 the ten S_exp are distinct and exhaust the degree-3 character-0 monomials -> OK
 
 ==============================================================================
@@ -168,5 +187,5 @@ OVERALL: every check on the ten certificates passed
 
 DISCREPANCIES found in auxiliary artefacts (not the ten certificates):
    ! psi_table.json 126 rows is not a valid certificate for J=3 (columns 1, F^2 multiples 13, psi(rhs) 112960607660959968) -- this file is NOT the certificate used by _gen_leanpkg.py (which reads the 145-row raw table); it is a different, auxiliary artefact read only for diagnostics by _psi_check.py
-elapsed 236.6 s
+elapsed 258.5 s
 exit=0

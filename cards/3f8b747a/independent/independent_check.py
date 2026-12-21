@@ -498,6 +498,51 @@ def main():
           "verify_certificates.py was not read or imported)")
 
     # ---------------------------------------------------------------- 5.0
+    hdr("5.0  Artefacts under test and the Lean statement of the card")
+    stmt_path = os.path.join(REPO, "monomials_statement.lean")
+    if os.path.exists(stmt_path):
+        stmt = read(stmt_path)
+        i0 = stmt.index("(S = ")
+        i1 = stmt.index("S \u2260 0")
+        disj = stmt[i0:i1].split("\u2227")[0].strip()
+        if disj.startswith("("):
+            disj = disj[1:]
+        if disj.endswith(")"):
+            disj = disj[:-1]
+        # each disjunct is "S = <polynomial>"
+        parts = re.split(r"\s\u2228\s*", disj)
+        stmt_exps = []
+        for part in parts:
+            part = part.strip()
+            if part.startswith("S = "):
+                part = part[4:].strip()
+            poly = poly_node(LeanParser(part).parse_expr())
+            stmt_exps.append(tuple(sorted(poly.keys())[0]))
+        print("Lean statement monomials_statement.lean : %d disjuncts in S"
+              % len(stmt_exps))
+        for k, e in enumerate(stmt_exps):
+            print("   statement S#%d = %s" % (k, list(e)))
+        ok_stmt = True
+        for J in range(10):
+            if J < len(stmt_exps) and stmt_exps[J] != tuple(
+                    json.load(open(SHADOW % J))["S_exp"]):
+                ok_stmt = False
+                fail("J=%d S_exp %s does not match the Lean statement "
+                     "disjunct %s" % (J, list(stmt_exps[J]),
+                                      list(stmt_exps[J])))
+        print("shadow_J<J>.S_exp == the J-th disjunct of the Lean statement "
+              "for all ten J : %s" % ok_stmt)
+        print("statement hypotheses: (W j).IsHomogeneous (3+7) = 10, "
+              "Q.IsHomogeneous (2*3+4) = 10, IsCharacter 0 S, "
+              "IsCharacter 1 Q, IsCharacter (numeratorCharacter j) (W j), "
+              "S.IsHomogeneous 3, S.totalDegree = 3, IsRelPrime F S, "
+              "gradedLinear S W Q = gradedInhomogeneous S")
+        if ":= by" in stmt and "sorry" in stmt.split(":= by", 1)[1]:
+            print("NOTE: the statement file ends in 'by ... sorry' -- the "
+                  "Lean theorem itself is still a placeholder; the artefacts "
+                  "under test are the certificate DATA that discharges it.")
+
+    # ---------------------------------------------------------------- 5.0
     hdr("5.0  Artefacts under test")
     import hashlib
     for J in range(10):
@@ -640,6 +685,22 @@ def main():
             fail("J=%d S_exp is not of degree 3: %s" % (J, list(se)))
         if char_of(se) != 0:
             fail("J=%d S_exp is not of character 0: %s" % (J, list(se)))
+    # IsRelPrime F S (a hypothesis of the Lean statement): S is a product
+    # of powers of single variables, so gcd(F,S)=1 iff no variable occurring
+    # in S divides F.
+    for J in range(10):
+        se = tuple(shadows[J]["S_exp"])
+        bad = []
+        for i in range(NVAR):
+            if se[i] == 0:
+                continue
+            minexp = min(m[i] for m in F)
+            if minexp != 0:
+                bad.append((i, minexp))
+        if bad:
+            fail("J=%d IsRelPrime F S fails: X_%d divides F" % (J, bad[0][0]))
+    print("IsRelPrime F S holds for all ten S (no variable of S divides F) "
+          ": True")
     seen = [tuple(shadows[J]["S_exp"]) for J in range(10)]
     if len(set(seen)) != 10:
         fail("the ten S_exp are not distinct")

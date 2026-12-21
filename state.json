@@ -1,0 +1,211 @@
+{
+  "loop": {
+    "objective": "settle every open CycleQ2 theorem obligation, with independent verification",
+    "backlog_repo": "pageman/hodge-cycleq2-research",
+    "last_scan": null,
+    "next_task": null,
+    "runs": []
+  },
+  "cards": {
+    "88303bcf-a6f3-5a2c-89d3-6452c799b347": {
+      "issue": 1,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "cbdcdbc9-3698-53f6-b431-49d4c4342407": {
+      "issue": 2,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "3f8b747a-4e5a-5ca9-a797-216be9834012": {
+      "issue": 3,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "2d117452-dcc3-5f8e-80d1-7957fa27e6cb": {
+      "issue": 4,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "1cec39f4-325a-5a78-8734-814eae25602e": {
+      "issue": 5,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "d6ea2bae-7c19-5545-a2fb-c136b8ce13df": {
+      "issue": 6,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "ddf26d01-c628-5b76-a06d-24d85e834bf3": {
+      "issue": 7,
+      "action": "prove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "ead9e89c-8b71-45cc-80de-348bc740af4d": {
+      "issue": 8,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "75f1477a-2df3-4a0d-bd43-85d9e80c9fd2": {
+      "issue": 9,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "b05510bf-69e8-48d8-865e-765723de92d3": {
+      "issue": 10,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "0582016f-408c-4e7a-90fd-8ea1ed63a4a8": {
+      "issue": 11,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "cd0e702e-90b6-4690-b91e-916b938e42ba": {
+      "issue": 12,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "7b27688f-7333-4ba0-bdb7-5018424f042a": {
+      "issue": 13,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "221e8d25-8ee6-41e1-bdb1-778ad8bba90b": {
+      "issue": 14,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "4398e664-eecd-4664-8d8b-40e86cf90547": {
+      "issue": 15,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "feca3e76-ea56-4c69-820b-2e7f349acc7c": {
+      "issue": 16,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "e160c92a-a560-4c02-822f-2583a4b40581": {
+      "issue": 17,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "1c6a9211-fa79-4c82-a030-57040c803b1d": {
+      "issue": 18,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "d92115d2-1e48-404b-91e3-4bdea762dc05": {
+      "issue": 19,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "7405ae1e-4da6-44d0-9df9-da4a7b87f553": {
+      "issue": 20,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "a699465f-226c-481a-a463-dec519829f92": {
+      "issue": 21,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "0cdf2da2-2b63-4982-a800-bd09e6c89c46": {
+      "issue": 22,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "25fa130d-5045-4da3-b123-536fc5c69a4a": {
+      "issue": 23,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "9d6b8844-bf65-41ca-91c2-d58c37bc0f39": {
+      "issue": 24,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    },
+    "e1b484fe-a669-4584-8d96-580dd070803a": {
+      "issue": 25,
+      "action": "disprove",
+      "status": "open",
+      "attempts": 0,
+      "last_update": null,
+      "note": null
+    }
+  }
+}

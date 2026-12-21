@@ -52,7 +52,8 @@ Log: verify/verify_certificates.log. Checker: verify/verify_certificates.py.
       the worked Lean example: the same argument for the single monomial X2^3,
       proved in the platform's own definitions (AmbientPoly, chartDivergence,
       gradedLinear, gradedInhomogeneous). It is the template for the nine remaining
-      monomials. It was compiled clean with exit 0 on 17 December 2026.
+      monomials. It was compiled clean with exit 0 on 17 December 2026, and was
+      re-checked on 21 December 2026: exit 0, 0 errors, 7m02s (lean/lean_sol_check.log).
 
 ## What this package does NOT establish
 

@@ -41,10 +41,10 @@ One Lean 4 file, under Lean 4.33.1 with Mathlib at
    weights, the chart slots are the slot sums, the F^2 slots are the F^2 side, and
    rhs is the inhomogeneous value.
 2. Emit one solution file per monomial, each shaped like the template, and compile
-   each with the project harness (check.sh, which sets Lean 4.33.1 and the pinned
-   Mathlib). Budget: the X2^3 template takes of the order of ten minutes to compile
-   here, and the file grows with the certificate, so expect the same order per
-   monomial.
+   each with the project harness (check2.sh, which sets Lean 4.33.1 and the pinned
+   Mathlib and reports the exit status). Measured: the X2^3 template compiles in
+   7m02s with exit 0 and 0 errors on this machine (lean/lean_sol_check.log). The file
+   grows with the certificate, so expect the same order per monomial.
 3. Combine the ten per-monomial theorems into the card's statement. The functional is
    different for every monomial, so the combination is a case analysis on the ten
    alternatives for S, with the matching psi in each branch. The inhomogeneous values

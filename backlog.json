@@ -55,7 +55,7 @@
       "issue_url": "https://github.com/pageman/hodge-cycleq2-research/issues/3",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "statement_sha256": "4e9fe8eab9a4d17ea0e5e7e7d5964c5babfc07e90606dfad8285e1313c7bcbe9",
-      "readiness": "certificate_ready",
+      "readiness": "certificate_verified",
       "readiness_rank": 0,
       "prior_work": "Ten exact certificates, one per degree-three character-zero monomial, each re-derived on 16 December 2026 with the corrected rational elimination and each carrying an explicit separating witness; ranks 2081-2234 with augmented rank one higher in every case. Data: hodge_repo/cq2_denoms_sweep2.out; write-up: CQ2_GLOBAL_CERTIFICATE.md section 1. What remains is packaging the witnesses and filing the card."
     },

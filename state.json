@@ -34,7 +34,7 @@
       "attempts": 0,
       "last_update": null,
       "note": "Ten exact certificates, one per degree-three character-zero monomial, each re-derived on 16 December 2026 with the corrected rational elimination and each carrying an explicit separating witness; ranks 2081-2234 with augmented rank one higher in every case. Data: hodge_repo/cq2_denoms_sweep2.out; write-up: CQ2_GLOBAL_CERTIFICATE.md section 1. What remains is packaging the witnesses and filing the card.",
-      "readiness": "certificate_ready"
+      "readiness": "certificate_verified"
     },
     "2d117452-dcc3-5f8e-80d1-7957fa27e6cb": {
       "issue": 4,

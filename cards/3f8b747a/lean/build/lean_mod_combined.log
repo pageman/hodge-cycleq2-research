@@ -1,0 +1,10 @@
+=== environment ===
+date: 2026-12-22T22:49:59Z
+file: /workspace/leanenv/Sol_monomials_axioms.lean
+=== build ===
+'solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.715s
+user	0m2.605s
+sys	0m2.657s
+=== exit status: 0 ===

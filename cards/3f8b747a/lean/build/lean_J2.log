@@ -1,0 +1,72 @@
+=== environment ===
+date: 2026-12-22T22:56:17Z
+file: /workspace/_hxn_work/worktrees/3f8b747a/cards/3f8b747a/lean/Sol_mon_J2.lean
+toolchain: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib rev: "rev": "0df444a360eaa60ab8c11dca51a86af692955474" "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb" "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404" "rev": "16f02aa7642864af59f1ff0e384a015994db9118" "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957" "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e" "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81" "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d" "rev": "6130a47896ce867c6a4a55373441e59e565bad0f" 
+=== build ===
+work/Sol_mon_J2.lean:163:64: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sF_apply, s6get, sunit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/Sol_mon_J2.lean:293:8: warning: Unused tactic linter: `all_goals rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+work/Sol_mon_J2.lean:293:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+work/Sol_mon_J2.lean:587:28: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+work/Sol_mon_J2.lean:587:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+work/Sol_mon_J2.lean:603:56: warning: This simp argument is unused:
+  monomial_mul_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/Sol_mon_J2.lean:603:81: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, monomial_mul_C, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/Sol_mon_J2.lean:613:49: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/Sol_mon_J2.lean:887:9: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+work/Sol_mon_J2.lean:3636:4: warning: Try `simp at hpsi` instead of `simpa using hpsi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+real	5m22.458s
+user	4m21.029s
+sys	0m3.979s
+=== exit status: 0 ===

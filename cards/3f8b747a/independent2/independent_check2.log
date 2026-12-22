@@ -1,0 +1,246 @@
+independent_check2.py -- independent verification of card 3f8b747a
+root      : /workspace/_hxn_work/worktrees/3f8b747a/cards/3f8b747a
+python    : 3.11.2
+started   : 2026-12-22 21:06:41 UTC
+mode      : standard (character-restricted W slots)
+
+==============================================================================
+0. ARTEFACTS
+==============================================================================
+  Sol_mon_J0.lean                313051 bytes    2096 activity lemmas    131 rows
+  Sol_mon_J1.lean                242226 bytes    1552 activity lemmas     97 rows
+  Sol_mon_J2.lean                380901 bytes    2432 activity lemmas    152 rows
+  Sol_mon_J3.lean                370174 bytes    2320 activity lemmas    145 rows
+  Sol_mon_J4.lean                319848 bytes    2080 activity lemmas    130 rows
+  Sol_mon_J5.lean                429942 bytes    2512 activity lemmas    157 rows
+  Sol_mon_J6.lean                525358 bytes    3040 activity lemmas    190 rows
+  Sol_mon_J7.lean                486238 bytes    2784 activity lemmas    174 rows
+  Sol_mon_J8.lean                447262 bytes    2496 activity lemmas    156 rows
+  Sol_mon_J9.lean                426913 bytes    2416 activity lemmas    151 rows
+  Sol_monomials.lean            3822310 bytes   23728 activity lemmas
+  Sol_X2Cubed_template.lean      370174 bytes    2320 activity lemmas    145 rows
+  loaded in 7.2s
+
+==============================================================================
+1. TRANSCRIPTION CHECK (file rows vs certificate table)
+==============================================================================
+  J0: 131 rows, support identical, scalar = 53496118960128 
+  J1: 97 rows, support identical, scalar = 696572866944 
+  J2: 152 rows, support identical, scalar = 5120962560 
+  J3: 145 rows, support identical, scalar = 1 (vs the raw table of Sol_X2Cubed_template.lean)
+       (informational) support differs: 145 rows in file, 154 in certificate; 1 exponents only in file (e.g. [(3, 3, 5, 3, 5, 3)]), 10 only in certificate (e.g. [(0, 1, 10, 4, 5, 2), (0, 1, 12, 4, 1, 4), (0, 4, 11, 4, 0, 3)])
+  J4: 130 rows, support identical, scalar = 311040 
+  J5: 157 rows, support identical, scalar = 4334176304640 
+  J6: 190 rows, support identical, scalar = 9769315946397696 
+  J7: 174 rows, support identical, scalar = 85995561600 
+  J8: 156 rows, support identical, scalar = 933120 
+  J9: 151 rows, support identical, scalar = 206389347840 
+  [0.0s]
+
+==============================================================================
+2. ACTIVITY-LEMMA CHECK (every contrib/contrib0 lemma vs my model)
+==============================================================================
+  Sol_mon_J0: 2096 activity lemmas checked, 0 mismatching
+  Sol_mon_J1: 1552 activity lemmas checked, 0 mismatching
+  Sol_mon_J2: 2432 activity lemmas checked, 0 mismatching
+  Sol_mon_J3: 2320 activity lemmas checked, 0 mismatching
+  Sol_mon_J4: 2080 activity lemmas checked, 0 mismatching
+  Sol_mon_J5: 2512 activity lemmas checked, 0 mismatching
+  Sol_mon_J6: 3040 activity lemmas checked, 0 mismatching
+  Sol_mon_J7: 2784 activity lemmas checked, 0 mismatching
+  Sol_mon_J8: 2496 activity lemmas checked, 0 mismatching
+  Sol_mon_J9: 2416 activity lemmas checked, 0 mismatching
+  combined file: 23728 activity lemmas re-checked inside the ten namespaces
+  TOTAL 47456 activity lemmas checked, 0 mismatching
+  [1.3s]
+
+==============================================================================
+3. CLOSING CHECK (platform scale, exact rational arithmetic)
+==============================================================================
+  degree-10 monomials in 6 variables: 3003
+    j=0  numeratorCharacter = 0    508 monomials
+    j=1  numeratorCharacter = 5    499 monomials
+    j=2  numeratorCharacter = 2    502 monomials
+    j=3  numeratorCharacter = 1    499 monomials
+    j=4  numeratorCharacter = 0    508 monomials
+  total W columns (character-restricted): 2516
+  J0: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 1451188224
+      certificate rows seen by some column: 131 of 131 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J1: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = -10030552538112
+      certificate rows seen by some column: 97 of 97 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J2: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 503008296244516944
+      certificate rows seen by some column: 152 of 152 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J3: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 225921215321919936
+      certificate rows seen by some column: 145 of 145 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J4: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 15479123328
+      certificate rows seen by some column: 130 of 130 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J5: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = -8559379033620480
+      certificate rows seen by some column: 157 of 157 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J6: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = -188127114816416256
+      certificate rows seen by some column: 190 of 190 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J7: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = -713264387022720
+      certificate rows seen by some column: 174 of 174 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J8: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 1866240
+      certificate rows seen by some column: 156 of 156 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  J9: 5519 columns checked (character-restricted); all annihilated: True; psi(-S^2*sparseSource) = 154792010880
+      certificate rows seen by some column: 151 of 151 ; of the 0 unseen rows, 0 are seen by the right-hand side
+  [14.5s]
+
+==============================================================================
+3b. THE FILES' MULTIPLIERS AGAINST THE PLATFORM'S POLYNOMIALS
+==============================================================================
+  J0/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J0/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J1/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J1/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J2/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J2/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J3/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J3/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J4/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J4/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J5/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J5/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J6/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J6/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J7/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J7/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J8/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J8/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  J9/multipliers: nExp, hExp, h2Exp 0..4, cExp 0..4 and f2Exp of the file equal the platform's normal F, (normal F)^2 S, normal F S d_i F, the chart bracket and F^2
+  J9/chartDivergence_eq: on 200 sampled (slot, monomial) pairs the platform's chartDivergence equals the file's multiplier expansion
+  [0.7s]
+  [14.5s]
+
+==============================================================================
+4. VALUE CROSS-CHECK (Lean closing number vs certificate file)
+==============================================================================
+  J0: the certificate file records rhs.value = 3/110591
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 3/110591
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 12/110591
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 1451188224
+       the Lean file closes with                            = 1451188224
+       factor Lean-closing / certificate-file-value = 53496118960128  (= the integer scalar that clears the denominators of the certificate)
+  J1: the certificate file records rhs.value = -3981288/276481
+       psi_cert(-S^2 * sparseSource)   [platform scale] = -3981288/276481
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = -15925152/276481
+       psi_lean (-S^2 * sparseSource)   [platform scale] = -10030552538112
+       the Lean file closes with                            = -10030552538112
+       factor Lean-closing / certificate-file-value = 696572866944  (= the integer scalar that clears the denominators of the certificate)
+  J2: the certificate file records rhs.value = 166338722303081/1693440
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 166338722303081/1693440
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 166338722303081/423360
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 503008296244516944
+       the Lean file closes with                            = 503008296244516944
+       factor Lean-closing / certificate-file-value = 5120962560  (= the integer scalar that clears the denominators of the certificate)
+  J3: the certificate file records rhs.value = 456193/124415
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 456193/124415
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 1824772/124415
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 225921215321919936
+       the Lean file closes with                            = 225921215321919936
+       NOTE: this branch uses a DIFFERENT certificate for the same monomial (the raw table of the older template):
+             psi_raw (-S^2 * sparseSource)  [platform scale] = 225921215321919936
+             psi_raw (-S^2 * 4*sparseSource) [model scale]    = 903684861287679744
+  J4: the certificate file records rhs.value = 497657/10
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 497657/10
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 995314/5
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 15479123328
+       the Lean file closes with                            = 15479123328
+       factor Lean-closing / certificate-file-value = 311040  (= the integer scalar that clears the denominators of the certificate)
+  J5: the certificate file records rhs.value = -13824/7
+       psi_cert(-S^2 * sparseSource)   [platform scale] = -13824/7
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = -55296/7
+       psi_lean (-S^2 * sparseSource)   [platform scale] = -8559379033620480
+       the Lean file closes with                            = -8559379033620480
+       factor Lean-closing / certificate-file-value = 4334176304640  (= the integer scalar that clears the denominators of the certificate)
+  J6: the certificate file records rhs.value = -41018203/2130048
+       psi_cert(-S^2 * sparseSource)   [platform scale] = -41018203/2130048
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = -41018203/532512
+       psi_lean (-S^2 * sparseSource)   [platform scale] = -188127114816416256
+       the Lean file closes with                            = -188127114816416256
+       factor Lean-closing / certificate-file-value = 9769315946397696  (= the integer scalar that clears the denominators of the certificate)
+  J7: the certificate file records rhs.value = -41471/5
+       psi_cert(-S^2 * sparseSource)   [platform scale] = -41471/5
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = -165884/5
+       psi_lean (-S^2 * sparseSource)   [platform scale] = -713264387022720
+       the Lean file closes with                            = -713264387022720
+       factor Lean-closing / certificate-file-value = 85995561600  (= the integer scalar that clears the denominators of the certificate)
+  J8: the certificate file records rhs.value = 2
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 2
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 8
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 1866240
+       the Lean file closes with                            = 1866240
+       factor Lean-closing / certificate-file-value = 933120  (= the integer scalar that clears the denominators of the certificate)
+  J9: the certificate file records rhs.value = 3/4
+       psi_cert(-S^2 * sparseSource)   [platform scale] = 3/4
+       psi_cert(-S^2 * 4*sparseSource) [model scale]    = 3
+       psi_lean (-S^2 * sparseSource)   [platform scale] = 154792010880
+       the Lean file closes with                            = 154792010880
+       factor Lean-closing / certificate-file-value = 206389347840  (= the integer scalar that clears the denominators of the certificate)
+  [0.0s]
+
+==============================================================================
+P. ADVERSARIAL PROBES (model scale, tightness)
+==============================================================================
+  J0/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J1/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J2/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J3/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J4/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J5/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J6/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J7/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J8/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J9/model-scale: on 300 sampled columns the model column (Fint = 2F) is exactly 4x the platform column, and psi annihilates it
+  J0/perturbation: 131 of 131 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J1/perturbation: 97 of 97 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J2/perturbation: 152 of 152 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J3/perturbation: 145 of 145 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J4/perturbation: 130 of 130 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J5/perturbation: 157 of 157 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J6/perturbation: 190 of 190 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J7/perturbation: 174 of 174 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J8/perturbation: 156 of 156 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  J9/perturbation: 151 of 151 certificate rows are seen by at least one column; 0 rows are seen only by the right-hand side; the first three rows each break some column when perturbed by 1 (3/3)
+  [14.1s]
+
+==============================================================================
+5. FILE-LEVEL CHECKS
+==============================================================================
+  Sol_mon_J0.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J1.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J2.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J3.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J4.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J5.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J6.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J7.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J8.lean        no sorry / no admit / no axiom declaration
+  Sol_mon_J9.lean        no sorry / no admit / no axiom declaration
+  Sol_monomials.lean     no sorry / no admit / no axiom declaration
+  !! PROBLEM [root theorem]: the root theorem's statement is NOT character-for-character the card statement; first difference at character 2:
+    card : ...: ¬ ∃ (S : AmbientPoly n) (W : Fin 5 → AmbientPoly n) (Q : Amb...
+    root : ...: : ¬ ∃ (S : AmbientPoly n) (W : Fin 5 → AmbientPoly n) (Q : A...
+  the ten disjuncts: X4^3, X3^1*X4^1*X5^1, X2^1*X3^2, X2^3, X1^1*X3^1*X4^1, X0^1*X4^2, X0^1*X3^1*X5^1, X0^1*X1^1*X3^1, X0^2*X4^1, X0^3
+  branches in the combined file: 10
+  the ten branches are applied to the ten disjuncts, in order, with hk0..hk9 and h1..h9, heq
+  [0.7s]
+
+==============================================================================
+SUMMARY
+==============================================================================
+  1 transcription                             0.0 s
+  2 activity lemmas                           1.3 s
+  3 closing                                  14.5 s
+  3b multipliers                              0.7 s
+  4 value                                     0.0 s
+  P probes                                   14.1 s
+  5 file level                                0.7 s
+  TOTAL                                      38.6 s
+
+  1 PROBLEM(S) FOUND:
+   - [root theorem] the root theorem's statement is NOT character-for-character the card statement; first difference at character 2:
+    card : ...: ¬ ∃ (S : AmbientPoly n) (W : Fin 5 → AmbientPoly n) (Q : Amb...
+    root : ...: : ¬ ∃ (S : AmbientPoly n) (W : Fin 5 → AmbientPoly n) (Q : A...
+
+VERDICT: FAIL

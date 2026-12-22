@@ -1,0 +1,17 @@
+=== modular build started 2026-12-22T22:07:34Z ===
+CycleQ2Preamble exit status: 0
+Sol_mon_J0 exit status: 0
+Sol_mon_J1 exit status: 0
+Sol_mon_J2 exit status: 0
+Sol_mon_J3 exit status: 0
+Sol_mon_J4 exit status: 0
+Sol_mon_J5 exit status: 0
+Sol_mon_J6 exit status: 0
+Sol_mon_J7 exit status: 0
+Sol_mon_J8 exit status: 0
+Sol_mon_J9 exit status: 0
+combined exit status: 1
+=== modular build finished 2026-12-22T22:46:48Z ===
+=== modular build (rerun of the combined file after the statement fix) ===
+combined exit status: 0
+solution depends on axioms: propext, Classical.choice, Quot.sound

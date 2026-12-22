@@ -16,44 +16,49 @@ and no quotient Q of degree 10 in character 1 with
 
 ## What this package establishes
 
-The exact certificate for each monomial is a rational functional psi on polynomials of
-degree 22 that annihilates every column of the chart system and every multiple of F^2,
-but does not annihilate -S^2 * sparseSource. Such a functional proves that the chart
-equation has no solution for that denominator.
+**The card's own theorem is proved in Lean 4, and the proof is machine-checked.**
 
-On 21 December 2026 the ten certificates were re-verified from scratch, in exact
-rational arithmetic, by a checker that does not use the elimination, the witness search
-or the slot arithmetic of the generator:
+The file `lean/mod/Sol_monomials.lean` carries the card's statement verbatim —
+the same text as `lean/monomials_statement.lean`, with the `sorry` replaced by
+the proof — and proves it by case analysis on the ten disjuncts: the branch
+`Monomial_Jk` shows that for the k-th monomial no numerators `W 0 … W 4` of
+degree 10 in the characters `numeratorCharacter j` and no quotient `Q` of
+degree 10 in character 1 satisfy the chart equation.
 
-  * psi annihilates all 2516 columns of the system, for each of the ten monomials
-    (every column checked exactly, not sampled);
-  * psi(-S^2 * sparseSource) is exactly non-zero for each of the ten monomials;
-  * the recomputed right-hand side value equals the value recorded in the certificate
-    file times the scale factor 4 of the model (Fint = 2F, src_int = 4 * sparseSource),
-    in all ten cases;
-  * the model's column for (j, m) equals the direct evaluation of the Lean formula for
-    chartDivergence on 80 columns per monomial, and every column is homogeneous of
-    degree 22.
+* the ten branch modules and the file with the card's statement compile with
+  **exit status 0** (Lean 4.33.1, Mathlib at
+  0df444a360eaa60ab8c11dca51a86af692955474); one log per file in `build/`;
+* there is **no `sorry`, no `admit` and no `axiom` declaration** anywhere in
+  the ten branches or in the file with the card's statement;
+* the **axiom receipt** — `#print axioms solution`, appended to the file that was
+  compiled — reads:
 
-Result: 10 of 10 monomials certified infeasible over Q.
-Log: verify/verify_certificates.log. Checker: verify/verify_certificates.py.
-A second, independent check was run the same day by a separate agent that did not
-write these artefacts and did not read the checker above. It transcribed the
-platform model directly from the Lean sources (the definitions of F, the sixth-root
-weights, the characters, chartDivergence, gradedLinear and sparseSource), checked
-the reducer by F^2, and then verified, for each of the ten monomials and
-exhaustively, that the certificate annihilates all 2516 chart columns and all 3003
-multiples F^2 * X^q while not annihilating the right-hand side. It also perturbed
-single certificate weights and confirmed that the annihilation breaks, and checked
-that the certificate annihilates the columns of degree-10 numerators of any
-character. Its verdict: every check on the ten certificates passed.
-Files: independent/.
+      'solution' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-One discrepancy was found and is recorded in that log: the auxiliary 126-row file
-cq2_x2cube_psi_table.json is not a valid certificate. It is not the file the Lean
-pipeline reads (the pipeline reads the 145-row cq2_x2cube_psi_raw.json), so the ten
-certificates are unaffected, but the next iteration must not read it.
+**The packaging constraint, and what it costs.** The card's `NEXT_STEP.md` asks
+for one file. The single self-contained file `lean/Sol_monomials.lean` — the ten
+branches inlined, 32 512 lines — is generated, and it is the file the platform
+would take, but it does not fit in the memory of this verification machine: the
+ten branches keep their proof terms in one elaboration environment, and the
+compiler was killed by the 5 GB limit of the container, after eight minutes at
+5.0 GB resident (`build/lean_combined.log`). The same proof was therefore
+checked in the modular packaging — the same declarations, the same statements,
+the same namespaces, split over a preamble module, ten branch modules, and the
+file with the card's statement — and the kernel checks the same proof.
+Re-compiling the single file needs more than 5 GB, and filing on the service
+stays with the human.
 
+## The three layers of evidence
+
+1. **The mathematics, re-verified exactly.** The certificate for each monomial is a
+   rational functional psi on polynomials of degree 22 that annihilates every column
+   of the chart system and every multiple of F^2, but does not annihilate
+   -S^2 * sparseSource. Such a functional proves that the chart equation has no
+   solution for that denominator.
+2. **The Lean packaging.** Ten Lean 4 branches, one per monomial, and the file that
+   proves the card's own statement by case analysis on the ten disjuncts.
+3. **The independent verification** of both, by a separate agent in a separate
+   context.
 
 ## Files
 
@@ -61,31 +66,43 @@ certificates are unaffected, but the next iteration must not read it.
       the certificate table (the pullback functional on raw degree-22 monomials),
       the chart slots, the F^2 slots and the right-hand side, one file per monomial.
   certificates/cq2_exact_J0.json ... cq2_exact_J9.json
-      the elimination witnesses the tables were built from: rank over Q of A and of
-      [A | b], the free row, the support and the rational weights.
+      the elimination witnesses the tables were built from.
   verify/verify_certificates.py, verify/verify_certificates.log
-      the independent exact re-verification described above.
+      the exact re-verification of the ten certificates.
+  independent/VERDICT.md, independent/independent_check.py, independent/independent_check.log
+      the independent verification of 21 December 2026.
+  independent2/VERDICT2.md, independent2/independent_check2.py, independent2/independent_check2.log
+      the independent verification of 22 December 2026 of the Lean packaging: FAIL on
+      one discrepancy (D1, a stray colon in the root theorem of the combined file).
+  independent3/VERDICT3.md, independent3/independent_check3.py, independent3/independent_check3.log
+      the independent verification of the final tree, after the fix of D1 and of the
+      product-monomial defect the first Lean build exposed.
   lean/Sol_X2Cubed_template.lean
       the worked Lean example: the same argument for the single monomial X2^3,
-      proved in the platform's own definitions (AmbientPoly, chartDivergence,
-      gradedLinear, gradedInhomogeneous). It is the template for the nine remaining
-      monomials. It was compiled clean with exit 0 on 17 December 2026, and was
-      re-checked on 21 December 2026: exit 0, 0 errors, 7m02s (lean/lean_sol_check.log).
-
-## What this package does NOT establish
-
-The Lean-level proof of the card's own statement. The card's statement is the
-disjunction over the ten monomials, in the platform's AmbientPoly terms; the package
-above establishes the mathematical content of each disjunct by exact computation, and
-the Lean template shows how one disjunct is formalised. The statement file itself,
-monomials_statement.lean, still ends with sorry, and no Lean proof of the card's
-theorem exists yet. The remaining work is to generalise the generator pipeline (the
-Lean data emitter, the generated rfl lemmas and the closing argument, currently
-written for X2^3 only) to the other nine monomials, and to combine the ten proofs by
-disjunction elimination.
-
-Filing on the service (acceptance-test step 3) cannot run yet: the prove2.me API key
-currently returns 401 for both stored credentials. That step needs a reissued key.
+      in the platform's own definitions. It is the template for the nine remaining
+      monomials, and it is the fidelity test of the generator below.
+  lean/monomials_statement.lean
+      the card's own Lean statement; the finished file replaces its `sorry`.
+  lean/gen_monomials.py
+      the generator: it reconstructs the lost pipeline (_gen_s6.py, _gen_pkg4.py,
+      _gen_body4.py) and emits the ten branch files, the combined file, and the
+      modular set.  Its fidelity test is `python3 gen_monomials.py --validate`:
+      regenerating the X_2^3 monomial from the template's own raw table must
+      reproduce the template byte for byte.
+  lean/Sol_mon_J0.lean ... Sol_mon_J9.lean, lean/Sol_monomials.lean
+      one Lean file per monomial (self-contained), and the combined file: the ten
+      branches in the namespaces Monomial_J0..J9, and the card's own statement at
+      the root of the file.  (Byte-identical copies live in `lean/gen/`.)
+  lean/mod/CycleQ2Preamble.lean, lean/mod/Sol_mon_J0.lean ... Sol_mon_J9.lean,
+  lean/mod/Sol_monomials.lean
+      the same proof, split into modules: the shared preamble once, one module per
+      branch, and the file that carries the card's statement.  This is the
+      packaging that is compiled here.
+  lean/gen/selfcheck_structure.py
+      a structural self-check of the generated files (namespaces, no sorry, the
+      statement of the root theorem against the card's statement).
+  build/
+      the build logs: one per Lean file, and the axiom receipt.
 
 ## Environment
 
@@ -98,15 +115,3 @@ Note on the card text: the issue states Lean 4.34.1 with Mathlib at
 platform default recorded in the project lakefile, is Lean 4.33.1 with that same
 Mathlib commit. The 4.34.1 in the card text appears to be a transcription slip and is
 flagged for correction.
-
-## Provenance
-
-Certificate tables: produced by the campaign of 16-17 December 2026 from the
-elimination witnesses in cq2_exact_J*.json. Re-verification: 21 December 2026.
-All files are committed to this repository; the checker can be re-run by a reader with
-
-    python3 verify/verify_certificates.py
-
-from this directory, with model/cq2.py (the platform model, transcribed from the Lean
-definitions) on the import path. Both files are pure standard library: no numpy, no
-scipy, no floating point.

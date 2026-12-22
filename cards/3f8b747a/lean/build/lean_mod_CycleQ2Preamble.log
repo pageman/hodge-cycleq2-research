@@ -1,0 +1,35 @@
+=== environment ===
+date: 2026-12-22T22:07:35Z
+file: /workspace/leanenv/CycleQ2Preamble.lean
+module: CycleQ2Preamble
+=== build ===
+CycleQ2Preamble.lean:163:64: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sF_apply, s6get, sunit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleQ2Preamble.lean:293:8: warning: Unused tactic linter: `all_goals rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleQ2Preamble.lean:293:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+
+real	0m47.159s
+user	0m6.103s
+sys	0m2.476s
+=== exit status: 0 ===

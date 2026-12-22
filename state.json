@@ -2,13 +2,13 @@
   "loop": {
     "objective": "settle every open CycleQ2 theorem obligation, with independent verification; start from the certificates already computed",
     "backlog_repo": "pageman/hodge-cycleq2-research",
-    "last_scan": "2026-12-21T09:58:04Z",
+    "last_scan": "2026-12-22T20:49:28Z",
     "next_task": {
       "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
       "issue": 3,
       "action": "prove",
       "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_monomials_impossible",
-      "selected": "2026-12-21T09:58:04Z"
+      "selected": "2026-12-22T20:49:30Z"
     },
     "runs": [
       {
@@ -28,6 +28,12 @@
         "status": "in_progress",
         "note": "independent verifier final verdict PASS (all ten certificates valid, exhaustive over 2516 columns and 3003 F^2 multiples each; model transcribed from the Lean sources; perturbation and strengthening probes pass). Three recorded discrepancies: D1 the 145-row raw table and the shadow_J3 certificate are different functionals, both valid for X2^3, so each branch of the combined proof needs its own valid certificate; D2 the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; D3 the card's Lean theorem is still sorry - monomials_statement.lean is the file to fill in. Plan and README corrected; evidence committed at 4be5580f64bc.",
         "at": "2026-12-21T10:45:23Z"
+      },
+      {
+        "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
+        "status": "in_progress",
+        "note": "attempt 2 selected on 2026-12-22T20:49:30Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_monomials_impossible (action prove, readiness certificate_verified)",
+        "at": "2026-12-22T20:49:30Z"
       }
     ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
@@ -56,9 +62,9 @@
       "issue": 3,
       "action": "prove",
       "status": "in_progress",
-      "attempts": 1,
-      "last_update": "2026-12-21T10:45:23Z",
-      "note": "independent verifier final verdict PASS (all ten certificates valid, exhaustive over 2516 columns and 3003 F^2 multiples each; model transcribed from the Lean sources; perturbation and strengthening probes pass). Three recorded discrepancies: D1 the 145-row raw table and the shadow_J3 certificate are different functionals, both valid for X2^3, so each branch of the combined proof needs its own valid certificate; D2 the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; D3 the card's Lean theorem is still sorry - monomials_statement.lean is the file to fill in. Plan and README corrected; evidence committed at 4be5580f64bc.",
+      "attempts": 2,
+      "last_update": "2026-12-22T20:49:30Z",
+      "note": "independent verifier final verdict PASS (all ten certificates valid, exhaustive over 2516 columns and 3003 F^2 multiples each; model transcribed from the Lean sources; perturbation and strengthening probes pass). Three recorded discrepancies: D1 the 145-row raw table and the shadow_J3 certificate are different functionals, both valid for X2^3, so each branch of the combined proof needs its own valid certificate; D2 the auxiliary 126-row cq2_x2cube_psi_table.json is not a certificate and must not be read by the generators; D3 the card's Lean theorem is still sorry - monomials_statement.lean is the file to fill in. Plan and README corrected; evidence committed at 4be5580f64bc. | attempt 2 selected on 2026-12-22T20:49:30Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_monomials_impossible (action prove, readiness certificate_verified)",
       "readiness": "certificate_verified"
     },
     "2d117452-dcc3-5f8e-80d1-7957fa27e6cb": {

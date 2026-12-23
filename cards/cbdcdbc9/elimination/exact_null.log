@@ -1,0 +1,14 @@
+support 414 rows (target row 4885)
+built the 413 x 7143 system  0s
+rank over F101 of the selected rows: 413 of 413  2s
+solving the 413 x 413 square system over Q ...
+Traceback (most recent call last):
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/elimination/exact_null.py", line 167, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/elimination/exact_null.py", line 115, in main
+    beta = solve_over_q(A, bb)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/elimination/exact_null.py", line 36, in solve_over_q
+    raise ZeroDivisionError("singular system")
+ZeroDivisionError: singular system

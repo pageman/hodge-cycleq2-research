@@ -1,0 +1,10 @@
+=== environment ===
+date: 2026-12-23T06:45:11Z
+file: /workspace/leanenv/Sol_X2Sixth_close_j2.lean
+module: Sol_X2Sixth_close_j2
+=== build ===
+
+real	0m56.588s
+user	0m35.855s
+sys	0m1.918s
+=== exit status: 0 ===

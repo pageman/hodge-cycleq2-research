@@ -1,0 +1,5 @@
+[    1.2s] exact rational omega^T A on 400 sampled columns: 0 non-zero
+[    1.2s] omega . b (exact rational) = 6369770552932251624205108164482705378013801383328369627400873294963790082494856907684938942381528/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835
+[    1.3s] omega mod 101: 0 of 7143 columns have a non-zero left-null pairing
+[    1.3s] omega mod 101 . b = 4 (mod 101)
+[    1.3s] RESULT: exact omega^T A = 0 on the sample: True ; omega.b != 0 exactly: True ; omega^T A = 0 mod 101 on all columns: True ; omega.b != 0 mod 101: True

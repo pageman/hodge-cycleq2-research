@@ -1,0 +1,47 @@
+A: 15424 x 7143, 224848 nonzeros, mod 13
+  col 0  rank 1  0s
+  col 500  rank 501  0s
+  col 1000  rank 1001  2s
+  col 1500  rank 1470  11s
+  col 2000  rank 1970  21s
+  col 3000  rank 2781  44s
+  col 3500  rank 3275  56s
+  col 4000  rank 3614  62s
+  col 4500  rank 3855  66s
+  col 5000  rank 4275  73s
+  col 6000  rank 4705  78s
+rank over F13: 5005  (column count 7143)  81s
+augmented column nonzero below the rank: 81 row(s)
+b outside im(A): True
+rank of [A|b]: 5006
+{
+  "modulus": 13,
+  "nrows": 15424,
+  "ncols": 7143,
+  "rank_A_over_F101": 5005,
+  "b_outside_image": true,
+  "witness_rows": [
+    6800,
+    6802,
+    6803,
+    6810,
+    6993,
+    7006,
+    7015,
+    7394,
+    7395,
+    7965,
+    7966,
+    7969,
+    7981,
+    7991,
+    8049,
+    8213,
+    8220,
+    8221,
+    8317,
+    8963
+  ],
+  "rank_augmented": 5006,
+  "seconds": 80.5
+}

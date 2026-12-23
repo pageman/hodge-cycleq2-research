@@ -1,0 +1,7 @@
+degree-13 columns: 7143
+column build 0.00s, 7 monomials
+PRODUCER reducer (degree 13): 0.00s -> 7 monomials
+MY reducer (degree 13): 0.00s -> 7 monomials
+same normal form? False
+first 3 mine: [((7, 0, 6, 1, 6, 8), Fraction(6, 1)), ((4, 1, 6, 2, 7, 8), Fraction(-3, 4)), ((4, 5, 6, 0, 5, 8), Fraction(180, 1))]
+first 3 prod: [((4, 5, 6, 0, 5, 8), Fraction(720, 1)), ((1, 6, 6, 1, 6, 8), Fraction(72, 1)), ((7, 0, 6, 1, 6, 8), Fraction(24, 1))]

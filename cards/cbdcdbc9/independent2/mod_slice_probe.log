@@ -1,0 +1,17 @@
+CycleQ2Preamble.lean         body length 147248  contiguous slice of the monolith: True
+Sol_X2Sixth.lean             no namespace header
+Sol_X2Sixth_act1.lean        body length 723519  contiguous slice of the monolith: False
+   first divergence at offset 200:
+      'ncrete answer.\n-/\n\nlemma contrib_hExp_4_0 : contrib hExp (S6.mk 0 0 9 6 0 13) 4 = [] := by rfl\nlemma contrib_hExp_4_1 : contrib hExp (S6.mk 0 0 9 6 6 7) 4 = [] := by rfl\nlemma contrib_hExp_4_2 : contr'
+Sol_X2Sixth_act2.lean        body length 457359  contiguous slice of the monolith: False
+   first divergence at offset 306400:
+      ':= by rfl\nlemma contrib_h2Exp3_0_713 : contrib (h2Exp 3) (S6.mk 25 0 0 1 0 2) 0 = [] := by rfl\nlemma contrib_h2Exp3_0_714 : contrib (h2Exp 3) (S6.mk 26 1 0 0 1 0) 0 = [] := by rfl\n\nlemma contrib0_cExp'
+Sol_X2Sixth_act3.lean        body length 426616  contiguous slice of the monolith: False
+   first divergence at offset 204600:
+      ' 0 0 1 0 2) 0 = [] := by rfl\nlemma contrib_h2Exp0_0_714 : contrib (h2Exp 0) (S6.mk 26 1 0 0 1 0) 0 = [] := by rfl\n\nlemma contrib_h2Exp4_0_0 : contrib (h2Exp 4) (S6.mk 0 0 9 6 0 13) 0 = [(S6.mk 1 0 0 5'
+Sol_X2Sixth_act4.lean        body length 458685  contiguous slice of the monolith: False
+   first divergence at offset 336000:
+      'by rfl\nlemma contrib0_cExp0_713 : contrib0 (cExp 0) (S6.mk 25 0 0 1 0 2) = [] := by rfl\nlemma contrib0_cExp0_714 : contrib0 (cExp 0) (S6.mk 26 1 0 0 1 0) = [] := by rfl\n\nlemma contrib0_cExp4_0 : contr'
+Sol_X2Sixth_close.lean       body length 238323  contiguous slice of the monolith: True
+
+SLICE-PROBE: FAIL

@@ -1,0 +1,45 @@
+source: 2 'end HodgeComputer.CycleQ2' lines, kept 1
+=== environment ===
+date: 2026-12-23T06:33:35Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+source: MY COPY /workspace/_hxn_work/verifier_scratch/card2b/fixed/Sol_X2Sixth_close.lean (package untouched)
+=== build ===
+
+real	9m22.401s
+user	5m6.339s
+sys	0m13.099s
+=== exit status: 0 ===
+=== environment ===
+date: 2026-12-23T06:42:57Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+source: MY COPY /workspace/_hxn_work/verifier_scratch/card2b/fixed/Sol_X2Sixth.lean (byte-identical to the package's mod/Sol_X2Sixth.lean: yes)
+=== build ===
+Sol_X2Sixth.lean:12:0: error: Invalid name after `end`: `HodgeComputer.CycleQ2` contains too many components
+
+Hint: Use current scope name `[anonymous]`:
+  e̵n̵d̵ ̵H̵o̵d̵g̵e̵C̵o̵m̵p̵u̵t̵e̵r̵.̵C̵y̵c̵l̵e̵Q̵2̵e̲n̲d̲ ̲[̲a̲n̲o̲n̲y̲m̲o̲u̲s̲]̲
+Sol_X2Sixth.lean:52:4: warning: Try `simp at hpsi` instead of `simpa using hpsi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible :
+  ¬∃ S W Q,
+      S = X 2 ^ 6 ∧
+        S ≠ 0 ∧
+          IsHomogeneous S 6 ∧
+            totalDegree S = 6 ∧
+              IsRelPrime F S ∧
+                (∀ (j : Fin 5), IsHomogeneous (W j) (6 + 7)) ∧
+                  IsHomogeneous Q (2 * 6 + 4) ∧
+                    IsCharacter 0 S ∧
+                      IsCharacter 1 Q ∧
+                        (∀ (j : Fin 5), IsCharacter (numeratorCharacter j) (W j)) ∧
+                          gradedLinear S W Q = gradedInhomogeneous S
+'HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m57.455s
+user	0m2.912s
+sys	0m2.375s
+=== exit status: 1 ===
+FIXED BUILD DONE

@@ -1,0 +1,8 @@
+rank over F101: 5005  (91s)
+augmented column nonzero below the rank: 108
+pivot rows include rhs rows: [4885, 4888]
+solving the pivot subsystem ...
+  solved in 3s
+||A x - b|| / ||b|| = 5.264653e+02   (nrows 15424, ncols 7143)
+nonzero entries of x: 366 of 5005;  max |x| = 764.033
+wrote pivot_float_solution.json

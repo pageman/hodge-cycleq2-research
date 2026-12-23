@@ -1,0 +1,59 @@
+monolith declarations: 11547  module declarations: 11547
+names only in monolith: []
+names only in modules : []
+
+STATEMENT differences: 0
+PROOF-BODY differences: 7
+    HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible
+      mono: := ℂ) (2 : Fin 6)) ^ (6 : ℕ) ∧
+      S ≠ 0 ∧ S.IsHomogeneous 6 ∧ S.totalDegree = 6 ∧
+      IsRelPrime F S ∧
+      (∀ j, (W j).IsHomogeneous (6 + 7)) ∧
+      Q.I
+      mod : := ℂ) (2 : Fin 6)) ^ (6 : ℕ) ∧
+      S ≠ 0 ∧ S.IsHomogeneous 6 ∧ S.totalDegree = 6 ∧
+      IsRelPrime F S ∧
+      (∀ j, (W j).IsHomogeneous (6 + 7)) ∧
+      Q.I
+    chartDivergence_eq
+      mono: := ℂ) (2 : Fin 6)) ^ (6 : ℕ)) W
+      = asN (∑ j ∈ (Finset.univ : Finset (Fin 5)),
+        (mlsumS hExp * pderiv j.succ (cast5 (W j))
+          - mlsumS (h2Exp 
+      mod : := ℂ) (2 : Fin 6)) ^ (6 : ℕ)) W
+      = asN (∑ j ∈ (Finset.univ : Finset (Fin 5)),
+        (mlsumS hExp * pderiv j.succ (cast5 (W j))
+          - mlsumS (h2Exp 
+    contrib0_cExp2_714
+      mono: := by rfl
+      mod : := by rfl
+
+end HodgeComputer.CycleQ2
+    contrib0_cExp3_714
+      mono: := by rfl
+      mod : := by rfl
+
+end HodgeComputer.CycleQ2
+    contrib0_cExp4_714
+      mono: := by rfl
+      mod : := by rfl
+
+end HodgeComputer.CycleQ2
+    contrib0_f2Exp_714
+      mono: := by rfl
+
+set_option maxHeartbeats 40000000
+set_option maxRecDepth 200000
+
+/-! ## Section 7.  The vanishing of the functional on the chart divergence.
+
+Each of
+      mod : := by rfl
+
+set_option maxHeartbeats 40000000
+set_option maxRecDepth 200000
+
+end HodgeComputer.CycleQ2
+declarations whose proof body is EMPTY in the monolith: 4 ['S6', 'contrib', 'contrib0', 'mlpderivS']
+
+BODY-PROBE: FAIL

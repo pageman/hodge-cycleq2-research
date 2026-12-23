@@ -1,0 +1,7 @@
+monolith declarations: 11547  module declarations: 11547
+names only in monolith: []
+names only in modules : []
+STATEMENT differences: 0
+PROOF-BODY differences: 0
+
+BODY-PROBE-v3: PASS - identical statement AND proof body for all 11547 declarations; the only difference in the whole tree is the two receipt lines (#check, #print axioms) appended to the statement module

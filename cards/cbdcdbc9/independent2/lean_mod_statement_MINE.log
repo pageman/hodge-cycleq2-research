@@ -1,0 +1,27 @@
+=== environment ===
+date: 2026-12-23T06:32:55Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+module source: /workspace/leanenv/Sol_X2Sixth.lean  (byte-identical to /workspace/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/lean/mod/Sol_X2Sixth.lean: yes)
+=== build ===
+Sol_X2Sixth.lean:1:0: error: unknown module prefix 'Sol_X2Sixth_close'
+
+No directory 'Sol_X2Sixth_close' or file 'Sol_X2Sixth_close.olean' in the search path entries:
+/workspace/_hxn_work/verifier_scratch/card2b/oleans
+/workspace/leanenv/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/Cli/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/batteries/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/Qq/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/aesop/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/proofwidgets/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/importGraph/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/plausible/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/packages/mathlib/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/leanenv/.lake/build/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean
+/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean
+
+real	0m14.770s
+user	0m0.165s
+sys	0m0.393s
+=== exit status: 1 ===

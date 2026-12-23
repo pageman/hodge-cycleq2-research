@@ -1,0 +1,35 @@
+matrix 15424 x 7143, 224848 nonzeros (0.2s)
+  row     0/15424  pivots=1  basis nnz avg=5.0  hits=0  work=0.00e+00  0s
+  row   500/15424  pivots=478  basis nnz avg=25.0  hits=1610  work=3.57e+04  0s
+  row  1000/15424  pivots=923  basis nnz avg=27.3  hits=4239  work=1.02e+05  0s
+  row  1500/15424  pivots=1395  basis nnz avg=33.7  hits=8291  work=2.36e+05  0s
+  row  2000/15424  pivots=1871  basis nnz avg=42.9  hits=15330  work=5.37e+05  1s
+  row  2500/15424  pivots=2320  basis nnz avg=53.9  hits=29844  work=1.24e+06  1s
+  row  3000/15424  pivots=2733  basis nnz avg=64.1  hits=53788  work=2.64e+06  2s
+  row  3500/15424  pivots=3076  basis nnz avg=66.1  hits=78109  work=4.20e+06  2s
+  row  4000/15424  pivots=3401  basis nnz avg=71.5  hits=110885  work=6.71e+06  3s
+  row  4500/15424  pivots=3747  basis nnz avg=77.5  hits=153499  work=9.98e+06  4s
+  row  5000/15424  pivots=4049  basis nnz avg=83.1  hits=212949  work=1.49e+07  6s
+  row  5500/15424  pivots=4288  basis nnz avg=87.1  hits=296800  work=2.26e+07  8s
+  row  6000/15424  pivots=4517  basis nnz avg=87.5  hits=341652  work=2.59e+07  10s
+  row  6500/15424  pivots=4655  basis nnz avg=87.4  hits=386122  work=2.93e+07  11s
+  row  7000/15424  pivots=4802  basis nnz avg=86.7  hits=431420  work=3.27e+07  12s
+  row  7500/15424  pivots=4906  basis nnz avg=86.0  hits=479233  work=3.64e+07  13s
+  row  8000/15424  pivots=4961  basis nnz avg=85.6  hits=525607  work=3.97e+07  15s
+  row  8500/15424  pivots=4992  basis nnz avg=85.4  hits=566895  work=4.26e+07  16s
+  row  9000/15424  pivots=4997  basis nnz avg=85.3  hits=617821  work=4.61e+07  17s
+  row  9500/15424  pivots=5002  basis nnz avg=85.3  hits=648482  work=4.81e+07  18s
+  row 10000/15424  pivots=5005  basis nnz avg=85.2  hits=687882  work=5.09e+07  19s
+  row 10500/15424  pivots=5005  basis nnz avg=85.2  hits=720204  work=5.31e+07  20s
+  row 11000/15424  pivots=5005  basis nnz avg=85.2  hits=764858  work=5.65e+07  21s
+  row 11500/15424  pivots=5005  basis nnz avg=85.2  hits=818568  work=6.07e+07  23s
+  row 12000/15424  pivots=5005  basis nnz avg=85.2  hits=857341  work=6.37e+07  24s
+  row 12500/15424  pivots=5005  basis nnz avg=85.2  hits=917133  work=6.83e+07  26s
+  row 13000/15424  pivots=5005  basis nnz avg=85.2  hits=969956  work=7.25e+07  28s
+  row 13500/15424  pivots=5005  basis nnz avg=85.2  hits=991445  work=7.38e+07  28s
+  row 14000/15424  pivots=5005  basis nnz avg=85.2  hits=1008095  work=7.46e+07  29s
+  row 14500/15424  pivots=5005  basis nnz avg=85.2  hits=1029873  work=7.61e+07  30s
+  row 15000/15424  pivots=5005  basis nnz avg=85.2  hits=1067312  work=7.91e+07  31s
+RANK(A) over F101 = 5005  (32s)
+basis nnz avg = 85.2, max = 333
+rank of [A|b] over F101 = 5006 (b is outside the image iff the augmented rank is rank(A)+1)

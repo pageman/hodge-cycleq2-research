@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/elimination/float_consistency.py", line 42, in <module>
+    test("mod-p greedy support", S)
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/elimination/float_consistency.py", line 33, in test
+    resid = b - s * (Vt.T @ (U.T @ b))
+            ~~^~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (7143,) (429,) 

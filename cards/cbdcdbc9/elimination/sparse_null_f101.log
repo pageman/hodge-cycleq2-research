@@ -1,0 +1,16 @@
+A: 15424 x 7143, 224848 nonzeros, mod 101
+right-hand-side rows: [4885, 4888]
+candidates 15423 rows, built in 0s
+  step 0: pivot col 612, row 4887, residual nnz 55  0s
+  step 50: pivot col 1160, row 522, residual nnz 142  2s
+  step 100: pivot col 1200, row 1409, residual nnz 196  6s
+  step 150: pivot col 1740, row 2003, residual nnz 208  8s
+  step 200: pivot col 1444, row 407, residual nnz 254  12s
+  step 250: pivot col 3457, row 4094, residual nnz 247  15s
+  step 300: pivot col 4311, row 4692, residual nnz 222  18s
+  step 350: pivot col 3247, row 4644, residual nnz 162  21s
+  step 400: pivot col 6028, row 6484, residual nnz 77  22s
+phase 1: 429 rows selected, residual nnz 0  23s
+phase 2: rank 429 of the 7143 x 429 system  24s
+support 346  equations failed: 409  y . b = 75  29s
+the vector does not annihilate the columns

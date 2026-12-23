@@ -1,0 +1,22 @@
+===== RUNNING farkas_exact_check =====
+exit=127 farkas_exact_check
+===== RUNNING farkas_full_exact =====
+exit=127 farkas_full_exact
+===== RUNNING verifier_card2 =====
+exit=127 verifier_card2
+===== RUNNING lean_data_check =====
+exit=127 lean_data_check
+===== RUNNING rank_check =====
+exit=127 rank_check
+ALL DONE
+===== RUNNING farkas_exact_check =====
+exit=0 farkas_exact_check  elapsed=2s
+===== RUNNING farkas_full_exact =====
+exit=0 farkas_full_exact  elapsed=2s
+===== RUNNING verifier_card2 =====
+exit=0 verifier_card2  elapsed=94s
+===== RUNNING lean_data_check =====
+exit=0 lean_data_check  elapsed=2s
+===== RUNNING rank_check =====
+exit=0 rank_check  elapsed=32s
+ALL DONE

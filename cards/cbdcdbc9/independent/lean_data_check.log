@@ -1,0 +1,28 @@
+[    0.7s] PASS  LEAN-ROWS-COUNT: the Lean table has as many rows as the certificate :: lean 715, certificate 715
+[    0.7s] PASS  LEAN-ROWS-EXPONENTS: Lean exponents = certificate exponents, in order :: first mismatch at None
+[    0.7s] PASS  LEAN-ROWS-WEIGHTS-EXACT: the Lean weight is exactly 2 x the certificate scaled weight (so psi_lean = 2 x denominator x psi_certificate) :: first row: lean -681432396349778152258559258184254989970357405905335145212317249670738145817539521210549588575351481863042435261871188017152000, certificate -340716198174889076129279629092127494985178702952667572606158624835369072908769760605274794287675740931521217630935594008576000
+[    0.7s] PASS  LEAN-EXPF: the Lean's F equals the platform's F :: 9 monomials
+[    0.7s] PASS  LEAN-EXPS: the Lean's S is X2^6 :: [((0, 0, 6, 0, 0, 0), Fraction(1, 1))]
+[    0.7s] PASS  LEAN-EXPSRC: the Lean's sparseSource equals the platform's :: [((6, 2, 3, 2, 2, 1), Fraction(-9, 1)), ((1, 2, 6, 3, 2, 2), Fraction(1, 2))]
+[    0.7s] monomial lists: hExp 9, h2Exp 9, cExp 9, f2Exp 81
+[    2.5s] PASS  LEAN-CONTRIB-F2-PRESENT: all 715 contrib0_f2Exp lemmas were found :: 715 found
+[    2.6s] PASS  LEAN-CONTRIB-F2: every contrib0_f2Exp list equals my contrib0 (F^2) r :: 715 lemmas match exactly (same order, same values)
+[    2.9s] PASS  LEAN-CONTRIB-HEXP-1: every contrib_hExp_1 list equals my contrib (N^2 S) r 1 :: 715 lemmas match exactly (same order, same values)
+[    3.3s] PASS  LEAN-CONTRIB-HEXP-2: every contrib_hExp_2 list equals my contrib (N^2 S) r 2 :: 715 lemmas match exactly (same order, same values)
+[    3.5s] PASS  LEAN-CONTRIB-HEXP-3: every contrib_hExp_3 list equals my contrib (N^2 S) r 3 :: 715 lemmas match exactly (same order, same values)
+[    4.0s] PASS  LEAN-CONTRIB-HEXP-4: every contrib_hExp_4 list equals my contrib (N^2 S) r 4 :: 715 lemmas match exactly (same order, same values)
+[    4.4s] PASS  LEAN-CONTRIB-HEXP-5: every contrib_hExp_5 list equals my contrib (N^2 S) r 5 :: 715 lemmas match exactly (same order, same values)
+[    4.7s] PASS  LEAN-CONTRIB-H2EXP-0: every contrib_h2Exp0_0 list equals my contrib ((N S) (d_1 F)) r 0 :: 715 lemmas match exactly (same order, same values)
+[    5.2s] PASS  LEAN-CONTRIB-H2EXP-1: every contrib_h2Exp1_0 list equals my contrib ((N S) (d_2 F)) r 0 :: 715 lemmas match exactly (same order, same values)
+[    5.6s] PASS  LEAN-CONTRIB-H2EXP-2: every contrib_h2Exp2_0 list equals my contrib ((N S) (d_3 F)) r 0 :: 715 lemmas match exactly (same order, same values)
+[    5.9s] PASS  LEAN-CONTRIB-H2EXP-3: every contrib_h2Exp3_0 list equals my contrib ((N S) (d_4 F)) r 0 :: 715 lemmas match exactly (same order, same values)
+[    6.2s] PASS  LEAN-CONTRIB-H2EXP-4: every contrib_h2Exp4_0 list equals my contrib ((N S) (d_5 F)) r 0 :: 715 lemmas match exactly (same order, same values)
+[    7.0s] PASS  LEAN-CONTRIB-CEXP-0: every contrib0_cExp0 list equals my contrib0 C_0 r :: 715 lemmas match exactly (same order, same values)
+[    8.6s] PASS  LEAN-CONTRIB-CEXP-1: every contrib0_cExp1 list equals my contrib0 C_1 r :: 715 lemmas match exactly (same order, same values)
+[    9.5s] PASS  LEAN-CONTRIB-CEXP-2: every contrib0_cExp2 list equals my contrib0 C_2 r :: 715 lemmas match exactly (same order, same values)
+[   10.2s] PASS  LEAN-CONTRIB-CEXP-3: every contrib0_cExp3 list equals my contrib0 C_3 r :: 715 lemmas match exactly (same order, same values)
+[   10.9s] PASS  LEAN-CONTRIB-CEXP-4: every contrib0_cExp4 list equals my contrib0 C_4 r :: 715 lemmas match exactly (same order, same values)
+[   11.4s] PASS  LEAN-DESCENT-IDENTITY: the Lean's own lists cancel exactly for every degree-16 monomial :: 291 coupling monomials, exact zeros
+[   12.4s] PASS  LEAN-CHART-IDENTITY: the Lean's own lists cancel exactly for every certificate row and every slot :: 5 x 715 rows, exact zeros
+[   12.4s] ======================================================================
+[   12.4s] SUMMARY: 25 checks, 25 passed, 0 failed

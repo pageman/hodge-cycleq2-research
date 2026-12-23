@@ -1,0 +1,14 @@
+=== environment ===
+date: 2026-12-23T06:22:39Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+module source: /workspace/leanenv/Sol_X2Sixth_close.lean  (byte-identical to /workspace/_hxn_work/worktrees/cbdcdbc9/cards/cbdcdbc9/lean/mod/Sol_X2Sixth_close.lean: yes)
+=== build ===
+Sol_X2Sixth_close.lean:132:0: error: Invalid name after `end`: `HodgeComputer.CycleQ2` contains too many components
+
+Hint: Use current scope name `[anonymous]`:
+  e̵n̵d̵ ̵H̵o̵d̵g̵e̵C̵o̵m̵p̵u̵t̵e̵r̵.̵C̵y̵c̵l̵e̵Q̵2̵e̲n̲d̲ ̲[̲a̲n̲o̲n̲y̲m̲o̲u̲s̲]̲
+
+real	10m15.985s
+user	5m57.652s
+sys	0m7.744s
+=== exit status: 1 ===

@@ -1,0 +1,9 @@
+certificate rows: 715  scale factor D = 4022052099850523166766130494167427582808423710155073685429359220961660744905073966730941322957975945793792353332884275200000
+regenerated length: 2454072  delivered length: 2454072
+identical: True
+sha256 regenerated: 393608eb95443f36592178e0aa95d68e46fba95d6b332764fe5760cc12241cf9
+sha256 delivered : 393608eb95443f36592178e0aa95d68e46fba95d6b332764fe5760cc12241cf9
+
+module files: ['CycleQ2Preamble.lean', 'Sol_X2Sixth.lean', 'Sol_X2Sixth_act1.lean', 'Sol_X2Sixth_act2.lean', 'Sol_X2Sixth_act3.lean', 'Sol_X2Sixth_act4.lean', 'Sol_X2Sixth_close.lean']
+
+GEN-REGEN: PASS

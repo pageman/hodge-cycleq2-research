@@ -1,0 +1,6 @@
+setup 0.1s, 7143 columns
+  col 0  0.0s  nnz=7
+  col 50  0.1s  nnz=7
+  col 100  0.1s  nnz=10
+  col 150  0.2s  nnz=10
+200 reductions in 0.2s -> projected 7143: 7s

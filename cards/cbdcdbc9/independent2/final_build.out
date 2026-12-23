@@ -1,0 +1,33 @@
+removed 1 stray 'end HodgeComputer.CycleQ2' line(s)
+=== environment ===
+date: 2026-12-23T06:44:25Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+source: MY COPY /workspace/_hxn_work/verifier_scratch/card2b/fixed2/Sol_X2Sixth.lean
+        (the package's mod/Sol_X2Sixth.lean with the stray 'end' line removed;
+         the rest is byte-identical: yes)
+=== build ===
+Sol_X2Sixth.lean:51:4: warning: Try `simp at hpsi` instead of `simpa using hpsi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible :
+  ¬∃ S W Q,
+      S = X 2 ^ 6 ∧
+        S ≠ 0 ∧
+          IsHomogeneous S 6 ∧
+            totalDegree S = 6 ∧
+              IsRelPrime F S ∧
+                (∀ (j : Fin 5), IsHomogeneous (W j) (6 + 7)) ∧
+                  IsHomogeneous Q (2 * 6 + 4) ∧
+                    IsCharacter 0 S ∧
+                      IsCharacter 1 Q ∧
+                        (∀ (j : Fin 5), IsCharacter (numeratorCharacter j) (W j)) ∧
+                          gradedLinear S W Q = gradedInhomogeneous S
+'HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	1m8.133s
+user	0m3.212s
+sys	0m2.187s
+=== exit status: 0 ===
+FINAL BUILD DONE

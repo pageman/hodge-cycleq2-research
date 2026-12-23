@@ -1,0 +1,17 @@
+monolith declarations: 11547  modules: {'CycleQ2Preamble.lean': 97, 'Sol_X2Sixth.lean': 1, 'Sol_X2Sixth_act1.lean': 2860, 'Sol_X2Sixth_act2.lean': 2860, 'Sol_X2Sixth_act3.lean': 2860, 'Sol_X2Sixth_act4.lean': 2860, 'Sol_X2Sixth_close.lean': 4, 'Sol_X2Sixth_close_j0.lean': 1, 'Sol_X2Sixth_close_j1.lean': 1, 'Sol_X2Sixth_close_j2.lean': 1, 'Sol_X2Sixth_close_j3.lean': 1, 'Sol_X2Sixth_close_j4.lean': 1}
+names in monolith only: 0 []
+names in modules only  : 0 []
+names in both          : 11547
+shared names with DIFFERENT statement text: 0
+names declared in MORE THAN ONE module: 0 []
+names declared more than once in the monolith: 0 []
+  rows-table         found in modules: ['CycleQ2Preamble.lean']
+  expF               found in modules: ['CycleQ2Preamble.lean']
+  expS               found in modules: ['CycleQ2Preamble.lean']
+  expSrc             found in modules: ['CycleQ2Preamble.lean']
+  closing-constant   found in modules: ['CycleQ2Preamble.lean', 'Sol_X2Sixth.lean']
+
+occurrences of 'degree 22' in monolith: 0  'degree 28': 1
+   CycleQ2Preamble.lean         degree22=0 degree28=1
+
+MOD-FAITHFUL: PASS

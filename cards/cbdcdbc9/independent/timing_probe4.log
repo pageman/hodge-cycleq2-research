@@ -1,0 +1,11 @@
+  col 0  0.0s
+  col 1000  1.7s
+  col 2000  3.8s
+  col 3000  6.8s
+  col 4000  9.1s
+  col 5000  12.6s
+  col 6000  16.5s
+  col 7000  18.9s
+ALL 7143 reductions in 19.9s
+slowest: [(0.084, 6385, 11), (0.081, 5562, 79), (0.081, 5528, 79), (0.079, 6942, 74), (0.079, 5573, 46)]
+max nnz of a reduced column: 357

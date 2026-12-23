@@ -1,0 +1,20 @@
+monolith declarations: 11547  module declarations: 11547
+names only in monolith: []
+names only in modules : []
+
+STATEMENT differences: 0
+PROOF-BODY differences: 1
+    HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible
+      mono: := by
+  rintro ⟨S, W, Q, hS, h1, h2, h3, h4, h5, h6, h7, h8, h9, heq⟩
+  have hEq :
+      cast5 (gradedLinear ((MvPolynomial.X (R := ℂ) (2 : Fin 6)) ^ (6 : ℕ)) W Q)
+        = cast5 (gradedInhomogeneous
+      mod : := by
+  rintro ⟨S, W, Q, hS, h1, h2, h3, h4, h5, h6, h7, h8, h9, heq⟩
+  have hEq :
+      cast5 (gradedLinear ((MvPolynomial.X (R := ℂ) (2 : Fin 6)) ^ (6 : ℕ)) W Q)
+        = cast5 (gradedInhomogeneous
+declarations with an empty proof body in the monolith: 4 ['S6', 'mlpderivS', 'contrib', 'contrib0']
+
+BODY-PROBE-v2: FAIL

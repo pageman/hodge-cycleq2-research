@@ -1,0 +1,10 @@
+=== environment ===
+date: 2026-12-23T06:33:35Z
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+source: MY COPY /workspace/_hxn_work/verifier_scratch/card2b/fixed/Sol_X2Sixth_close.lean (package untouched)
+=== build ===
+
+real	9m22.401s
+user	5m6.339s
+sys	0m13.099s
+=== exit status: 0 ===

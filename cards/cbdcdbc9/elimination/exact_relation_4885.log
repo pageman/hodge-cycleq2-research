@@ -1,0 +1,5 @@
+target row 4885, support 429 rows
+pivot equations chosen over F101 (0s)
+exact solve done (5s), common denominator 124 digits
+equations checked: 7143, failures: 0
+VERDICT: PASS -- the target row is in the rational span of the support

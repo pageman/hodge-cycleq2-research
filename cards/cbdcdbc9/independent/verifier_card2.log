@@ -1,0 +1,39 @@
+[    0.1s] my transcription: F has 9 monomials; columns = 7143 (per slot [1428, 1425, 1431, 1431, 1428])
+[    0.2s] PASS  LEAN-F: model Fint == 2 * Lean F :: Fint has 9 monomials
+[    0.2s] PASS  LEAN-SRC: model src_int == 4 * Lean sparseSource :: src_int = {(6, 2, 3, 2, 2, 1): '-36', (1, 2, 6, 3, 2, 2): '2'}
+[    0.2s] PASS  LEAN-WEIGHTS: model WEIGHTS == sixthRootWeight :: (2, 1, 0, 3, 2, 1)
+[    0.2s] PASS  LEAN-PDERIV: model pderiv removes a factor (Lean pderiv semantics)
+[    0.2s] PASS  LEAN-NUMCHAR: model numeratorCharacter == 5 + sixthRootWeight (j+1) :: [0, 5, 2, 1, 0]
+[    0.4s] PASS  LEAN-CHAR: model char_of == weighted degree mod 6 (all degree-13 monomials) :: 8568 monomials compared
+[    4.6s] PASS  LEAN-UNKNOWN-DEGREE: model unknowns() uses degree 13 (the card's numerators) :: model unknowns() = 7143 columns of DEGREE [13] (cubed-card degrees); the card needs degree 13; the elimination scripts override it with Model13
+[   53.1s] PASS  COLUMN-EQ-DIRECT: every column == direct chartDivergence (all 7143) :: 0 mismatches
+[   53.1s] PASS  COLUMN-DEGREE-28: every column is homogeneous of degree 28 :: 0 monomials of wrong degree
+[   53.1s] PASS  COLUMN-CHAR-1: every column is of character 1 :: 0 monomials of wrong character
+[   53.1s] PASS  MODEL-COLUMN: model column == 4 * my column (all 7143) :: 0 mismatches
+[   53.4s] PASS  CERT-ROWS-DEGREE-28: every certificate row is a degree-28 monomial :: 715 rows
+[   53.4s] certificate: 715 raw monomials, denominator has 124 digits
+[   61.0s] PASS  CERT-COLUMNS: psi annihilates every one of the 7143 chart columns :: exact rational zeros
+[   61.0s] PASS  CERT-F2-MONOMIALS: F^2 has 45 monomials :: 45
+[   65.8s] PASS  CERT-DESCENT: psi annihilates every multiple of F^2 (all 20349 degree-16 monomials) :: exact rational zeros; 291 coupling points
+[   65.8s] PASS  CERT-RHS: psi(-S^2 * sparseSource) != 0 :: psi(-S^2*sparseSource) = -1592442638233062906051277041120676344503450345832092406850218323740947520623714226921234735595382/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835
+[   65.8s] PASS  CERT-RHS-VS-FILE: recorded y_dot_b == -4 * psi(-S^2 * sparseSource) :: y_dot_b = 6369770552932251624205108164482705378013801383328369627400873294963790082494856907684938942381528/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835 ; -4*psi(-S^2 src) = 6369770552932251624205108164482705378013801383328369627400873294963790082494856907684938942381528/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835
+[   74.5s] PASS  NEGCTL-1: perturbing one certificate weight makes the column check fail :: 2 columns now violate the annihilation condition
+[   78.7s] PASS  NEGCTL-2: perturbing one certificate weight makes the descent check fail (the descent check is discriminating) :: 4 degree-16 monomials now violate the F^2-descent condition
+[   78.7s] PASS  NEGCTL-3: a pderiv convention that ADDS a factor is detected as wrong :: wrong-sign column differs from the Lean column at (j=0, m=(1, 1, 0, 0, 4, 7))
+[   78.7s] PASS  NEGCTL-4: the functional is sensitive to the right-hand side: perturbing one coefficient of sparseSource changes psi(-S^2 sparseSource) :: psi(-S^2 src) = -1592442638233062906051277041120676344503450345832092406850218323740947520623714226921234735595382/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835 ; psi(-S^2 src + perturbation) = 17501357693132116051206453784779907229235544202439490750628205423318646713028052959204601872231176/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835
+[  130.0s] PASS  STRENGTHENING: psi annihilates the columns of ALL 42840 degree-13 monomials in all five slots (not only the 7143 of the card's system) :: 0 of 42840 columns are not annihilated
+[  130.2s] PASS  LEAN-FILE-EXISTS :: 13210 lines, 2454066 bytes
+[  130.5s] PASS  LEAN-NO-SORRY :: []
+[  130.5s] PASS  LEAN-NO-ADMIT :: []
+[  130.5s] PASS  LEAN-THEOREM-STATEMENT: the root theorem states the card's claim :: extracted: ¬ ∃ (S : AmbientPoly n) (W : Fin 5 → AmbientPoly n) (Q : AmbientPoly n), S = (MvPolynomial.X (R := ℂ) (2 : Fin 6)) ^ (6 : ℕ) ∧ S ≠ 0 ∧ S.IsHomogeneous 6 ∧ S.tot
+[  130.6s] PASS  LEAN-ROWS-COUNT: the Lean table has as many rows as the certificate :: lean 715, certificate 715
+[  130.6s] PASS  LEAN-ROWS-EXPONENTS: the Lean exponents are the certificate exponents, in order :: first mismatch: None
+[  130.6s] PASS  LEAN-ROWS-WEIGHTS: the Lean weights are a fixed multiple of the certificate weights :: ratio Lean/certificate = {Fraction(2, 1)}
+[  145.1s] PASS  SYSTEM-MATCH: my F^2-reduction of my columns reproduces elimination/system_f101.json entry by entry :: 0 of 7143 columns differ; first: None
+[  145.1s] PASS  MOD101-DENOMINATOR: the certificate denominator is invertible mod 101 :: denominator mod 101 = 43
+[  145.2s] PASS  MOD101-FARKAS: the certificate reduces to a left null vector of A over F101 (all 7143 columns) :: 0 columns with a non-zero left null pairing
+[  145.2s] PASS  MOD101-RHS: the right-hand side pairs non-trivially with it over F101 :: omega . b = 4 (mod 101)
+[  145.2s] ======================================================================
+[  145.2s] SUMMARY: 33 checks, 33 passed, 0 failed
+[  145.2s] psi(-S^2 * sparseSource) = -1592442638233062906051277041120676344503450345832092406850218323740947520623714226921234735595382/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835
+[  145.2s] recorded y_dot_b        = 6369770552932251624205108164482705378013801383328369627400873294963790082494856907684938942381528/706890543246273740725145703412104344206955175830178529448752802894211341730939459913383203635835

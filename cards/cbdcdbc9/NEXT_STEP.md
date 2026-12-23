@@ -37,11 +37,12 @@ statement change, so this is left to the human):
 
 It does not, and this is measured, not assumed: the single-file build is
 OOM-killed by the 5 GB cgroup limit after 20m16s (`lean/build/lean_Sol_X2Sixth.log`,
-exit status 137).  The proof is therefore compiled in seven modules, cut
+exit status 137).  The proof is therefore compiled in twelve modules, cut
 mechanically at the section markers by `lean/package_modular.py`:
 
     CycleQ2Preamble.lean       the definitions, the certificate table, the monomial algebra
     Sol_X2Sixth_act1..4.lean   the 11440 activity-resolution lemmas
+    Sol_X2Sixth_close_j0..j4.lean  the five heavy Section 7 lemmas, one module each
     Sol_X2Sixth_close.lean     the vanishing of the functional on the chart divergence
     Sol_X2Sixth.lean           the card's statement, with the axiom receipt
 
@@ -64,3 +65,11 @@ with the `by` missing - which Lean reads as a *term*, not a tactic, and
 reports as `unknown identifier 'simp'`.  The generator now checks for that
 class of mistake itself (`gen_card2.py --validate`: "every proof body is
 introduced by `by`"), and the file it emits is compiled, not assumed.
+
+## Where these lessons are stored
+
+In the agent's own memory as the topic `cycleq2-lean-packaging` (created
+2026-12-23; the memory service refuses a *new* topic with "Insufficient
+resources" once an agent's store holds 10 topics - that per-store cap, not
+the body size, is the cause), mirrored in the topic
+`research-study-production-pipeline`; and here, in `README.md` and this file.

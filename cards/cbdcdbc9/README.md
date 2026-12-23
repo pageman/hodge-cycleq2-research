@@ -168,6 +168,12 @@ rowSum at the second / 2) is
 
 which is non-zero, and that is what closes the theorem.
 
+The traps of this packaging - the 5 GB ceiling, the module cut, the file-scoped
+`set_option` budgets, the namespace-end trap, the root-theorem rule, the
+`lake env` cost, the generator's `:=`+tactic parse error - are recorded in
+the agent's own memory as the topic `cycleq2-lean-packaging`, and mirrored
+in the topic `research-study-production-pipeline`.
+
 ## The Lean build
 
 The file does not compile in one piece on this machine.  The single-file
@@ -183,11 +189,12 @@ Exit status 137 is 128 + SIGKILL: the kernel's own log says
 limit, not a proof error - the compiler was still elaborating, and it printed
 no error message.  The log is kept (`lean/build/lean_Sol_X2Sixth.log`).
 
-The same declarations are therefore compiled in seven modules (`lean/mod/`,
+The same declarations are therefore compiled in twelve modules (`lean/mod/`,
 cut by `lean/package_modular.py`):
 
     CycleQ2Preamble.lean   the definitions, the certificate table, the monomial algebra
     Sol_X2Sixth_act1..4.lean   the 11440 activity-resolution lemmas
+    Sol_X2Sixth_close_j0..j4.lean  the five heavy Section 7 lemmas, one module each
     Sol_X2Sixth_close.lean the vanishing of the functional on the chart divergence
     Sol_X2Sixth.lean       the card's statement, with the axiom receipt
 

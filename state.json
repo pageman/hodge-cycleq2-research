@@ -2,8 +2,14 @@
   "loop": {
     "objective": "settle every open CycleQ2 theorem obligation, with independent verification; start from the certificates already computed",
     "backlog_repo": "pageman/hodge-cycleq2-research",
-    "last_scan": "2026-12-22T20:49:44Z",
-    "next_task": null,
+    "last_scan": "2026-12-23T03:17:46Z",
+    "next_task": {
+      "card_id": "cbdcdbc9-3698-53f6-b431-49d4c4342407",
+      "issue": 2,
+      "action": "prove",
+      "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible",
+      "selected": "2026-12-23T03:17:51Z"
+    },
     "runs": [
       {
         "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
@@ -34,6 +40,12 @@
         "status": "verified",
         "note": "Lean 4.33.1 (Mathlib at the pinned commit 0df444a3): the card's theorem is proved and machine-checked. The ten branch modules, the preamble and the file that carries the card's statement verbatim compile with exit status 0 (cards/3f8b747a/lean/build/lean_mod_*.log); the axiom receipt reads \"'solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"; there is no sorry, no admit and no axiom declaration in the 35 generated files; the ten self-contained per-monomial files also compile with exit status 0 (lean/build/lean_J*.log). DISCOVERY: the single self-contained combined file (32 514 lines) does not fit this machine's 5 GB - the ten branches keep their proof terms in one elaboration environment and the compiler sat at the container ceiling (4 892-5 013 MB of a 4 876 MiB limit) for sixteen minutes without finishing (lean/build/lean_combined_rss.log) - so the same proof was checked in the modular packaging (the same declarations, statements and namespaces, split over a preamble module, ten branch modules and the statement file); the single file needs a bigger machine. DISCOVERY: a product monomial must be parenthesised as one factor wherever it is multiplied from the left, or the statement and the rewrite by S_eq differ by association rather than by mathematics; a modular packaging also needs its own 'noncomputable section'. NEEDS-APPROVAL: filing on prove2.me stays with the human (loop guardrail), and the issue text's 'Lean 4.34.1' is a transcription slip - the pinned environment is 4.33.1. Independent verification PASS (415 checks, 415 passed, 0 failed) with three findings D2-D4, all closed: cards/3f8b747a/independent3/VERDICT3.md.",
         "at": "2026-12-23T01:07:28Z"
+      },
+      {
+        "card_id": "cbdcdbc9-3698-53f6-b431-49d4c4342407",
+        "status": "in_progress",
+        "note": "attempt 1 selected on 2026-12-23T03:17:51Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible (action prove, readiness certificate_ready)",
+        "at": "2026-12-23T03:17:51Z"
       }
     ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
@@ -52,10 +64,10 @@
     "cbdcdbc9-3698-53f6-b431-49d4c4342407": {
       "issue": 2,
       "action": "prove",
-      "status": "open",
-      "attempts": 0,
-      "last_update": null,
-      "note": "Exact full-system certificate for the pole-order-two upgrade S = X2^6: A of size 15424 x 7143 with 224848 nonzero integer entries, rank over F101 equal to the column count 7143, and b outside the image with witness row 7144. Not yet filed on the service. Confirm the figures against the corrected elimination before packaging.",
+      "status": "in_progress",
+      "attempts": 1,
+      "last_update": "2026-12-23T03:17:51Z",
+      "note": "Exact full-system certificate for the pole-order-two upgrade S = X2^6: A of size 15424 x 7143 with 224848 nonzero integer entries, rank over F101 equal to the column count 7143, and b outside the image with witness row 7144. Not yet filed on the service. Confirm the figures against the corrected elimination before packaging. | attempt 1 selected on 2026-12-23T03:17:51Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_six_X2_sixth_impossible (action prove, readiness certificate_ready)",
       "readiness": "certificate_ready"
     },
     "3f8b747a-4e5a-5ca9-a797-216be9834012": {

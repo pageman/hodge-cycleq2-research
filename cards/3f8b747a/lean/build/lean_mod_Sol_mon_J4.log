@@ -1,5 +1,5 @@
 === environment ===
-date: 2026-12-22T22:20:55Z
+date: 2026-12-23T00:41:10Z
 file: /workspace/leanenv/Sol_mon_J4.lean
 module: Sol_mon_J4
 === build ===
@@ -40,7 +40,7 @@ Sol_mon_J4.lean:2909:4: warning: Try `simp at hpsi` instead of `simpa using hpsi
 
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
 
-real	3m13.606s
-user	2m28.426s
-sys	0m3.247s
+real	2m56.280s
+user	2m19.355s
+sys	0m3.070s
 === exit status: 0 ===

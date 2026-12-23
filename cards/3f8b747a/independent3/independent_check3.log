@@ -1,0 +1,498 @@
+
+========================================================================================================
+0.  PROVENANCE -- the platform sources my model was transcribed from
+========================================================================================================
+    Def_DiamondCertificate.lean                    sha256 e68f8c21bf177a42393f267c  2167 bytes
+    Def_HodgeComputerCycleQ2.lean                  sha256 468dd3a70aa63f09a3113cf1  1667 bytes
+    Def_HodgeComputerCycleQ2Character.lean         sha256 0afcec6a5cb0fcdc56799eba  786 bytes
+    Def_HodgeComputerCycleQ2ChartDivergence.lean   sha256 b1bf7c9114ff6fdddb3451ad  1256 bytes
+    Def_HodgeComputerCycleQ2ExplicitSource.lean    sha256 3423aba319b227d90c90e2a8  1293 bytes
+    Def_HodgeComputerCycleQ2GradedLinear.lean      sha256 e96e0f5172b94811ade01d10  905 bytes
+    Def_HodgeComputerCycleQ2NumeratorCharacter.lean sha256 66c2bbed74c11ceecfa788df  395 bytes
+    Def_HodgeComputerCycleQ2SparseSource.lean      sha256 9cfdbbf1041f18e0c99473ee  1157 bytes
+    Def_HodgeComputerNormalChart.lean              sha256 8b021380084a4db748de7dda  1296 bytes
+
+========================================================================================================
+A.  THE MODEL -- my transcription against the Lean files own base polynomials
+========================================================================================================
+[PASS] A1  expF == the platform F                                     9 monomials, identical: True
+[PASS] A2  expSrc == the platform sparseSource                        [((1, 2, 6, 3, 2, 2), Fraction(1, 2)), ((6, 2, 3, 2, 2, 1), Fraction(-9, 1))]
+[PASS] A3  normal F == pderiv 0 F                                     [((0, 0, 3, 1, 0, 1), Fraction(1, 2)), ((2, 1, 0, 1, 1, 0), Fraction(3, 2)), ((5, 0, 0, 0, 0, 0), Frac...
+
+========================================================================================================
+B.  THE MATHEMATICS -- the certificate functional of each monomial
+========================================================================================================
+[PASS] B1.J0 certificate annihilates every chart column               136 chart columns + 31 F^2 multiples, 0 non-zero
+[PASS] B2.J0 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 3/110591
+[PASS] B3.J0 certificate rhs.value == my psi(-S^2 src)                3/110591 vs 3/110591
+[PASS] B4.J0 certificate rhs exponents == S^2 * sparseSource          (6, 2, 3, 2, 8, 1) / (1, 2, 6, 3, 8, 2)
+[PASS] B1.J1 certificate annihilates every chart column               86 chart columns + 24 F^2 multiples, 0 non-zero
+[PASS] B2.J1 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = -3981288/276481
+[PASS] B3.J1 certificate rhs.value == my psi(-S^2 src)                -3981288/276481 vs -3981288/276481
+[PASS] B4.J1 certificate rhs exponents == S^2 * sparseSource          (6, 2, 3, 4, 4, 3) / (1, 2, 6, 5, 4, 4)
+[PASS] B1.J2 certificate annihilates every chart column               173 chart columns + 29 F^2 multiples, 0 non-zero
+[PASS] B2.J2 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 166338722303081/1693440
+[PASS] B3.J2 certificate rhs.value == my psi(-S^2 src)                166338722303081/1693440 vs 166338722303081/1693440
+[PASS] B4.J2 certificate rhs exponents == S^2 * sparseSource          (6, 2, 5, 6, 2, 1) / (1, 2, 8, 7, 2, 2)
+[PASS] B1.J3 certificate annihilates every chart column               171 chart columns + 35 F^2 multiples, 0 non-zero
+[PASS] B2.J3 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 456193/124415
+[PASS] B3.J3 certificate rhs.value == my psi(-S^2 src)                456193/124415 vs 456193/124415
+[PASS] B4.J3 certificate rhs exponents == S^2 * sparseSource          (6, 2, 9, 2, 2, 1) / (1, 2, 12, 3, 2, 2)
+[PASS] B1.J4 certificate annihilates every chart column               144 chart columns + 29 F^2 multiples, 0 non-zero
+[PASS] B2.J4 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 497657/10
+[PASS] B3.J4 certificate rhs.value == my psi(-S^2 src)                497657/10 vs 497657/10
+[PASS] B4.J4 certificate rhs exponents == S^2 * sparseSource          (6, 4, 3, 4, 4, 1) / (1, 4, 6, 5, 4, 2)
+[PASS] B1.J5 certificate annihilates every chart column               155 chart columns + 36 F^2 multiples, 0 non-zero
+[PASS] B2.J5 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = -13824/7
+[PASS] B3.J5 certificate rhs.value == my psi(-S^2 src)                -13824/7 vs -13824/7
+[PASS] B4.J5 certificate rhs exponents == S^2 * sparseSource          (8, 2, 3, 2, 6, 1) / (3, 2, 6, 3, 6, 2)
+[PASS] B1.J6 certificate annihilates every chart column               183 chart columns + 42 F^2 multiples, 0 non-zero
+[PASS] B2.J6 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = -41018203/2130048
+[PASS] B3.J6 certificate rhs.value == my psi(-S^2 src)                -41018203/2130048 vs -41018203/2130048
+[PASS] B4.J6 certificate rhs exponents == S^2 * sparseSource          (8, 2, 3, 4, 2, 3) / (3, 2, 6, 5, 2, 4)
+[PASS] B1.J7 certificate annihilates every chart column               177 chart columns + 33 F^2 multiples, 0 non-zero
+[PASS] B2.J7 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = -41471/5
+[PASS] B3.J7 certificate rhs.value == my psi(-S^2 src)                -41471/5 vs -41471/5
+[PASS] B4.J7 certificate rhs exponents == S^2 * sparseSource          (8, 4, 3, 4, 2, 1) / (3, 4, 6, 5, 2, 2)
+[PASS] B1.J8 certificate annihilates every chart column               152 chart columns + 38 F^2 multiples, 0 non-zero
+[PASS] B2.J8 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 2
+[PASS] B3.J8 certificate rhs.value == my psi(-S^2 src)                2/1 vs 2
+[PASS] B4.J8 certificate rhs exponents == S^2 * sparseSource          (10, 2, 3, 2, 4, 1) / (5, 2, 6, 3, 4, 2)
+[PASS] B1.J9 certificate annihilates every chart column               143 chart columns + 41 F^2 multiples, 0 non-zero
+[PASS] B2.J9 certificate does NOT annihilate -S^2*sparseSource        psi(-S^2 src) = 3/4
+[PASS] B3.J9 certificate rhs.value == my psi(-S^2 src)                3/4 vs 3/4
+[PASS] B4.J9 certificate rhs exponents == S^2 * sparseSource          (12, 2, 3, 2, 2, 1) / (7, 2, 6, 3, 2, 2)
+[PASS] B5  the size of the chart system (per monomial)                2516 character-restricted chart columns over the five slots + 499 F^2 multiples; 3003 degree-10 monomi...
+
+========================================================================================================
+C.  THE LEAN TRANSCRIPTION -- each self-contained branch file
+========================================================================================================
+[PASS] C1.J0 file expF/expS/expSrc == the platform                    expS = [((0, 0, 0, 0, 3, 0), Fraction(1, 1))]
+[PASS] C2.J0 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J0 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J0 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J0 every activity lemma == my own contrib/contrib0          2096 lemmas checked, 0 mismatching
+[PASS] C6.J0 the ring step: every slot coefficient vanishes           136 chart slots + 31 F^2 slots, 0/0 non-zero
+[PASS] C7.J0 file rows == certificate rows (scalar multiple)          131 rows, scalar = 53496118960128
+[PASS] C8.J0 the FILE functional annihilates every column             136 chart columns + 31 F^2 multiples, 0 non-zero
+[PASS] C9.J0 the FILE functional does not annihilate -S^2 src         psi = 1451188224
+[PASS] C10.J0 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 1451188224, I compute 1451188224
+[PASS] C11.J0 the closing number in the theorem == psi_inhomogeneous  1451188224 vs 1451188224
+[PASS] C12.J0 inhList == mlmulS(mlmulS expS expS) expSrc              [((6, 2, 3, 2, 8, 1), Fraction(-9, 1)), ((1, 2, 6, 3, 8, 2), Fraction(1, 2))]
+[PASS] C13.J0 rowSum_A / rowSum_B == my row sums                      rowSum((6, 2, 3, 2, 8, 1)) = 0 (file 0), rowSum((1, 2, 6, 3, 8, 2)) = -2902376448 (file -2902376448)
+[PASS] C1.J1 file expF/expS/expSrc == the platform                    expS = [((0, 0, 0, 1, 1, 1), Fraction(1, 1))]
+[PASS] C2.J1 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J1 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J1 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J1 every activity lemma == my own contrib/contrib0          1552 lemmas checked, 0 mismatching
+[PASS] C6.J1 the ring step: every slot coefficient vanishes           86 chart slots + 24 F^2 slots, 0/0 non-zero
+[PASS] C7.J1 file rows == certificate rows (scalar multiple)          97 rows, scalar = 696572866944
+[PASS] C8.J1 the FILE functional annihilates every column             86 chart columns + 24 F^2 multiples, 0 non-zero
+[PASS] C9.J1 the FILE functional does not annihilate -S^2 src         psi = -10030552538112
+[PASS] C10.J1 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says -10030552538112, I compute -10030552538112
+[PASS] C11.J1 the closing number in the theorem == psi_inhomogeneous  -10030552538112 vs -10030552538112
+[PASS] C12.J1 inhList == mlmulS(mlmulS expS expS) expSrc              [((6, 2, 3, 4, 4, 3), Fraction(-9, 1)), ((1, 2, 6, 5, 4, 4), Fraction(1, 2))]
+[PASS] C13.J1 rowSum_A / rowSum_B == my row sums                      rowSum((6, 2, 3, 4, 4, 3)) = 0 (file 0), rowSum((1, 2, 6, 5, 4, 4)) = 20061105076224 (file 20061105076...
+[PASS] C1.J2 file expF/expS/expSrc == the platform                    expS = [((0, 0, 1, 2, 0, 0), Fraction(1, 1))]
+[PASS] C2.J2 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J2 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J2 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J2 every activity lemma == my own contrib/contrib0          2432 lemmas checked, 0 mismatching
+[PASS] C6.J2 the ring step: every slot coefficient vanishes           173 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C7.J2 file rows == certificate rows (scalar multiple)          152 rows, scalar = 5120962560
+[PASS] C8.J2 the FILE functional annihilates every column             173 chart columns + 29 F^2 multiples, 0 non-zero
+[PASS] C9.J2 the FILE functional does not annihilate -S^2 src         psi = 503008296244516944
+[PASS] C10.J2 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 503008296244516944, I compute 503008296244516944
+[PASS] C11.J2 the closing number in the theorem == psi_inhomogeneous  503008296244516944 vs 503008296244516944
+[PASS] C12.J2 inhList == mlmulS(mlmulS expS expS) expSrc              [((6, 2, 5, 6, 2, 1), Fraction(-9, 1)), ((1, 2, 8, 7, 2, 2), Fraction(1, 2))]
+[PASS] C13.J2 rowSum_A / rowSum_B == my row sums                      rowSum((6, 2, 5, 6, 2, 1)) = 0 (file 0), rowSum((1, 2, 8, 7, 2, 2)) = -1006016592489033888 (file -1006...
+[PASS] C1.J3 file expF/expS/expSrc == the platform                    expS = [((0, 0, 3, 0, 0, 0), Fraction(1, 1))]
+[PASS] C2.J3 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J3 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J3 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J3 every activity lemma == my own contrib/contrib0          2320 lemmas checked, 0 mismatching
+[PASS] C6.J3 the ring step: every slot coefficient vanishes           161 chart slots + 34 F^2 slots, 0/0 non-zero
+[PASS] C7.J3 file rows vs certificate rows                            DIFFERENT functionals: file 145 rows (support 145), certificate 154 rows (support 154)
+[PASS] C8.J3 the FILE functional annihilates every column             161 chart columns + 34 F^2 multiples, 0 non-zero
+[PASS] C9.J3 the FILE functional does not annihilate -S^2 src         psi = 225921215321919936
+[PASS] C10.J3 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 225921215321919936, I compute 225921215321919936
+[PASS] C11.J3 the closing number in the theorem == psi_inhomogeneous  225921215321919936 vs 225921215321919936
+[PASS] C12.J3 inhList == mlmulS(mlmulS expS expS) expSrc              [((6, 2, 9, 2, 2, 1), Fraction(-9, 1)), ((1, 2, 12, 3, 2, 2), Fraction(1, 2))]
+[PASS] C13.J3 rowSum_A / rowSum_B == my row sums                      rowSum((6, 2, 9, 2, 2, 1)) = 0 (file 0), rowSum((1, 2, 12, 3, 2, 2)) = -451842430643839872 (file -4518...
+[PASS] C1.J4 file expF/expS/expSrc == the platform                    expS = [((0, 1, 0, 1, 1, 0), Fraction(1, 1))]
+[PASS] C2.J4 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J4 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J4 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J4 every activity lemma == my own contrib/contrib0          2080 lemmas checked, 0 mismatching
+[PASS] C6.J4 the ring step: every slot coefficient vanishes           144 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C7.J4 file rows == certificate rows (scalar multiple)          130 rows, scalar = 311040
+[PASS] C8.J4 the FILE functional annihilates every column             144 chart columns + 29 F^2 multiples, 0 non-zero
+[PASS] C9.J4 the FILE functional does not annihilate -S^2 src         psi = 15479123328
+[PASS] C10.J4 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 15479123328, I compute 15479123328
+[PASS] C11.J4 the closing number in the theorem == psi_inhomogeneous  15479123328 vs 15479123328
+[PASS] C12.J4 inhList == mlmulS(mlmulS expS expS) expSrc              [((6, 4, 3, 4, 4, 1), Fraction(-9, 1)), ((1, 4, 6, 5, 4, 2), Fraction(1, 2))]
+[PASS] C13.J4 rowSum_A / rowSum_B == my row sums                      rowSum((6, 4, 3, 4, 4, 1)) = 0 (file 0), rowSum((1, 4, 6, 5, 4, 2)) = -30958246656 (file -30958246656)
+[PASS] C1.J5 file expF/expS/expSrc == the platform                    expS = [((1, 0, 0, 0, 2, 0), Fraction(1, 1))]
+[PASS] C2.J5 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J5 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J5 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J5 every activity lemma == my own contrib/contrib0          2512 lemmas checked, 0 mismatching
+[PASS] C6.J5 the ring step: every slot coefficient vanishes           155 chart slots + 36 F^2 slots, 0/0 non-zero
+[PASS] C7.J5 file rows == certificate rows (scalar multiple)          157 rows, scalar = 4334176304640
+[PASS] C8.J5 the FILE functional annihilates every column             155 chart columns + 36 F^2 multiples, 0 non-zero
+[PASS] C9.J5 the FILE functional does not annihilate -S^2 src         psi = -8559379033620480
+[PASS] C10.J5 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says -8559379033620480, I compute -8559379033620480
+[PASS] C11.J5 the closing number in the theorem == psi_inhomogeneous  -8559379033620480 vs -8559379033620480
+[PASS] C12.J5 inhList == mlmulS(mlmulS expS expS) expSrc              [((8, 2, 3, 2, 6, 1), Fraction(-9, 1)), ((3, 2, 6, 3, 6, 2), Fraction(1, 2))]
+[PASS] C13.J5 rowSum_A / rowSum_B == my row sums                      rowSum((8, 2, 3, 2, 6, 1)) = 0 (file 0), rowSum((3, 2, 6, 3, 6, 2)) = 17118758067240960 (file 17118758...
+[PASS] C1.J6 file expF/expS/expSrc == the platform                    expS = [((1, 0, 0, 1, 0, 1), Fraction(1, 1))]
+[PASS] C2.J6 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J6 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J6 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J6 every activity lemma == my own contrib/contrib0          3040 lemmas checked, 0 mismatching
+[PASS] C6.J6 the ring step: every slot coefficient vanishes           183 chart slots + 42 F^2 slots, 0/0 non-zero
+[PASS] C7.J6 file rows == certificate rows (scalar multiple)          190 rows, scalar = 9769315946397696
+[PASS] C8.J6 the FILE functional annihilates every column             183 chart columns + 42 F^2 multiples, 0 non-zero
+[PASS] C9.J6 the FILE functional does not annihilate -S^2 src         psi = -188127114816416256
+[PASS] C10.J6 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says -188127114816416256, I compute -188127114816416256
+[PASS] C11.J6 the closing number in the theorem == psi_inhomogeneous  -188127114816416256 vs -188127114816416256
+[PASS] C12.J6 inhList == mlmulS(mlmulS expS expS) expSrc              [((8, 2, 3, 4, 2, 3), Fraction(-9, 1)), ((3, 2, 6, 5, 2, 4), Fraction(1, 2))]
+[PASS] C13.J6 rowSum_A / rowSum_B == my row sums                      rowSum((8, 2, 3, 4, 2, 3)) = 0 (file 0), rowSum((3, 2, 6, 5, 2, 4)) = 376254229632832512 (file 3762542...
+[PASS] C1.J7 file expF/expS/expSrc == the platform                    expS = [((1, 1, 0, 1, 0, 0), Fraction(1, 1))]
+[PASS] C2.J7 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J7 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J7 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J7 every activity lemma == my own contrib/contrib0          2784 lemmas checked, 0 mismatching
+[PASS] C6.J7 the ring step: every slot coefficient vanishes           177 chart slots + 33 F^2 slots, 0/0 non-zero
+[PASS] C7.J7 file rows == certificate rows (scalar multiple)          174 rows, scalar = 85995561600
+[PASS] C8.J7 the FILE functional annihilates every column             177 chart columns + 33 F^2 multiples, 0 non-zero
+[PASS] C9.J7 the FILE functional does not annihilate -S^2 src         psi = -713264387022720
+[PASS] C10.J7 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says -713264387022720, I compute -713264387022720
+[PASS] C11.J7 the closing number in the theorem == psi_inhomogeneous  -713264387022720 vs -713264387022720
+[PASS] C12.J7 inhList == mlmulS(mlmulS expS expS) expSrc              [((8, 4, 3, 4, 2, 1), Fraction(-9, 1)), ((3, 4, 6, 5, 2, 2), Fraction(1, 2))]
+[PASS] C13.J7 rowSum_A / rowSum_B == my row sums                      rowSum((8, 4, 3, 4, 2, 1)) = 0 (file 0), rowSum((3, 4, 6, 5, 2, 2)) = 1426528774045440 (file 142652877...
+[PASS] C1.J8 file expF/expS/expSrc == the platform                    expS = [((2, 0, 0, 0, 1, 0), Fraction(1, 1))]
+[PASS] C2.J8 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J8 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J8 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J8 every activity lemma == my own contrib/contrib0          2496 lemmas checked, 0 mismatching
+[PASS] C6.J8 the ring step: every slot coefficient vanishes           152 chart slots + 38 F^2 slots, 0/0 non-zero
+[PASS] C7.J8 file rows == certificate rows (scalar multiple)          156 rows, scalar = 933120
+[PASS] C8.J8 the FILE functional annihilates every column             152 chart columns + 38 F^2 multiples, 0 non-zero
+[PASS] C9.J8 the FILE functional does not annihilate -S^2 src         psi = 1866240
+[PASS] C10.J8 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 1866240, I compute 1866240
+[PASS] C11.J8 the closing number in the theorem == psi_inhomogeneous  1866240 vs 1866240
+[PASS] C12.J8 inhList == mlmulS(mlmulS expS expS) expSrc              [((10, 2, 3, 2, 4, 1), Fraction(-9, 1)), ((5, 2, 6, 3, 4, 2), Fraction(1, 2))]
+[PASS] C13.J8 rowSum_A / rowSum_B == my row sums                      rowSum((10, 2, 3, 2, 4, 1)) = 0 (file 0), rowSum((5, 2, 6, 3, 4, 2)) = -3732480 (file -3732480)
+[PASS] C1.J9 file expF/expS/expSrc == the platform                    expS = [((3, 0, 0, 0, 0, 0), Fraction(1, 1))]
+[PASS] C2.J9 file hExp and F^2 == the platform                        hExp 6 terms, F^2 45 terms
+[PASS] C3.J9 file h2Exp j == the platform                             5 multiplier families checked
+[PASS] C4.J9 file cExp j == the platform                              5 bracket coefficients checked
+[PASS] C5.J9 every activity lemma == my own contrib/contrib0          2416 lemmas checked, 0 mismatching
+[PASS] C6.J9 the ring step: every slot coefficient vanishes           143 chart slots + 41 F^2 slots, 0/0 non-zero
+[PASS] C7.J9 file rows == certificate rows (scalar multiple)          151 rows, scalar = 206389347840
+[PASS] C8.J9 the FILE functional annihilates every column             143 chart columns + 41 F^2 multiples, 0 non-zero
+[PASS] C9.J9 the FILE functional does not annihilate -S^2 src         psi = 154792010880
+[PASS] C10.J9 psi_inhomogeneous == my psi(-S^2 src) for the file psi  file says 154792010880, I compute 154792010880
+[PASS] C11.J9 the closing number in the theorem == psi_inhomogeneous  154792010880 vs 154792010880
+[PASS] C12.J9 inhList == mlmulS(mlmulS expS expS) expSrc              [((12, 2, 3, 2, 2, 1), Fraction(-9, 1)), ((7, 2, 6, 3, 2, 2), Fraction(1, 2))]
+[PASS] C13.J9 rowSum_A / rowSum_B == my row sums                      rowSum((12, 2, 3, 2, 2, 1)) = 17199112320 (file 17199112320), rowSum((7, 2, 6, 3, 2, 2)) = 0 (file 0)
+
+========================================================================================================
+C2.  THE SAME CHECKS ON THE OTHER TWO PACKAGINGS (combined file, modular files)
+========================================================================================================
+[PASS] C2.1 combined Monomial_J0: rows == the self-contained file rows 131 rows
+[PASS] C2.2 combined Monomial_J0: every activity lemma == my own      2096 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J0: the ring step is clean              136 chart slots + 31 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J0: the closing number == my psi(-S^2 src) 1451188224
+[PASS] C2.5 modular Sol_mon_J0: rows == the self-contained file rows  131 rows
+[PASS] C2.6 modular Sol_mon_J0: every activity lemma == my own        2096 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J0: the ring step is clean                136 chart slots + 31 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J0: the closing number == my psi(-S^2 src) 1451188224
+[PASS] C2.1 combined Monomial_J1: rows == the self-contained file rows 97 rows
+[PASS] C2.2 combined Monomial_J1: every activity lemma == my own      1552 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J1: the ring step is clean              86 chart slots + 24 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J1: the closing number == my psi(-S^2 src) -10030552538112
+[PASS] C2.5 modular Sol_mon_J1: rows == the self-contained file rows  97 rows
+[PASS] C2.6 modular Sol_mon_J1: every activity lemma == my own        1552 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J1: the ring step is clean                86 chart slots + 24 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J1: the closing number == my psi(-S^2 src) -10030552538112
+[PASS] C2.1 combined Monomial_J2: rows == the self-contained file rows 152 rows
+[PASS] C2.2 combined Monomial_J2: every activity lemma == my own      2432 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J2: the ring step is clean              173 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J2: the closing number == my psi(-S^2 src) 503008296244516944
+[PASS] C2.5 modular Sol_mon_J2: rows == the self-contained file rows  152 rows
+[PASS] C2.6 modular Sol_mon_J2: every activity lemma == my own        2432 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J2: the ring step is clean                173 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J2: the closing number == my psi(-S^2 src) 503008296244516944
+[PASS] C2.1 combined Monomial_J3: rows == the self-contained file rows 145 rows
+[PASS] C2.2 combined Monomial_J3: every activity lemma == my own      2320 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J3: the ring step is clean              161 chart slots + 34 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J3: the closing number == my psi(-S^2 src) 225921215321919936
+[PASS] C2.5 modular Sol_mon_J3: rows == the self-contained file rows  145 rows
+[PASS] C2.6 modular Sol_mon_J3: every activity lemma == my own        2320 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J3: the ring step is clean                161 chart slots + 34 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J3: the closing number == my psi(-S^2 src) 225921215321919936
+[PASS] C2.1 combined Monomial_J4: rows == the self-contained file rows 130 rows
+[PASS] C2.2 combined Monomial_J4: every activity lemma == my own      2080 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J4: the ring step is clean              144 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J4: the closing number == my psi(-S^2 src) 15479123328
+[PASS] C2.5 modular Sol_mon_J4: rows == the self-contained file rows  130 rows
+[PASS] C2.6 modular Sol_mon_J4: every activity lemma == my own        2080 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J4: the ring step is clean                144 chart slots + 29 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J4: the closing number == my psi(-S^2 src) 15479123328
+[PASS] C2.1 combined Monomial_J5: rows == the self-contained file rows 157 rows
+[PASS] C2.2 combined Monomial_J5: every activity lemma == my own      2512 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J5: the ring step is clean              155 chart slots + 36 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J5: the closing number == my psi(-S^2 src) -8559379033620480
+[PASS] C2.5 modular Sol_mon_J5: rows == the self-contained file rows  157 rows
+[PASS] C2.6 modular Sol_mon_J5: every activity lemma == my own        2512 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J5: the ring step is clean                155 chart slots + 36 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J5: the closing number == my psi(-S^2 src) -8559379033620480
+[PASS] C2.1 combined Monomial_J6: rows == the self-contained file rows 190 rows
+[PASS] C2.2 combined Monomial_J6: every activity lemma == my own      3040 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J6: the ring step is clean              183 chart slots + 42 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J6: the closing number == my psi(-S^2 src) -188127114816416256
+[PASS] C2.5 modular Sol_mon_J6: rows == the self-contained file rows  190 rows
+[PASS] C2.6 modular Sol_mon_J6: every activity lemma == my own        3040 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J6: the ring step is clean                183 chart slots + 42 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J6: the closing number == my psi(-S^2 src) -188127114816416256
+[PASS] C2.1 combined Monomial_J7: rows == the self-contained file rows 174 rows
+[PASS] C2.2 combined Monomial_J7: every activity lemma == my own      2784 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J7: the ring step is clean              177 chart slots + 33 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J7: the closing number == my psi(-S^2 src) -713264387022720
+[PASS] C2.5 modular Sol_mon_J7: rows == the self-contained file rows  174 rows
+[PASS] C2.6 modular Sol_mon_J7: every activity lemma == my own        2784 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J7: the ring step is clean                177 chart slots + 33 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J7: the closing number == my psi(-S^2 src) -713264387022720
+[PASS] C2.1 combined Monomial_J8: rows == the self-contained file rows 156 rows
+[PASS] C2.2 combined Monomial_J8: every activity lemma == my own      2496 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J8: the ring step is clean              152 chart slots + 38 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J8: the closing number == my psi(-S^2 src) 1866240
+[PASS] C2.5 modular Sol_mon_J8: rows == the self-contained file rows  156 rows
+[PASS] C2.6 modular Sol_mon_J8: every activity lemma == my own        2496 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J8: the ring step is clean                152 chart slots + 38 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J8: the closing number == my psi(-S^2 src) 1866240
+[PASS] C2.1 combined Monomial_J9: rows == the self-contained file rows 151 rows
+[PASS] C2.2 combined Monomial_J9: every activity lemma == my own      2416 lemmas checked, 0 mismatching
+[PASS] C2.3 combined Monomial_J9: the ring step is clean              143 chart slots + 41 F^2 slots, 0/0 non-zero
+[PASS] C2.4 combined Monomial_J9: the closing number == my psi(-S^2 src) 154792010880
+[PASS] C2.5 modular Sol_mon_J9: rows == the self-contained file rows  151 rows
+[PASS] C2.6 modular Sol_mon_J9: every activity lemma == my own        2416 lemmas checked, 0 mismatching
+[PASS] C2.7 modular Sol_mon_J9: the ring step is clean                143 chart slots + 41 F^2 slots, 0/0 non-zero
+[PASS] C2.8 modular Sol_mon_J9: the closing number == my psi(-S^2 src) 154792010880
+[PASS] C2.9 the modular preamble is a verbatim prefix of every self-contained file 12782 chars of shared preamble (the modular preamble closes the namespace at the end)
+
+========================================================================================================
+D.  THE STATEMENT -- the card statement against the root theorem
+========================================================================================================
+[PASS] D1  combined root theorem == the card statement (whitespace removed) card 1016 chars, combined 1016 chars, equal: True
+[PASS] D2  modular root theorem == the card statement (whitespace removed) card 1016 chars, modular 1016 chars, equal: True
+[PASS] D3  the card statement has ten disjuncts                       10 disjuncts
+[PASS] D4.0 branch Monomial_J0 is the card disjunct 0                 (MvPolynomial.X(R:=ℂ)(4:Fin6))^(3:ℕ)  ==  (MvPolynomial.X(R:=ℂ)(4:Fin6))^(3:ℕ)
+[PASS] D5.0 branch Monomial_J0 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.1 branch Monomial_J1 is the card disjunct 1                 (MvPolynomial.X(R:=ℂ)(3:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(3:Fin6))*(MvPolynomial.X
+[PASS] D5.1 branch Monomial_J1 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.2 branch Monomial_J2 is the card disjunct 2                 (MvPolynomial.X(R:=ℂ)(2:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(2:Fin6))*(MvPolynomial.X
+[PASS] D5.2 branch Monomial_J2 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.3 branch Monomial_J3 is the card disjunct 3                 (MvPolynomial.X(R:=ℂ)(2:Fin6))^(3:ℕ)  ==  (MvPolynomial.X(R:=ℂ)(2:Fin6))^(3:ℕ)
+[PASS] D5.3 branch Monomial_J3 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.4 branch Monomial_J4 is the card disjunct 4                 (MvPolynomial.X(R:=ℂ)(1:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(1:Fin6))*(MvPolynomial.X
+[PASS] D5.4 branch Monomial_J4 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.5 branch Monomial_J5 is the card disjunct 5                 (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X
+[PASS] D5.5 branch Monomial_J5 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.6 branch Monomial_J6 is the card disjunct 6                 (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X
+[PASS] D5.6 branch Monomial_J6 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.7 branch Monomial_J7 is the card disjunct 7                 (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X  ==  (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolynomial.X
+[PASS] D5.7 branch Monomial_J7 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.8 branch Monomial_J8 is the card disjunct 8                 (MvPolynomial.X(R:=ℂ)(0:Fin6))^(2:ℕ)*(MvPolyno  ==  (MvPolynomial.X(R:=ℂ)(0:Fin6))^(2:ℕ)*(MvPolyno
+[PASS] D5.8 branch Monomial_J8 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D4.9 branch Monomial_J9 is the card disjunct 9                 (MvPolynomial.X(R:=ℂ)(0:Fin6))^(3:ℕ)  ==  (MvPolynomial.X(R:=ℂ)(0:Fin6))^(3:ℕ)
+[PASS] D5.9 branch Monomial_J9 keeps the card ten conjuncts           251 chars of shared tail
+[PASS] D6  the root theorem splits the disjunction into ten cases in order rcases: hk0 | hk1 | hk2 | hk3 | hk4 | hk5 | hk6 | hk7 | hk8 | hk9 ; exact: 0->hk0,1->hk1,2->hk2,3->hk3...
+[PASS] D7  the modular file imports the ten branch modules            ['Sol_mon_J0', 'Sol_mon_J1', 'Sol_mon_J2', 'Sol_mon_J3', 'Sol_mon_J4', 'Sol_mon_J5', 'Sol_mon_J6', 'So...
+[PASS] D8  the modular branch module carries the namespace Monomial_J0 ['Monomial_J0']
+[PASS] D9.0 the self-contained file Sol_mon_J0 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(4:Fin6))^(3:ℕ)
+[PASS] D9.1 the self-contained file Sol_mon_J1 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(3:Fin6))*(MvPolyno
+[PASS] D9.2 the self-contained file Sol_mon_J2 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(2:Fin6))*(MvPolyno
+[PASS] D9.3 the self-contained file Sol_mon_J3 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(2:Fin6))^(3:ℕ)
+[PASS] D9.4 the self-contained file Sol_mon_J4 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(1:Fin6))*(MvPolyno
+[PASS] D9.5 the self-contained file Sol_mon_J5 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolyno
+[PASS] D9.6 the self-contained file Sol_mon_J6 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolyno
+[PASS] D9.7 the self-contained file Sol_mon_J7 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(0:Fin6))*(MvPolyno
+[PASS] D9.8 the self-contained file Sol_mon_J8 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(0:Fin6))^(2:ℕ)*(Mv
+[PASS] D9.9 the self-contained file Sol_mon_J9 carries the single-monomial form monomial (MvPolynomial.X(R:=ℂ)(0:Fin6))^(3:ℕ)
+
+========================================================================================================
+E.  THE LOGS -- every log in lean/build
+========================================================================================================
+[PASS] E1  build_all.log             : summary log, every status line is checked below 0 error-like lines
+[PASS] E1  build_branch.log          : summary log, every status line is checked below 0 error-like lines
+[PASS] E1  build_combined.log        : summary log, every status line is checked below 0 error-like lines
+[PASS] E1  build_mod.log             : summary log, every status line is checked below 0 error-like lines
+[PASS] E1  lean_J0.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J1.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J2.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J3.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J4.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J5.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J6.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J7.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J8.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_J9.log               : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E1  lean_combined.log         : exit status == the compiler own status status lines [137, 137] (compiler killed -> 137); 0 error-like lines
+[PASS] E1  lean_mod_CycleQ2Preamble.log: exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_CycleQ2Preamble.log the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J0.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J0.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J1.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J1.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J2.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J2.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J3.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J3.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J4.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J4.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J5.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J5.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J6.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J6.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J7.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J7.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J8.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J8.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_Sol_mon_J9.log   : exit status == the compiler own status status lines [0]; 0 error-like lines
+   [FINDING] lean_mod_Sol_mon_J9.log    the source was rewritten after the build (see VERDICT3.md)
+[PASS] E1  lean_mod_combined.log     : exit status == the compiler own status status lines [0]; 0 error-like lines
+[PASS] E3  the axiom receipt is present and lists only the three standard axioms propext, Classical.choice, Quot.sound
+[PASS] E4  build_combined.log agrees with the compiler log of the combined file summary 137, compiler [137, 137]
+   [FINDING] build_all.log records combined exit status 0; the compiler log records [137, 137]
+[PASS] E6  build_branch.log agrees with the ten per-monomial compiler logs 10 entries checked
+[PASS] E7  build_mod.log agrees with the eleven modular compiler logs 11 entries checked
+[PASS] E8  the modular rerun of the combined file is the one that carries the receipt rerun status 0, compiler log [0]
+[PASS] E9  the FIRST modular combined build failed (the stray colon), as build_mod.log records first combined exit status 1 (that run left no compiler log)
+[PASS] E10 the compiled modular file == lean/mod/Sol_monomials.lean + the axiom receipt the file compiled at 22:49:59 is the current mod/Sol_monomials.lean (2987 bytes) plus the receipt
+
+========================================================================================================
+F.  THE FIDELITY -- the packaging copies
+========================================================================================================
+[PASS] F1  lean/gen/ holds byte-identical copies of the eleven files  11/11 identical
+[PASS] F2  Sol_mon_J3.lean is byte-identical to Sol_X2Cubed_template.lean sha256 f617963fc4a40e797e682795
+[PASS] F3  each modular branch body == the combined file namespace of the same branch ten branches compared
+[PASS] F4  the certificate row counts in the docstrings match the rows themselves counts: [131, 97, 152, 145, 130, 157, 190, 174, 156, 151]
+[PASS] F5  the certificate tables row counts                          shadow_J*: [131, 97, 152, 154, 130, 157, 190, 174, 156, 151]
+
+========================================================================================================
+G.  THE SCALE TRAP -- platform scale versus model scale
+========================================================================================================
+[PASS] G1.J0 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J0 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 12/110591 = 4 x platform 3/110591
+[PASS] G3.J0 the certificate rhs.value is the PLATFORM-scale value    rhs.value 3/110591, model-scale would be 12/110591
+[PASS] G4.J0 the Lean closing number == lambda x certificate rhs.value 1451188224 == 53496118960128 x 3/110591
+[PASS] G1.J1 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J1 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model -15925152/276481 = 4 x platform -3981288/276481
+[PASS] G3.J1 the certificate rhs.value is the PLATFORM-scale value    rhs.value -3981288/276481, model-scale would be -15925152/276481
+[PASS] G4.J1 the Lean closing number == lambda x certificate rhs.value -10030552538112 == 696572866944 x -3981288/276481
+[PASS] G1.J2 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J2 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 166338722303081/423360 = 4 x platform 166338722303081/1693440
+[PASS] G3.J2 the certificate rhs.value is the PLATFORM-scale value    rhs.value 166338722303081/1693440, model-scale would be 166338722303081/423360
+[PASS] G4.J2 the Lean closing number == lambda x certificate rhs.value 503008296244516944 == 5120962560 x 166338722303081/1693440
+[PASS] G1.J3 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J3 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 1824772/124415 = 4 x platform 456193/124415
+[PASS] G3.J3 the certificate rhs.value is the PLATFORM-scale value    rhs.value 456193/124415, model-scale would be 1824772/124415
+[PASS] G4.J3 the Lean closing number (a different functional)         closing 225921215321919936; this branch uses the raw template table, not shadow_J3.json
+[PASS] G1.J4 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J4 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 995314/5 = 4 x platform 497657/10
+[PASS] G3.J4 the certificate rhs.value is the PLATFORM-scale value    rhs.value 497657/10, model-scale would be 995314/5
+[PASS] G4.J4 the Lean closing number == lambda x certificate rhs.value 15479123328 == 311040 x 497657/10
+[PASS] G1.J5 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J5 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model -55296/7 = 4 x platform -13824/7
+[PASS] G3.J5 the certificate rhs.value is the PLATFORM-scale value    rhs.value -13824/7, model-scale would be -55296/7
+[PASS] G4.J5 the Lean closing number == lambda x certificate rhs.value -8559379033620480 == 4334176304640 x -13824/7
+[PASS] G1.J6 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J6 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model -41018203/532512 = 4 x platform -41018203/2130048
+[PASS] G3.J6 the certificate rhs.value is the PLATFORM-scale value    rhs.value -41018203/2130048, model-scale would be -41018203/532512
+[PASS] G4.J6 the Lean closing number == lambda x certificate rhs.value -188127114816416256 == 9769315946397696 x -41018203/2130048
+[PASS] G1.J7 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J7 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model -165884/5 = 4 x platform -41471/5
+[PASS] G3.J7 the certificate rhs.value is the PLATFORM-scale value    rhs.value -41471/5, model-scale would be -165884/5
+[PASS] G4.J7 the Lean closing number == lambda x certificate rhs.value -713264387022720 == 85995561600 x -41471/5
+[PASS] G1.J8 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J8 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 8 = 4 x platform 2
+[PASS] G3.J8 the certificate rhs.value is the PLATFORM-scale value    rhs.value 2/1, model-scale would be 8
+[PASS] G4.J8 the Lean closing number == lambda x certificate rhs.value 1866240 == 933120 x 2
+[PASS] G1.J9 model columns (Fint=2F) are exactly 4x the platform columns 40 sampled columns, 0 mismatching, 0 not annihilated
+[PASS] G2.J9 psi(-S^2 * 4 sparseSource) == 4 * psi(-S^2 sparseSource) model 3 = 4 x platform 3/4
+[PASS] G3.J9 the certificate rhs.value is the PLATFORM-scale value    rhs.value 3/4, model-scale would be 3
+[PASS] G4.J9 the Lean closing number == lambda x certificate rhs.value 154792010880 == 206389347840 x 3/4
+
+========================================================================================================
+H.  ADVERSARIAL PROBES
+========================================================================================================
+[PASS] H0.J0 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J1 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J2 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J3 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J4 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J5 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J6 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J7 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J8 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H0.J9 brute-force column check (explicit column polynomials)   229 columns rebuilt from scratch, 0 not annihilated, 0 of the wrong degree
+[PASS] H1.J0 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 0, 4, 17) perturbed: 1 columns no longer annihilated
+[PASS] H1.J1 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 2, 0, 19) perturbed: 1 columns no longer annihilated
+[PASS] H1.J2 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 5, 4, 0, 13) perturbed: 2 columns no longer annihilated
+[PASS] H1.J3 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 3, 0, 0, 19) perturbed: 1 columns no longer annihilated
+[PASS] H1.J4 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 7, 6, 4, 5) perturbed: 2 columns no longer annihilated
+[PASS] H1.J5 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 4, 2, 15) perturbed: 1 columns no longer annihilated
+[PASS] H1.J6 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 0, 4, 17) perturbed: 1 columns no longer annihilated
+[PASS] H1.J7 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 4, 2, 15) perturbed: 1 columns no longer annihilated
+[PASS] H1.J8 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 2, 0, 19) perturbed: 1 columns no longer annihilated
+[PASS] H1.J9 perturbing one certificate weight by +1 breaks the annihilation row (0, 0, 1, 0, 4, 17) perturbed: 1 columns no longer annihilated
+[PASS] H2.J0 deep probe: ALL degree-10 monomials are annihilated      136 chart columns + 31 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J1 deep probe: ALL degree-10 monomials are annihilated      86 chart columns + 24 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J2 deep probe: ALL degree-10 monomials are annihilated      173 chart columns + 29 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J3 deep probe: ALL degree-10 monomials are annihilated      171 chart columns + 35 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J4 deep probe: ALL degree-10 monomials are annihilated      144 chart columns + 29 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J5 deep probe: ALL degree-10 monomials are annihilated      155 chart columns + 36 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J6 deep probe: ALL degree-10 monomials are annihilated      183 chart columns + 42 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J7 deep probe: ALL degree-10 monomials are annihilated      177 chart columns + 33 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J8 deep probe: ALL degree-10 monomials are annihilated      152 chart columns + 38 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H2.J9 deep probe: ALL degree-10 monomials are annihilated      143 chart columns + 41 F^2 multiples touched (character restriction dropped), 0 non-zero
+[PASS] H3.J0 every certificate row is seen by at least one column     131 rows, 0 unseen
+[PASS] H3.J1 every certificate row is seen by at least one column     97 rows, 0 unseen
+[PASS] H3.J2 every certificate row is seen by at least one column     152 rows, 0 unseen
+[PASS] H3.J3 every certificate row is seen by at least one column     154 rows, 0 unseen
+[PASS] H3.J4 every certificate row is seen by at least one column     130 rows, 0 unseen
+[PASS] H3.J5 every certificate row is seen by at least one column     157 rows, 0 unseen
+[PASS] H3.J6 every certificate row is seen by at least one column     190 rows, 0 unseen
+[PASS] H3.J7 every certificate row is seen by at least one column     174 rows, 0 unseen
+[PASS] H3.J8 every certificate row is seen by at least one column     156 rows, 0 unseen
+[PASS] H3.J9 every certificate row is seen by at least one column     151 rows, 0 unseen
+[PASS] H4a the D1 signature (a doubled colon in a theorem header) occurs nowhere 37 Lean files scanned
+[PASS] H4b brackets balanced and strings terminated in every Lean file 37 files scanned; all balanced
+   [FINDING] a lone colon line survives at lean/mod/Sol_monomials.lean:22 (see VERDICT3.md)
+[PASS] H5  the ten certificates are the ten degree-three monomials of the card [(0, 0, 0, 0, 3, 0), (0, 0, 0, 1, 1, 1), (0, 0, 1, 2, 0, 0), (0, 0, 3, 0, 0, 0), (0, 1, 0, 1, 1, 0), (...
+[PASS] H6  each of the ten monomials has character 0                  characters: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+[PASS] H7  no sorry, no admit, no axiom declaration in any generated file 35 files scanned, 0 hits
+
+========================================================================================================
+SUMMARY
+========================================================================================================
+    checks run : 415   passed : 415   failed : 0
+    findings (discrepancies that do not affect the proof) : 13
+      - [E2 lean_mod_CycleQ2Preamble.log] the file /workspace/leanenv/CycleQ2Preamble.lean was rewritten at 22:49:56, AFTER the build of 2026-12-22T22:07:35Z
+      - [E2 lean_mod_Sol_mon_J0.log] the file /workspace/leanenv/Sol_mon_J0.lean was rewritten at 22:49:56, AFTER the build of 2026-12-22T22:08:22Z
+      - [E2 lean_mod_Sol_mon_J1.log] the file /workspace/leanenv/Sol_mon_J1.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:11:06Z
+      - [E2 lean_mod_Sol_mon_J2.log] the file /workspace/leanenv/Sol_mon_J2.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:13:40Z
+      - [E2 lean_mod_Sol_mon_J3.log] the file /workspace/leanenv/Sol_mon_J3.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:17:22Z
+      - [E2 lean_mod_Sol_mon_J4.log] the file /workspace/leanenv/Sol_mon_J4.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:20:55Z
+      - [E2 lean_mod_Sol_mon_J5.log] the file /workspace/leanenv/Sol_mon_J5.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:24:09Z
+      - [E2 lean_mod_Sol_mon_J6.log] the file /workspace/leanenv/Sol_mon_J6.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:28:17Z
+      - [E2 lean_mod_Sol_mon_J7.log] the file /workspace/leanenv/Sol_mon_J7.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:33:19Z
+      - [E2 lean_mod_Sol_mon_J8.log] the file /workspace/leanenv/Sol_mon_J8.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:37:56Z
+      - [E2 lean_mod_Sol_mon_J9.log] the file /workspace/leanenv/Sol_mon_J9.lean was rewritten at 22:49:57, AFTER the build of 2026-12-22T22:42:08Z
+      - [E5 build_all.log] build_all.log records combined exit status 0 while the compiler log lean_combined.log records [137, 137] for the same target /run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/3f8b747a/cards/3f8b747a/lean/build/Sol_monomials_axioms.lean
+      - [H4 lone colon] a lone colon line survives at lean/mod/Sol_monomials.lean:22; it is harmless (the compiler accepted the file: lean_mod_combined.log, exit status 0) but it is the D1 style
+
+VERDICT: PASS

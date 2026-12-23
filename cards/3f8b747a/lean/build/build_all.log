@@ -1,6 +1,8 @@
-=== build started 2026-12-22T21:32:28Z ===
---- Sol_mon_J1 ---
-J1 exit status: 0
---- Sol_monomials (with #print axioms) ---
-combined exit status: 0
-=== build finished 2026-12-22T21:44:30Z ===
+=== superseded ===
+This was the summary of the build of 22 December 2026 21:32, run with the harness
+before its exit-status bug was fixed: the harness reported the status of the log
+pipeline instead of the compiler's, so it wrote "combined exit status: 0" for a
+compile that had failed.  It is kept here only as the record of that defect.
+The compiler's own logs are the record of every build; the current summaries are
+build_mod.log (the modular build, with the axiom receipt) and build_branch.log
+(the ten per-monomial files).

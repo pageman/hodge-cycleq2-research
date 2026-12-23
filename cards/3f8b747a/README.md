@@ -46,7 +46,28 @@ checked in the modular packaging — the same declarations, the same statements,
 the same namespaces, split over a preamble module, ten branch modules, and the
 file with the card's statement — and the kernel checks the same proof.
 Re-compiling the single file needs more than 5 GB, and filing on the service
-stays with the human.
+stays with the human.  The resident-size trace of the run is in
+`build/lean_combined_rss.log`: the compiler sat at the container's ceiling
+(4 892-5 013 MB, against a 5 234 491 392 byte limit) and had not finished the
+32 514-line file after sixteen minutes.
+
+**The independent verdict, and the three findings it recorded.** The verdict is
+PASS — 415 checks, 415 passed, 0 failed (`independent3/VERDICT3.md`, with the
+verifier's own checker and log).  It recorded three findings; none of them
+affects the proof, and all three are now closed:
+
+  D2  the summary log `build/build_all.log` contradicted the compiler's own
+      record, because it was written by the harness before the exit-status bug
+      was fixed.  The file now says exactly that, and points at the logs that
+      are the record.
+  D3  the eleven modular compiler logs carried timestamps from before the last
+      regeneration of the sources.  The modular set was compiled again after
+      that regeneration, so every log now stands next to the source it compiled.
+  D4  the root theorem of the modular file had its colon on a line of its own.
+      That is harmless — Lean is insensitive to that whitespace, and the file
+      compiled — but it is the same cosmetic shape as the defect D1 of the
+      previous round, so the generator now writes `theorem solution :` on one
+      line, as the combined file already did.
 
 ## The three layers of evidence
 

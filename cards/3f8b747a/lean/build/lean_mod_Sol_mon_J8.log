@@ -1,0 +1,46 @@
+=== environment ===
+date: 2026-12-23T00:56:37Z
+file: /workspace/leanenv/Sol_mon_J8.lean
+module: Sol_mon_J8
+=== build ===
+Sol_mon_J8.lean:239:28: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Sol_mon_J8.lean:239:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Sol_mon_J8.lean:255:56: warning: This simp argument is unused:
+  monomial_mul_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Sol_mon_J8.lean:255:81: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, monomial_mul_C, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Sol_mon_J8.lean:265:49: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Sol_mon_J8.lean:539:9: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Sol_mon_J8.lean:3352:4: warning: Try `simp at hpsi` instead of `simpa using hpsi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+real	3m48.433s
+user	3m10.438s
+sys	0m3.406s
+=== exit status: 0 ===

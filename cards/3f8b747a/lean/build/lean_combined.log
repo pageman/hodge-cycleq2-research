@@ -1,0 +1,12 @@
+=== environment ===
+date: 2026-12-23T00:03:25Z
+file: /workspace/leanenv/Sol_monomials_axioms.lean
+lines: 32514
+container memory limit: 5234491392 bytes
+=== build ===
+build_combined2.sh: line 43: 13419 Killed                  lake env lean work/Sol_monomials_axioms.lean
+
+real	16m1.739s
+user	0m0.448s
+sys	0m0.716s
+=== exit status: 137 ===

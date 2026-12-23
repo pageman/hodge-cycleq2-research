@@ -1,0 +1,39 @@
+=== environment ===
+date: 2026-12-23T00:29:34Z
+file: /workspace/leanenv/Sol_mon_J0.lean
+module: Sol_mon_J0
+=== build ===
+Sol_mon_J0.lean:214:28: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Sol_mon_J0.lean:214:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Sol_mon_J0.lean:230:56: warning: This simp argument is unused:
+  monomial_mul_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Sol_mon_J0.lean:230:81: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MvPolynomial.monomial_mul, C_mul_monomial, monomial_mul_C, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Sol_mon_J0.lean:512:9: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Sol_mon_J0.lean:2925:4: warning: Try `simp at hpsi` instead of `simpa using hpsi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+real	2m39.014s
+user	2m14.813s
+sys	0m2.525s
+=== exit status: 0 ===

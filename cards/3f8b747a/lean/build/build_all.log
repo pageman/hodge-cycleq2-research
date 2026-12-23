@@ -1,0 +1,8 @@
+=== superseded ===
+This was the summary of the build of 22 December 2026 21:32, run with the harness
+before its exit-status bug was fixed: the harness reported the status of the log
+pipeline instead of the compiler's, so it wrote "combined exit status: 0" for a
+compile that had failed.  It is kept here only as the record of that defect.
+The compiler's own logs are the record of every build; the current summaries are
+build_mod.log (the modular build, with the axiom receipt) and build_branch.log
+(the ten per-monomial files).

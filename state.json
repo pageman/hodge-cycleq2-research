@@ -2,8 +2,14 @@
   "loop": {
     "objective": "settle every open CycleQ2 theorem obligation, with independent verification; start from the certificates already computed",
     "backlog_repo": "pageman/hodge-cycleq2-research",
-    "last_scan": "2026-12-23T03:17:46Z",
-    "next_task": null,
+    "last_scan": "2026-12-24T03:17:42Z",
+    "next_task": {
+      "card_id": "88303bcf-a6f3-5a2c-89d3-6452c799b347",
+      "issue": 1,
+      "action": "prove",
+      "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible",
+      "selected": "2026-12-24T03:17:47Z"
+    },
     "runs": [
       {
         "card_id": "3f8b747a-4e5a-5ca9-a797-216be9834012",
@@ -46,6 +52,12 @@
         "status": "verified",
         "note": "attempt 1 (2026-12-23): PROVED over the rationals, independently verified twice, and machine-checked by Lean. Certificate: an exact rational separating functional on the raw degree-28 polynomials - 715 monomials, 124-digit denominator - annihilating all 7143 chart columns and every multiple of F^2 (20349 degree-16 multipliers, 291 coupling points), and not annihilating -S^2 * sparseSource. Chain: modular relation over F101 (429 rows, checked against all 7143 equations) -> exact rational solve of the same relation (0 failures on all 7143) -> pullback omega = rho^T lambda -> independent exact re-verification (elimination/verify_certificate.py, descent_check.py). The elimination chain was re-run after the model fix and reproduces system_f101.json byte for byte. Two claims of the issue text are false and are for the human to correct: the rank of the reduced matrix is 5005, not the column count 7143 (measured over F101, F7 and F13), and a certificate over F101 does not by itself certify infeasibility over Q (M x = b with M = [p], b = 1). The delivered certificate is over Q and does not depend on that inference. Lean: lean/Sol_X2Sixth.lean (13210 lines, 715 certificate rows, statement verbatim at the root of the file). The single-file build is OOM-killed by the 5 GB limit (exit 137, log kept), so the proof is built in twelve modules; every module compiles with exit status 0 and the statement module carries the receipt 'depends on axioms: [propext, Classical.choice, Quot.sound]' (lean/build/build_summary.md). Two independent verification rounds by a separate agent with its own code path: round 1 PASS 66/66 (independent/VERDICT.md), round 2 PASS 108/108 with the mathematics and the Lean compile evidence verified separately (independent2/VERDICT2.md); round 2 also reproduced the axiom receipt with its own Lean invocation, checked that the generator regenerates the delivered file byte for byte, that the modules carry the same 11547 declarations as the monolith, and that no .lean file of the package contains sorry or admit. The rounds' findings (the model default degree, the mis-named rank output, two stale docstrings and two stale comments in the Lean file, three packaging defects in the modular cut) are recorded and closed in README.md. Still the human's: filing the file on prove2.me (guardrail-blocked for the loop), and correcting the issue text (rank figure, the mod-p inference, the certificate paragraph, and the Lean 4.34.1 slip - the pinned environment is 4.33.1).",
         "at": "2026-12-23T07:06:39Z"
+      },
+      {
+        "card_id": "88303bcf-a6f3-5a2c-89d3-6452c799b347",
+        "status": "in_progress",
+        "note": "attempt 1 selected on 2026-12-24T03:17:47Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible (action prove, readiness needs_rederivation)",
+        "at": "2026-12-24T03:17:47Z"
       }
     ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
@@ -55,10 +67,10 @@
     "88303bcf-a6f3-5a2c-89d3-6452c799b347": {
       "issue": 1,
       "action": "prove",
-      "status": "open",
-      "attempts": 0,
-      "last_update": null,
-      "note": "The certificate for the sum of the ten monomials (A of size 12745 x 2516) was computed with the defective elimination and its figures are withdrawn; the instance has not been re-derived, so the claim that the obstruction is not an artefact of monomial denominators is unverified for S0.",
+      "status": "in_progress",
+      "attempts": 1,
+      "last_update": "2026-12-24T03:17:47Z",
+      "note": "The certificate for the sum of the ten monomials (A of size 12745 x 2516) was computed with the defective elimination and its figures are withdrawn; the instance has not been re-derived, so the claim that the obstruction is not an artefact of monomial denominators is unverified for S0. | attempt 1 selected on 2026-12-24T03:17:47Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible (action prove, readiness needs_rederivation)",
       "readiness": "needs_rederivation"
     },
     "cbdcdbc9-3698-53f6-b431-49d4c4342407": {

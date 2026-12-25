@@ -1,0 +1,6 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8042, b = 43, 122 right-hand-side rows
+candidates 12623 rows (right-hand-side-free only), built in 6s
+  step 0: pivot col 130, row 7293, residual nnz 153  (6s)
+  step 50: pivot col 78, row 916, residual nnz 288  (24s)
+  step 100: pivot col 613, row 11223, residual nnz 264  (84s)

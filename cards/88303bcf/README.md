@@ -64,9 +64,11 @@ otin operatorname{im}(A)) | witness row |
 | (7)    | 2316 | 2317 | yes | 2316 |
 | (13)   | 2316 | 2317 | yes | 2316 |
 | (17)   | 2316 | 2317 | yes | 2316 |
+| (19)   | 2316 | 2317 | yes | 2316 |
+| (23)   | 2316 | 2317 | yes | 2316 |
 | (101)  | 2316 | 2317 | yes | 2316 |
 
-The rank progression is identical column by column over all four primes (rank
+The rank progression is identical column by column over all six primes (rank
 2104 at column 2199 in each), so the drop from 2516 to 2316 is structural, not
 a prime artefact.  The inference "the rank over (mathbb Q) dominates the
 rank over (mathbb F_p), and (A) has 2516 columns, so
@@ -80,8 +82,9 @@ The calibration that makes this concrete is the sibling card `cbdcdbc9`
 7115), and its card text likewise claimed 7143.  A modular rank understates
 the rational rank by thousands.
 
-**The correct argument.**  `elimination/float_consistency.py` eliminates the
-augmented matrix over the reals with partial pivoting and reports
+**The correct argument, and a figure that is withdrawn.**  `elimination/
+float_consistency.py` eliminates the augmented matrix over the reals with partial
+pivoting and reports
 
     rank(A) over R = 2516 of 2516 columns
     the augmented column is a pivot at row 2516
@@ -91,10 +94,22 @@ For rational data consistency over (mathbb R) is equivalent to consistency
 over (mathbb Q) (the row space of a rational matrix over (mathbb R) is the
 realisation of its row space over (mathbb Q), and a rational vector lies in
 the realisation only if it lies in the rational space).  So the system has no
-rational solution, (operatorname{rank}_{mathbb Q}(A) = 2516) is the *full*
-column rank, and the theorem follows.  The run is 883 s; the control run on the
-sibling's system reports INCONSISTENT as well, exactly as its verified
+rational solution and the theorem follows.  The run is 883 s; the control run on
+the sibling's system reports INCONSISTENT as well, exactly as its verified
 certificate requires (`elimination/float_sibling.log`).
+
+**The rank 2516, however, is withdrawn.**  That elimination is numerically
+unstable on this matrix — one of its pivots is 3.6e-05 of the largest entry —
+and six primes now agree, column by column, that the rank is 2316 and not
+2516.  A rational rank of 2516 (the full column count) would make the six
+primes bad primes, i.e. would force the 200 deficient minors to be divisible
+by 7*13*17*19*23*101 = 9 234 223 933; the same six primes also put the
+augmented rank at 2317, so the right-hand side is outside the image at each of
+them.  The figures that stand are therefore: the reduced chart system has rank
+2316 with 200 redundant columns, and the obstruction is the augmented column
+(`elimination/rank_f19.json`, `elimination/rank_f23.json`).  The card's own
+figure of 2516, and the conclusion it drew from it, are both wrong; the
+conclusion survives on the six-prime evidence.
 
 ### 3. The certificate exists, and where it comes from
 
@@ -291,6 +306,15 @@ This is the structural reason the certificate of the sum instance is large where
 the ten monomial certificates are short: the sum's right-hand side has 122
 non-zero rows in 18 value classes, and the obstruction lives between the classes.
 
+**An independent check of every claim of this section.**
+`independent/independent_check.py` re-derives them from the system file alone, in
+integer arithmetic, without reusing the prover's code path: the six relations
+annihilate all 2516 columns, each has pairing zero, each right-hand-side
+coefficient is the ratio of the two right-hand-side values, the two relations
+declared not to lift are indeed inconsistent modulo 10^9+7, and the pullback of
+the relation of target 884 annihilates the chart columns and the right-hand side.
+The verdict is PASS (`independent/independent_check.log`).
+
 **Two routes that do not work, and are closed.**
 
 * *The L1 program.* `elimination/farkas_lp.py` asks for the L1-smallest
@@ -346,6 +370,9 @@ acceptance test forbids, so the redesign has to stay inside the kernel.
     elimination/lift_relation.py         the EXACT lift of a modular relation
     elimination/farkas_lp.py, farkas_lp2.py   the L1 Farkas program (does not converge)
     elimination/relation_reduced*.json   the six lifted relations, exactly
+    elimination/rank_f19.json, rank_f23.json     the ranks at two more primes
+    independent/independent_check.py, independent/independent_check.log
+                                        the independent check of this section
     lean/gen_sum.py                      the Lean generator (sum instance)
     lean/package_modular.py, lean/build_mod.sh   the modular build driver
 

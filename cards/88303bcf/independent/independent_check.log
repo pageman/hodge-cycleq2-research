@@ -1,0 +1,32 @@
+system: 12745 rows x 2516 columns, 122 right-hand-side rows
+C1/C2  the lifted relations
+  PASS  at least six relations were lifted
+  PASS  relation_reduced5295.json annihilates all 2516 columns exactly
+  PASS  relation_reduced5295.json has pairing 0 with the right-hand side
+  PASS  relation_reduced5295.json: right-hand-side rows [5295, 8042], coefficients ['1', '-2']
+  PASS  relation_reduced8033.json annihilates all 2516 columns exactly
+  PASS  relation_reduced8033.json has pairing 0 with the right-hand side
+  PASS  relation_reduced8033.json: right-hand-side rows [8033, 8032], coefficients ['1', '-1']
+  PASS  relation_reduced8034.json annihilates all 2516 columns exactly
+  PASS  relation_reduced8034.json has pairing 0 with the right-hand side
+  PASS  relation_reduced8034.json: right-hand-side rows [8034, 8042], coefficients ['1', '-1']
+  PASS  relation_reduced8037.json annihilates all 2516 columns exactly
+  PASS  relation_reduced8037.json has pairing 0 with the right-hand side
+  PASS  relation_reduced8037.json: right-hand-side rows [8037, 8042], coefficients ['1', '-1']
+  PASS  relation_reduced884.json annihilates all 2516 columns exactly
+  PASS  relation_reduced884.json has pairing 0 with the right-hand side
+  PASS  relation_reduced884.json: right-hand-side rows [884, 5295], coefficients ['1', '-1/2']
+  PASS  relation_reduced962.json annihilates all 2516 columns exactly
+  PASS  relation_reduced962.json has pairing 0 with the right-hand side
+  PASS  relation_reduced962.json: right-hand-side rows [962, 5409], coefficients ['1', '-1/2']
+C3  the relations that were declared not to lift
+  PASS  the relation of target 8032 is inconsistent modulo 1000000007
+  PASS  the relation of target 8025 is inconsistent modulo 1000000007
+C4  the pullback: index translation and sign
+  PASS  the pullback of the relation of target 884 is non-empty
+  PASS  the pullback annihilates every chart column
+  PASS  the pullback's value on the right-hand side is zero
+C5  what a certificate would have to satisfy
+  PASS  every right-hand-side row carries a non-zero value, so a functional with a non-zero pairing is what is missing
+
+VERDICT: PASS (all checks passed)

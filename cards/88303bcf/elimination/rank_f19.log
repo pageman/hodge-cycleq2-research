@@ -12,3 +12,17 @@
   column 1106, rank 1100, 721s
   column 1206, rank 1200, 822s
   column 1306, rank 1300, 919s
+  column 1408, rank 1400, 996s
+  column 1538, rank 1500, 1079s
+  column 1638, rank 1600, 1212s
+  column 1738, rank 1700, 1352s
+  column 1838, rank 1800, 1436s
+  column 1955, rank 1900, 1506s
+  column 2095, rank 2000, 1610s
+  column 2195, rank 2100, 1706s
+  column 2295, rank 2200, 1797s
+  column 2404, rank 2300, 1885s
+rank(A) = 2316 of 2516 columns
+the right-hand side is OUTSIDE the image of A: the augmented column is a pivot at row 2316, so rank[A|b] = 2317
+the witness row has 0 non-zero entries; its first few: []
+done (1901s)

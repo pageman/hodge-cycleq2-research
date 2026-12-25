@@ -1,0 +1,38 @@
+rows 12744  nnz 728391  cols 2516  target 884
+initial ||res|| = 10786.2
+  step     0  row   7075  nnz 157  corr 2.343e+08  ||res|| 3596.3  rel 3.334e-01  0s
+  step     1  row   9447  nnz  58  corr 5.188e+07  ||res|| 1869.34  rel 1.733e-01  0s
+  step     2  row   8036  nnz 122  corr 2.698e+07  ||res|| 1389.83  rel 1.289e-01  0s
+  step     3  row  10385  nnz  24  corr 1.715e+07  ||res|| 616.784  rel 5.718e-02  0s
+  step     4  row   9444  nnz  39  corr 9.121e+06  ||res|| 165.662  rel 1.536e-02  0s
+  step   100  row   1260  nnz  78  corr 1.006e+05  ||res|| 95.0455  rel 8.812e-03  0s
+  step   200  row   5540  nnz 137  corr 5.687e+04  ||res|| 82.8477  rel 7.681e-03  1s
+  step   300  row  11084  nnz  24  corr 3.297e+04  ||res|| 79.2556  rel 7.348e-03  1s
+  step   400  row   5326  nnz  67  corr 2.477e+04  ||res|| 77.5001  rel 7.185e-03  1s
+  step   500  row   5526  nnz  98  corr 3.049e+04  ||res|| 76.0241  rel 7.048e-03  1s
+  step   600  row   4772  nnz  36  corr 1.479e+04  ||res|| 75.1856  rel 6.971e-03  1s
+  step   700  row   9062  nnz  44  corr 1.605e+04  ||res|| 74.6735  rel 6.923e-03  2s
+  step   800  row   9992  nnz  49  corr 1.312e+04  ||res|| 74.0848  rel 6.869e-03  2s
+  step   900  row   1450  nnz  84  corr 9697  ||res|| 73.6956  rel 6.832e-03  2s
+  step  1000  row   5322  nnz  66  corr 8684  ||res|| 73.3539  rel 6.801e-03  2s
+  step  1100  row  11484  nnz  29  corr 7842  ||res|| 73.0617  rel 6.774e-03  3s
+  step  1200  row   8700  nnz  92  corr 8306  ||res|| 72.8093  rel 6.750e-03  3s
+  step  1300  row   2816  nnz 101  corr 6537  ||res|| 72.6056  rel 6.731e-03  3s
+  step  1400  row   6923  nnz  66  corr 5828  ||res|| 72.4509  rel 6.717e-03  3s
+  step  1500  row   4347  nnz 108  corr 5983  ||res|| 72.344  rel 6.707e-03  4s
+  step  1600  row    687  nnz  41  corr 4705  ||res|| 72.2244  rel 6.696e-03  4s
+  step  1700  row   5324  nnz  63  corr 4939  ||res|| 72.1273  rel 6.687e-03  4s
+  step  1800  row  12153  nnz  20  corr 4034  ||res|| 72.0563  rel 6.680e-03  4s
+  step  1900  row   1548  nnz  69  corr 3963  ||res|| 71.9815  rel 6.674e-03  4s
+  step  2000  row   1042  nnz 171  corr 4136  ||res|| 71.9209  rel 6.668e-03  5s
+  step  2100  row   8939  nnz  34  corr 3673  ||res|| 71.8576  rel 6.662e-03  5s
+  step  2200  row   1781  nnz 137  corr 4756  ||res|| 71.7969  rel 6.656e-03  5s
+  step  2300  row   2372  nnz  87  corr 3664  ||res|| 71.731  rel 6.650e-03  5s
+  step  2400  row   7674  nnz  91  corr 2623  ||res|| 71.6957  rel 6.647e-03  6s
+  step  2500  row   2112  nnz 163  corr 3301  ||res|| 71.654  rel 6.643e-03  6s
+  step  2600  row   3206  nnz  70  corr 2479  ||res|| 71.6219  rel 6.640e-03  6s
+  step  2700  row    649  nnz  68  corr 2441  ||res|| 71.5919  rel 6.637e-03  6s
+  step  2800  row   5004  nnz 160  corr 2675  ||res|| 71.5674  rel 6.635e-03  7s
+  step  2900  row   5971  nnz  26  corr 7452  ||res|| 69.132  rel 6.409e-03  7s
+final: 3000 rows, rel residual 6.402e-03, 7s
+wrote sparse_null_f101_d884.json

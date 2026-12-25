@@ -1,0 +1,19 @@
+{
+ "modulus": 101,
+ "target_row": 7664,
+ "support": [
+  7658,
+  7664
+ ],
+ "selected": [
+  7658
+ ],
+ "y": {
+  "7664": 1,
+  "7658": 1
+ },
+ "y_dot_b": 0,
+ "pool": "all",
+ "steps": 1,
+ "seconds": 0.9
+}

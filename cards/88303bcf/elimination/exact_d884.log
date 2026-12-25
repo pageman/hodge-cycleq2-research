@@ -1,0 +1,6 @@
+target row 884, support 403 rows, y . b (mod 101) = 43
+pivot equations chosen over F101 (0s)
+exact solve done (3s), common denominator 6 digits
+equations checked: 2516, failures: 0
+lambda . b (over Q) = 0
+VERDICT: PASS -- the relation holds over Q

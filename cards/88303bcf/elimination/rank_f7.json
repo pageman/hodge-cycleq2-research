@@ -1,0 +1,9 @@
+{
+ "modulus": 7,
+ "rank_A": 2316,
+ "rank_aug": 2317,
+ "b_outside_image": true,
+ "b_inside_image": false,
+ "witness_row": 2316,
+ "seconds": 1797.2
+}

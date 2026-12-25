@@ -1,0 +1,292 @@
+{
+ "0": {
+  "S_exp": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   0
+  ],
+  "support_raw": 131,
+  "support_reduced": 109,
+  "denominator": 26748059480064,
+  "columns_violated": 655,
+  "first_violations": [
+   [
+    17,
+    26873856
+   ],
+   [
+    18,
+    -181398528
+   ],
+   [
+    23,
+    -34828517376
+   ]
+  ],
+  "pairing_scaled": -23218545024
+ },
+ "1": {
+  "S_exp": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "support_raw": 97,
+  "support_reduced": 83,
+  "denominator": 348286433472,
+  "columns_violated": 557,
+  "first_violations": [
+   [
+    7,
+    5015276269056
+   ],
+   [
+    13,
+    17832241207296
+   ],
+   [
+    19,
+    -2089718600832
+   ]
+  ],
+  "pairing_scaled": 94733103688704
+ },
+ "2": {
+  "S_exp": [
+   0,
+   0,
+   1,
+   2,
+   0,
+   0
+  ],
+  "support_raw": 152,
+  "support_reduced": 136,
+  "denominator": 2560481280,
+  "columns_violated": 782,
+  "first_violations": [
+   [
+    4,
+    4652717493760
+   ],
+   [
+    5,
+    111875730059520
+   ],
+   [
+    6,
+    111875730059520
+   ]
+  ],
+  "pairing_scaled": -4024066369956135552
+ },
+ "3": {
+  "S_exp": [
+   0,
+   0,
+   3,
+   0,
+   0,
+   0
+  ],
+  "support_raw": 154,
+  "support_reduced": 134,
+  "denominator": 1630263304248046792571520,
+  "columns_violated": 1019,
+  "first_violations": [
+   [
+    4,
+    -897320779778354113651968
+   ],
+   [
+    6,
+    476095718048858256384
+   ],
+   [
+    7,
+    476095718048858256384
+   ]
+  ],
+  "pairing_scaled": 347777312507678069791875072
+ },
+ "4": {
+  "S_exp": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "support_raw": 130,
+  "support_reduced": 112,
+  "denominator": 155520,
+  "columns_violated": 660,
+  "first_violations": [
+   [
+    4,
+    8599530240
+   ],
+   [
+    6,
+    -92874739968
+   ],
+   [
+    7,
+    -108353863296
+   ]
+  ],
+  "pairing_scaled": -123836304384
+ },
+ "5": {
+  "S_exp": [
+   1,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "support_raw": 157,
+  "support_reduced": 138,
+  "denominator": 2167088152320,
+  "columns_violated": 1060,
+  "first_violations": [
+   [
+    4,
+    3822024960
+   ],
+   [
+    5,
+    68796449280
+   ],
+   [
+    6,
+    68796449280
+   ]
+  ],
+  "pairing_scaled": 258493246815338496
+ },
+ "6": {
+  "S_exp": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "support_raw": 190,
+  "support_reduced": 161,
+  "denominator": 4884657973198848,
+  "columns_violated": 1132,
+  "first_violations": [
+   [
+    0,
+    -829928662710091776
+   ],
+   [
+    1,
+    1607782486065020928
+   ],
+   [
+    6,
+    -24046101866741760
+   ]
+  ],
+  "pairing_scaled": 1505016918531330048
+ },
+ "7": {
+  "S_exp": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "support_raw": 174,
+  "support_reduced": 159,
+  "denominator": 42997780800,
+  "columns_violated": 1062,
+  "first_violations": [
+   [
+    14,
+    429977808000
+   ],
+   [
+    15,
+    -1504922328000
+   ],
+   [
+    18,
+    25480166400
+   ]
+  ],
+  "pairing_scaled": 5706459078428160
+ },
+ "8": {
+  "S_exp": [
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "support_raw": 156,
+  "support_reduced": 136,
+  "denominator": 466560,
+  "columns_violated": 1109,
+  "first_violations": [
+   [
+    0,
+    23639040
+   ],
+   [
+    1,
+    -43545600
+   ],
+   [
+    9,
+    33592320
+   ]
+  ],
+  "pairing_scaled": 42298490880
+ },
+ "9": {
+  "S_exp": [
+   3,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "support_raw": 151,
+  "support_reduced": 130,
+  "denominator": 103194673920,
+  "columns_violated": 1070,
+  "first_violations": [
+   [
+    0,
+    -832171883397120
+   ],
+   [
+    1,
+    -1069932412108800
+   ],
+   [
+    6,
+    -898940270592
+   ]
+  ],
+  "pairing_scaled": -1238336087040
+ }
+}

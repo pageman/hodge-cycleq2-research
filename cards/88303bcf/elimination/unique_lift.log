@@ -1,0 +1,6 @@
+===== target 6300  (0s elapsed)
+=== /usr/bin/python3 farkas_sum2.py 101 4000 -6301 same
+   timed out after 1500s
+   the greedy did not converge
+===== target 2530  (1500s elapsed)
+=== /usr/bin/python3 farkas_sum2.py 101 4000 -2531 same

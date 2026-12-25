@@ -1,0 +1,8 @@
+system 12745 x 2516, rhs rows 122 (1s)
+Traceback (most recent call last):
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/88303bcf/cards/88303bcf/elimination/shadow_union_kernel.py", line 112, in <module>
+    main()
+  File "/run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/88303bcf/cards/88303bcf/elimination/shadow_union_kernel.py", line 45, in main
+    lam[r] = lam.get(r, 0) + int(entry["w"])
+                             ^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-71/3981276'

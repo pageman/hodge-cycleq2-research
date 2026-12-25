@@ -1,0 +1,21 @@
+{
+ "rank_free_over_R": 2516,
+ "ncols": 2516,
+ "targets": {
+  "884": {
+   "b": 144,
+   "residual_nonzero": 2516,
+   "support": 2492
+  },
+  "5295": {
+   "b": 288,
+   "residual_nonzero": 2516,
+   "support": 2515
+  },
+  "1622": {
+   "b": -576,
+   "residual_nonzero": 2516,
+   "support": 2506
+  }
+ }
+}

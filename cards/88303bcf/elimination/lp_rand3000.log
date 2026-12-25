@@ -1,0 +1,5 @@
+A: 12745 x 2516, 728534 nonzeros, 122 right-hand-side rows
+rows kept: 3122 (of 12745), entries 188065
+LP: 6244 variables, 2517 equality constraints, 600s limit
+status 1 after 606s
+Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

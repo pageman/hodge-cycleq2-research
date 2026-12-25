@@ -1,0 +1,25 @@
+Card 88303bcf: an exact lift of modular relations, and the structure of the sum instance.
+
+The lift machinery (elimination/lift_relation.py) decides, exactly, whether a
+relation found over a prime is a relation of the rational system: it solves the
+same system over other primes, takes the pivot equations as a square system,
+solves it over Q with a fraction-free elimination, and checks the result with
+integer arithmetic against all 2516 chart columns.  It reproduces the known
+relation of target 884 (denominator 259200, 0 failures) and it decides that the
+620-coefficient relation of the 'nob' pursuit and the 139-coefficient relation of
+target 8025 do NOT lift: they are artefacts of the prime.
+
+Six further relations lift, and every one of them pairs to zero: the
+right-hand-side rows fall into classes that are equivalent up to a short
+correction, and the correction always carries the ratio of the right-hand-side
+values.  The certificate therefore has to combine rows from different classes,
+whose free-row expansion is long: the sum instance's certificate is intrinsically
+much larger than the ten monomial certificates.
+
+Two pipeline bugs are fixed: the pullback looked the weights up by exponent
+vector while the certificate is indexed by the row of the reduced system (it
+produced an empty functional), and the certificate sign convention is now
+z = e_target - sum_i beta_i e_{sel_i}.  With the corrected signs the pullback
+refuses a right-hand-side matching relation, which is what a certificate must
+do.  The L1 Farkas program does not terminate on this matrix, and the free-row
+pursuit diverges over a generic prime; both routes are closed and recorded.

@@ -1,0 +1,27 @@
+{
+ "pool_884": {
+  "support_size": 503,
+  "rank_mod": 503,
+  "kernel_dim_mod": 0
+ },
+ "pool_5295": {
+  "support_size": 515,
+  "rank_mod": 515,
+  "kernel_dim_mod": 0
+ },
+ "pool_8042": {
+  "support_size": 526,
+  "rank_mod": 526,
+  "kernel_dim_mod": 0
+ },
+ "pool_union": {
+  "support_size": 534,
+  "rank_mod": 532,
+  "kernel_dim_mod": 2
+ },
+ "d884": {
+  "support_size": 404,
+  "rank_mod": 403,
+  "kernel_dim_mod": 1
+ }
+}

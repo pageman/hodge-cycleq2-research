@@ -1,0 +1,11 @@
+target row 884, support 121 rows
+pivot equations chosen over F101 (3s)
+  (Bareiss)  1s
+equations checked: 2516, failures: 278 (4s)
+   column 12: residual -48
+   column 14: residual -48
+   column 179: residual 48
+lambda . b (over Q) = -106272/43
+common denominator: 3 digits
+VERDICT: FAIL -- the relation holds only modulo 101
+wrote exact_relation_rhsrows.json (4s)

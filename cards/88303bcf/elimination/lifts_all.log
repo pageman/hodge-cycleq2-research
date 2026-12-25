@@ -1,0 +1,54 @@
+=== 5295 ===
+target 5295, support 16 rows (target + 15 selected)
+mod 1000000007: rank 15, consistent (2s)
+exact solve over Q on 15 pivot equations ...
+the square system solved over Q (2s)
+common denominator 720
+columns checked: 2516, failures: 0
+the pairing (scaled by 720): 0
+the pairing vanishes: the relation matches the right-hand side
+=== 962 ===
+target 962, support 25 rows (target + 24 selected)
+mod 1000000007: rank 24, consistent (2s)
+exact solve over Q on 24 pivot equations ...
+the square system solved over Q (2s)
+common denominator 192
+columns checked: 2516, failures: 0
+the pairing (scaled by 192): 0
+the pairing vanishes: the relation matches the right-hand side
+=== 8033 ===
+target 8033, support 23 rows (target + 22 selected)
+mod 1000000007: rank 22, consistent (2s)
+exact solve over Q on 22 pivot equations ...
+the square system solved over Q (2s)
+common denominator 1123200
+columns checked: 2516, failures: 0
+the pairing (scaled by 1123200): 0
+the pairing vanishes: the relation matches the right-hand side
+=== 8037 ===
+target 8037, support 41 rows (target + 40 selected)
+mod 1000000007: rank 40, consistent (2s)
+exact solve over Q on 40 pivot equations ...
+the square system solved over Q (2s)
+common denominator 2880
+columns checked: 2516, failures: 0
+the pairing (scaled by 2880): 0
+the pairing vanishes: the relation matches the right-hand side
+=== 8025 ===
+target 8025, support 140 rows (target + 139 selected)
+mod 1000000007: INCONSISTENT - the relation does not lift here
+mod 1000000009: INCONSISTENT - the relation does not lift here
+mod 999999937: INCONSISTENT - the relation does not lift here
+mod 100003: INCONSISTENT - the relation does not lift here
+mod 10007: INCONSISTENT - the relation does not lift here
+mod 1009: INCONSISTENT - the relation does not lift here
+the relation does not lift over the rationals
+=== 8034 ===
+target 8034, support 143 rows (target + 142 selected)
+mod 1000000007: rank 142, consistent (2s)
+exact solve over Q on 142 pivot equations ...
+the square system solved over Q (2s)
+common denominator 108000
+columns checked: 2516, failures: 0
+the pairing (scaled by 108000): 0
+the pairing vanishes: the relation matches the right-hand side

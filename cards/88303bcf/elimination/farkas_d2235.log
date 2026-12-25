@@ -1,0 +1,22 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row: 2235 (row without a source term)
+pool: 12744 rows
+built in 4s
+  step 0: pivot col 37, row 2267, residual nnz 291  4s
+  step 50: pivot col 489, row 12259, residual nnz 159  12s
+  step 100: pivot col 91, row 5241, residual nnz 262  23s
+  step 150: pivot col 158, row 1387, residual nnz 355  42s
+  step 200: pivot col 377, row 12256, residual nnz 348  69s
+  step 250: pivot col 530, row 11465, residual nnz 346  104s
+  step 300: pivot col 944, row 5050, residual nnz 359  146s
+  step 350: pivot col 302, row 2365, residual nnz 377  217s
+  step 400: pivot col 615, row 12309, residual nnz 368  281s
+  step 450: pivot col 876, row 11931, residual nnz 400  338s
+  step 500: pivot col 1208, row 778, residual nnz 391  452s
+  step 550: pivot col 278, row 12461, residual nnz 399  569s
+  step 600: pivot col 1194, row 12423, residual nnz 392  665s
+  step 650: pivot col 1317, row 2905, residual nnz 391  748s
+  step 700: pivot col 1156, row 11862, residual nnz 394  830s
+  step 750: pivot col 1394, row 7786, residual nnz 414  915s
+  step 800: pivot col 1281, row 8802, residual nnz 423  1013s
+  step 850: pivot col 41, row 11896, residual nnz 403  1153s

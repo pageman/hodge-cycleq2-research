@@ -1,0 +1,28 @@
+[A|b]: 12745 x 2517 over F101, tracking 2317 rows
+  column 99, rank 100, 22s
+  column 199, rank 200, 90s
+  column 299, rank 300, 193s
+  column 399, rank 400, 312s
+  column 499, rank 500, 455s
+  column 599, rank 598, 562s
+  column 699, rank 698, 616s
+  column 799, rank 798, 671s
+  column 899, rank 898, 729s
+  column 999, rank 995, 753s
+  column 1099, rank 1093, 785s
+  column 1199, rank 1193, 815s
+  column 1299, rank 1293, 841s
+  column 1399, rank 1391, 877s
+  column 1499, rank 1470, 910s
+  column 1599, rank 1561, 966s
+  column 1699, rank 1661, 1024s
+  column 1799, rank 1761, 1070s
+  column 1899, rank 1860, 1112s
+  column 2099, rank 2004, 1181s
+  column 2199, rank 2104, 1230s
+  column 2299, rank 2204, 1275s
+the augmented column is a pivot at row 2316
+the witness is a combination of 1 original rows
+columns annihilated: 2376 of 2516 (failures 140)
+the witness on the right-hand side: 0
+wrote witness_f101.json (1301s)

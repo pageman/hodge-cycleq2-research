@@ -1,0 +1,21 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 5295, b = 86, 122 right-hand-side rows
+candidates 12623 rows (right-hand-side-free only), built in 4s
+  step 0: pivot col 86, row 5278, residual nnz 197  (4s)
+  step 50: pivot col 478, row 12177, residual nnz 307  (28s)
+  step 100: pivot col 112, row 2987, residual nnz 234  (97s)
+  step 150: pivot col 267, row 12265, residual nnz 249  (126s)
+  step 200: pivot col 1119, row 12162, residual nnz 237  (161s)
+  step 250: pivot col 1317, row 7106, residual nnz 242  (201s)
+  step 300: pivot col 1406, row 7063, residual nnz 258  (228s)
+  step 350: pivot col 349, row 7085, residual nnz 239  (273s)
+  step 400: pivot col 793, row 7007, residual nnz 261  (320s)
+  step 450: pivot col 1344, row 8743, residual nnz 245  (374s)
+  step 500: pivot col 1341, row 12525, residual nnz 263  (433s)
+  step 550: pivot col 1482, row 7977, residual nnz 303  (490s)
+  step 600: pivot col 1599, row 6680, residual nnz 289  (539s)
+  step 650: pivot col 351, row 9006, residual nnz 342  (582s)
+  step 700: pivot col 1562, row 1553, residual nnz 341  (641s)
+  step 750: pivot col 1774, row 2074, residual nnz 332  (712s)
+phase 1: 800 rows selected, residual nnz 327  (800s)
+the target row is NOT in the span of the selection

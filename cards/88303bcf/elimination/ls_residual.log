@@ -1,0 +1,5 @@
+[sum] 12745 x 2516, 728534 non-zeros
+[sum] normal equations built (2s)
+[sum] ||A z - b|| / ||b|| = 7.729665e-01   (||b|| = 2596.76, ||z|| = 0.0459578)
+[sum] the right-hand side is OUTSIDE the image of A over R
+[sum] done (12s)

@@ -1,0 +1,16 @@
+target rows 1689 (b = 8) and 1622 (b = -576)
+candidates: 12623 rows free of the right-hand side
+  step 0: pivot col 25, row 1623, residual nnz 218  4s
+  step 50: pivot col 60, row 297, residual nnz 1299  10s
+  step 100: pivot col 124, row 2676, residual nnz 1861  22s
+  step 150: pivot col 165, row 2604, residual nnz 1990  48s
+  step 200: pivot col 214, row 687, residual nnz 1994  94s
+  step 250: pivot col 257, row 6290, residual nnz 2067  158s
+  step 300: pivot col 305, row 461, residual nnz 2069  233s
+  step 350: pivot col 354, row 6043, residual nnz 2068  318s
+  step 400: pivot col 403, row 12040, residual nnz 2044  415s
+  step 450: pivot col 450, row 12236, residual nnz 2020  526s
+  step 500: pivot col 500, row 2938, residual nnz 1971  645s
+  step 550: pivot col 552, row 243, residual nnz 1939  770s
+phase 1: 600 rows selected, residual nnz 1892  926s
+the difference of the two rows is not in the span of the selection

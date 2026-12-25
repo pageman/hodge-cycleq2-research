@@ -1,0 +1,17 @@
+[A|b]: 12745 x 2517 over F101, tracking 2317 pivot rows
+  column 199, rank 200, 154840 history entries, 18s
+  column 399, rank 400, 764288 history entries, 63s
+  column 599, rank 598, 1871279 history entries, 133s
+  column 799, rank 798, 2866464 history entries, 188s
+  column 999, rank 995, 3961511 history entries, 242s
+  column 1199, rank 1193, 5290707 history entries, 304s
+  column 1399, rank 1391, 6492788 history entries, 355s
+  column 1599, rank 1561, 7640690 history entries, 400s
+  column 1799, rank 1761, 9110885 history entries, 454s
+  column 2199, rank 2104, 11677930 history entries, 535s
+the augmented column is a pivot at row 2316
+the row that won the b pivot came from position 2408
+the pure row is a combination of 2192 original rows
+columns annihilated: 1212 of 2516 (failures 1304)
+the value on the right-hand side: 0
+wrote witness_f101.json (582s)

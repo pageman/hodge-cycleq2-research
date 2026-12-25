@@ -1,0 +1,1099 @@
+[
+ {
+  "free_col": 0,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    884,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "884": "1"
+  }
+ },
+ {
+  "free_col": 1,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    962,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "962": "1"
+  }
+ },
+ {
+  "free_col": 2,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    1304,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1304": "1"
+  }
+ },
+ {
+  "free_col": 3,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    1518,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1518": "1"
+  }
+ },
+ {
+  "free_col": 4,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    1519,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1519": "1"
+  }
+ },
+ {
+  "free_col": 5,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    1535,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1535": "1"
+  }
+ },
+ {
+  "free_col": 6,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    1568,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1568": "1"
+  }
+ },
+ {
+  "free_col": 7,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    1570,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1570": "1"
+  }
+ },
+ {
+  "free_col": 8,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    1571,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1571": "1"
+  }
+ },
+ {
+  "free_col": 9,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    1590,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1590": "1"
+  }
+ },
+ {
+  "free_col": 10,
+  "pairing": "152",
+  "rhs_part": [
+   [
+    1591,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1591": "1"
+  }
+ },
+ {
+  "free_col": 11,
+  "pairing": "-576",
+  "rhs_part": [
+   [
+    1622,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1622": "1"
+  }
+ },
+ {
+  "free_col": 12,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    1624,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1624": "1"
+  }
+ },
+ {
+  "free_col": 13,
+  "pairing": "32",
+  "rhs_part": [
+   [
+    1631,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1631": "1"
+  }
+ },
+ {
+  "free_col": 14,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    1632,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1632": "1"
+  }
+ },
+ {
+  "free_col": 15,
+  "pairing": "32",
+  "rhs_part": [
+   [
+    1640,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1640": "1"
+  }
+ },
+ {
+  "free_col": 16,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    1641,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1641": "1"
+  }
+ },
+ {
+  "free_col": 17,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    1670,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1670": "1"
+  }
+ },
+ {
+  "free_col": 18,
+  "pairing": "-144",
+  "rhs_part": [
+   [
+    1672,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1672": "1"
+  }
+ },
+ {
+  "free_col": 20,
+  "pairing": "-16",
+  "rhs_part": [
+   [
+    1679,
+    "-1"
+   ],
+   [
+    1680,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1679": "-1",
+   "1680": "1"
+  }
+ },
+ {
+  "free_col": 21,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    1688,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1688": "1"
+  }
+ },
+ {
+  "free_col": 22,
+  "pairing": "8",
+  "rhs_part": [
+   [
+    1689,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1689": "1"
+  }
+ },
+ {
+  "free_col": 23,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    1772,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1772": "1"
+  }
+ },
+ {
+  "free_col": 27,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    1982,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "1982": "1"
+  }
+ },
+ {
+  "free_col": 28,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2002,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2002": "1"
+  }
+ },
+ {
+  "free_col": 29,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2003,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2003": "1"
+  }
+ },
+ {
+  "free_col": 30,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    2034,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2034": "1"
+  }
+ },
+ {
+  "free_col": 31,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    2036,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2036": "1"
+  }
+ },
+ {
+  "free_col": 34,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2052,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2052": "1"
+  }
+ },
+ {
+  "free_col": 35,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2053,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2053": "1"
+  }
+ },
+ {
+  "free_col": 38,
+  "pairing": "72",
+  "rhs_part": [
+   [
+    2256,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2256": "1"
+  }
+ },
+ {
+  "free_col": 40,
+  "pairing": "8",
+  "rhs_part": [
+   [
+    2367,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2367": "1"
+  }
+ },
+ {
+  "free_col": 43,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    2460,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2460": "1"
+  }
+ },
+ {
+  "free_col": 44,
+  "pairing": "24",
+  "rhs_part": [
+   [
+    2464,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2464": "1"
+  }
+ },
+ {
+  "free_col": 49,
+  "pairing": "104",
+  "rhs_part": [
+   [
+    2513,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2513": "1"
+  }
+ },
+ {
+  "free_col": 50,
+  "pairing": "-272",
+  "rhs_part": [
+   [
+    2514,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2514": "1"
+  }
+ },
+ {
+  "free_col": 51,
+  "pairing": "32",
+  "rhs_part": [
+   [
+    2515,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2515": "1"
+  }
+ },
+ {
+  "free_col": 52,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2516,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2516": "1"
+  }
+ },
+ {
+  "free_col": 53,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2517,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2517": "1"
+  }
+ },
+ {
+  "free_col": 54,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2518,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2518": "1"
+  }
+ },
+ {
+  "free_col": 55,
+  "pairing": "32",
+  "rhs_part": [
+   [
+    2519,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2519": "1"
+  }
+ },
+ {
+  "free_col": 56,
+  "pairing": "8",
+  "rhs_part": [
+   [
+    2520,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2520": "1"
+  }
+ },
+ {
+  "free_col": 57,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2521,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2521": "1"
+  }
+ },
+ {
+  "free_col": 59,
+  "pairing": "52",
+  "rhs_part": [
+   [
+    2530,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2530": "1"
+  }
+ },
+ {
+  "free_col": 60,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2531,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2531": "1"
+  }
+ },
+ {
+  "free_col": 61,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    2670,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2670": "1"
+  }
+ },
+ {
+  "free_col": 62,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2675,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2675": "1"
+  }
+ },
+ {
+  "free_col": 63,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2691,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2691": "1"
+  }
+ },
+ {
+  "free_col": 64,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    2742,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2742": "1"
+  }
+ },
+ {
+  "free_col": 65,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    2834,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2834": "1"
+  }
+ },
+ {
+  "free_col": 66,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    2835,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2835": "1"
+  }
+ },
+ {
+  "free_col": 67,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    2839,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2839": "1"
+  }
+ },
+ {
+  "free_col": 68,
+  "pairing": "152",
+  "rhs_part": [
+   [
+    2855,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "2855": "1"
+  }
+ },
+ {
+  "free_col": 69,
+  "pairing": "-576",
+  "rhs_part": [
+   [
+    4372,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "4372": "1"
+  }
+ },
+ {
+  "free_col": 72,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    4433,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "4433": "1"
+  }
+ },
+ {
+  "free_col": 77,
+  "pairing": "-144",
+  "rhs_part": [
+   [
+    4667,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "4667": "1"
+  }
+ },
+ {
+  "free_col": 78,
+  "pairing": "8",
+  "rhs_part": [
+   [
+    4669,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "4669": "1"
+  }
+ },
+ {
+  "free_col": 80,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    4712,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "4712": "1"
+  }
+ },
+ {
+  "free_col": 83,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    5077,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5077": "1"
+  }
+ },
+ {
+  "free_col": 84,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    5079,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5079": "1"
+  }
+ },
+ {
+  "free_col": 85,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    5119,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5119": "1"
+  }
+ },
+ {
+  "free_col": 86,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    5125,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5125": "1"
+  }
+ },
+ {
+  "free_col": 87,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    5183,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5183": "1"
+  }
+ },
+ {
+  "free_col": 88,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    5295,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "5295": "1"
+  }
+ },
+ {
+  "free_col": 91,
+  "pairing": "36",
+  "rhs_part": [
+   [
+    6300,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6300": "1"
+  }
+ },
+ {
+  "free_col": 92,
+  "pairing": "-108",
+  "rhs_part": [
+   [
+    6510,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6510": "1"
+  }
+ },
+ {
+  "free_col": 94,
+  "pairing": "-432",
+  "rhs_part": [
+   [
+    6716,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6716": "1"
+  }
+ },
+ {
+  "free_col": 95,
+  "pairing": "-576",
+  "rhs_part": [
+   [
+    6717,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6717": "1"
+  }
+ },
+ {
+  "free_col": 96,
+  "pairing": "-576",
+  "rhs_part": [
+   [
+    6718,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6718": "1"
+  }
+ },
+ {
+  "free_col": 97,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    6749,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6749": "1"
+  }
+ },
+ {
+  "free_col": 100,
+  "pairing": "16",
+  "rhs_part": [
+   [
+    6753,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6753": "1"
+  }
+ },
+ {
+  "free_col": 101,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    6913,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "6913": "1"
+  }
+ },
+ {
+  "free_col": 102,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    7075,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "7075": "1"
+  }
+ },
+ {
+  "free_col": 104,
+  "pairing": "-288",
+  "rhs_part": [
+   [
+    8016,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8016": "1"
+  }
+ },
+ {
+  "free_col": 105,
+  "pairing": "-432",
+  "rhs_part": [
+   [
+    8017,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8017": "1"
+  }
+ },
+ {
+  "free_col": 108,
+  "pairing": "8",
+  "rhs_part": [
+   [
+    8021,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8021": "1"
+  }
+ },
+ {
+  "free_col": 112,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    8033,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8033": "1"
+  }
+ },
+ {
+  "free_col": 114,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    8035,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8035": "1"
+  }
+ },
+ {
+  "free_col": 115,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    8036,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8036": "1"
+  }
+ },
+ {
+  "free_col": 116,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    8037,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8037": "1"
+  }
+ },
+ {
+  "free_col": 118,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    8039,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8039": "1"
+  }
+ },
+ {
+  "free_col": 119,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    8040,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8040": "1"
+  }
+ },
+ {
+  "free_col": 120,
+  "pairing": "288",
+  "rhs_part": [
+   [
+    8041,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8041": "1"
+  }
+ },
+ {
+  "free_col": 121,
+  "pairing": "144",
+  "rhs_part": [
+   [
+    8042,
+    "1"
+   ]
+  ],
+  "coefficients": {
+   "8042": "1"
+  }
+ }
+]

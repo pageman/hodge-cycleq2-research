@@ -1,0 +1,9 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row: 7641 (row without a source term)
+pool: 12744 rows
+built in 5s
+  step 0: pivot col 122, row 7642, residual nnz 23  5s
+  step 50: pivot col 46, row 1570, residual nnz 641  33s
+  step 100: pivot col 36, row 1640, residual nnz 932  98s
+phase 1: 119 rows selected, residual nnz 0  124s
+wrote sparse_null_f101_d7641b1000.json  y . b = 0  124s

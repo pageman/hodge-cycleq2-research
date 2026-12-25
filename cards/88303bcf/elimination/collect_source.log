@@ -1,0 +1,7 @@
+source-bearing targets: [884, 1591, 1680, 2034, 2367, 2514, 2531, 4374, 4712, 5843, 6753, 8025]
+target 884: phase 1: 210 rows selected, residual nnz 0  162s
+   _d884 :: value on the right-hand side: particular 0, 0 free directions
+target 1591: phase 1: 400 rows selected, residual nnz 174  319s
+target 1680: phase 1: 400 rows selected, residual nnz 401  175s
+target 2034: phase 1: 400 rows selected, residual nnz 260  134s
+target 2367: phase 1: 400 rows selected, residual nnz 195  110s

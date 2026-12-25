@@ -1,0 +1,13 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row: 884  rhs rows: 122
+candidates 12744 rows, built in 1s
+  step 0: pivot col 12, row 834, residual nnz 157  1s
+  step 50: pivot col 1130, row 11502, residual nnz 44  3s
+  step 100: pivot col 21, row 11281, residual nnz 62  8s
+  step 150: pivot col 174, row 9664, residual nnz 55  19s
+  step 200: pivot col 912, row 12183, residual nnz 51  35s
+phase 1: 210 rows selected, residual nnz 0  38s
+phase 2: rank 210 of the 2516 x 210 system  39s
+support 96  equations failed: 280  y . b = 11  40s
+the vector does not annihilate the columns
+EXIT=1

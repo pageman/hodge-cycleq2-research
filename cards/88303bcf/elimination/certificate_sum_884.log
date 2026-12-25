@@ -1,0 +1,6 @@
+target 884 (b = 144), support 2334 rows
+solving over the reals (least squares) ...
+  lstsq in 9s, rank 2316, ||A b - t|| = 7.67e-10
+  2334 of 2334 coefficients survive the prune
+  rank over F101 of the pruned support: 2237 of 2334  (85s)
+  the pruned rows are dependent over F_p

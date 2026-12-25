@@ -1,0 +1,31 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8032, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 4s
+  step 0: pivot col 130, row 5843, residual nnz 48  (4s)
+  step 50: pivot col 1030, row 12408, residual nnz 18  (23s)
+  step 100: pivot col 1220, row 12413, residual nnz 24  (58s)
+  step 150: pivot col 1894, row 12103, residual nnz 8  (108s)
+  step 200: pivot col 255, row 11238, residual nnz 40  (140s)
+  step 250: pivot col 381, row 8324, residual nnz 37  (194s)
+  step 300: pivot col 1151, row 9370, residual nnz 41  (238s)
+  step 350: pivot col 1611, row 12683, residual nnz 17  (325s)
+  step 400: pivot col 2012, row 12685, residual nnz 18  (401s)
+  step 450: pivot col 585, row 12477, residual nnz 41  (467s)
+  step 500: pivot col 1919, row 1242, residual nnz 49  (578s)
+  step 550: pivot col 153, row 7920, residual nnz 40  (707s)
+  step 600: pivot col 1042, row 1211, residual nnz 59  (847s)
+  step 650: pivot col 283, row 12330, residual nnz 42  (1039s)
+  step 700: pivot col 1461, row 11078, residual nnz 66  (1246s)
+  step 750: pivot col 500, row 9894, residual nnz 50  (1425s)
+  step 800: pivot col 274, row 10998, residual nnz 24  (1563s)
+  step 850: pivot col 795, row 10839, residual nnz 49  (1714s)
+  step 900: pivot col 216, row 4850, residual nnz 78  (1881s)
+  step 950: pivot col 986, row 5010, residual nnz 54  (2011s)
+  step 1000: pivot col 1082, row 4751, residual nnz 48  (2140s)
+  step 1050: pivot col 1853, row 11083, residual nnz 40  (2275s)
+  step 1100: pivot col 2095, row 11332, residual nnz 30  (2409s)
+  step 1150: pivot col 484, row 7591, residual nnz 12  (2506s)
+phase 1: 1170 rows selected, residual nnz 0  (2544s)
+columns checked: 2516, failures: 0
+support 1171 rows, lambda . b = 0 (mod 101)  (2557s)
+wrote shadow_candidate_8032.json

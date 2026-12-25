@@ -1,0 +1,19 @@
+free rows: 12623, right-hand-side rows: 122
+built the free-row matrix (6s)
+  column 199, rank 200, 49s
+  column 399, rank 400, 174s
+  column 599, rank 600, 222s
+  column 799, rank 800, 277s
+  column 999, rank 1000, 395s
+  column 1199, rank 1200, 512s
+  column 1399, rank 1400, 627s
+  column 1599, rank 1600, 741s
+  column 1799, rank 1800, 856s
+  column 1999, rank 2000, 971s
+  column 2199, rank 2200, 1083s
+  column 2399, rank 2400, 1189s
+rank of the free rows over R: 2516 of 2516 columns  (1249s)
+  target 884 (b = 144): residual of the expression 2516 of 2516 columns, max |residual| 6.65e+32, support 2492 pivot rows  [1253s]
+  target 5295 (b = 288): residual of the expression 2516 of 2516 columns, max |residual| 1.46e+33, support 2515 pivot rows  [1257s]
+  target 1622 (b = -576): residual of the expression 2516 of 2516 columns, max |residual| 6.55e+32, support 2506 pivot rows  [1260s]
+done (1260s)

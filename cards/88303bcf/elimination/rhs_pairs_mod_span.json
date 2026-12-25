@@ -1,0 +1,147 @@
+{
+ "d884": {
+  "span_size": 25,
+  "rank": 25,
+  "pairs": [
+   {
+    "t": 884,
+    "u": 5295,
+    "c_mod": 51,
+    "b_t": 144,
+    "b_u": 288,
+    "b_ratio": "1/2",
+    "non_b_matching": true
+   }
+  ]
+ },
+ "sw_d0": {
+  "span_size": 5,
+  "rank": 5,
+  "pairs": []
+ },
+ "sw_d10202": {
+  "span_size": 1,
+  "rank": 1,
+  "pairs": []
+ },
+ "sw_d11462": {
+  "span_size": 2,
+  "rank": 2,
+  "pairs": []
+ },
+ "sw_d11882": {
+  "span_size": 4,
+  "rank": 4,
+  "pairs": []
+ },
+ "sw_d1703": {
+  "span_size": 28,
+  "rank": 28,
+  "pairs": []
+ },
+ "sw_d3009": {
+  "span_size": 11,
+  "rank": 11,
+  "pairs": []
+ },
+ "sw_d3849": {
+  "span_size": 3,
+  "rank": 3,
+  "pairs": []
+ },
+ "sw_d420": {
+  "span_size": 19,
+  "rank": 19,
+  "pairs": []
+ },
+ "sw_d4269": {
+  "span_size": 1,
+  "rank": 1,
+  "pairs": []
+ },
+ "sw_d5127": {
+  "span_size": 76,
+  "rank": 76,
+  "pairs": []
+ },
+ "sw_d5971": {
+  "span_size": 5,
+  "rank": 5,
+  "pairs": []
+ },
+ "sw_d6392": {
+  "span_size": 10,
+  "rank": 10,
+  "pairs": []
+ },
+ "sw_d7244": {
+  "span_size": 13,
+  "rank": 13,
+  "pairs": []
+ },
+ "sw_d7641": {
+  "span_size": 12,
+  "rank": 12,
+  "pairs": []
+ },
+ "sw_d7641b1000": {
+  "span_size": 11,
+  "rank": 11,
+  "pairs": []
+ },
+ "sw_d7664": {
+  "span_size": 1,
+  "rank": 1,
+  "pairs": []
+ },
+ "sw_d8102": {
+  "span_size": 1,
+  "rank": 1,
+  "pairs": []
+ },
+ "sw_d840": {
+  "span_size": 12,
+  "rank": 12,
+  "pairs": []
+ },
+ "sw_d884": {
+  "span_size": 394,
+  "rank": 394,
+  "pairs": [
+   {
+    "t": 884,
+    "u": 5295,
+    "c_mod": 51,
+    "b_t": 144,
+    "b_u": 288,
+    "b_ratio": "1/2",
+    "non_b_matching": true
+   }
+  ]
+ },
+ "sw_d8942": {
+  "span_size": 1,
+  "rank": 1,
+  "pairs": []
+ },
+ "sw_d9782": {
+  "span_size": 61,
+  "rank": 61,
+  "pairs": []
+ },
+ "sw_t1": {
+  "span_size": 20,
+  "rank": 20,
+  "pairs": [
+   {
+    "t": 962,
+    "u": 8040,
+    "c_mod": 1,
+    "b_t": 144,
+    "b_u": 144,
+    "b_ratio": "1",
+    "non_b_matching": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+[sibling_control] 15424 x 7143 + rhs, |entry|max = 41472
+  column 199, rank 200, 2s
+  column 399, rank 400, 3s
+  column 599, rank 600, 3s
+  column 799, rank 800, 4s
+  column 999, rank 1000, 5s
+  column 1199, rank 1200, 8s
+  column 1427, rank 1400, 19s
+  column 1627, rank 1600, 27s
+  column 1827, rank 1800, 41s
+  column 2027, rank 2000, 48s
+  column 2227, rank 2200, 60s
+  column 2427, rank 2400, 76s
+  column 2627, rank 2600, 95s
+  column 2827, rank 2800, 116s
+  column 3027, rank 3000, 135s
+  column 3227, rank 3200, 155s
+  column 3427, rank 3400, 174s
+  column 3627, rank 3600, 194s
+  column 3827, rank 3800, 214s
+  column 4027, rank 4000, 235s
+  column 4227, rank 4200, 255s
+  column 4427, rank 4400, 274s
+  column 4627, rank 4600, 294s
+  column 4827, rank 4800, 313s
+  column 5027, rank 5000, 332s
+  column 5227, rank 5200, 351s
+  column 5427, rank 5400, 369s
+  column 5627, rank 5600, 387s
+  column 5827, rank 5800, 405s
+  column 6027, rank 6000, 422s
+  column 6227, rank 6200, 439s
+  column 6427, rank 6400, 455s
+  column 6627, rank 6600, 471s
+  column 6827, rank 6800, 487s
+  column 7027, rank 7000, 503s
+[sibling_control] rank(A) over R = 7115 of 7143 columns   (512s)
+[sibling_control] the augmented column is a pivot at row 7115: |pivot| = 1  (2.41e-05 of the largest entry)
+[sibling_control] VERDICT: INCONSISTENT over R, hence over Q -- b is not in the image of A
+[sibling_control] done (512s)

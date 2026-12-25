@@ -1,0 +1,14 @@
+[A|b]: 12745 x 2517 over F23
+  column 99, rank 100, 6s
+  column 199, rank 200, 29s
+  column 299, rank 300, 69s
+  column 399, rank 400, 124s
+  column 499, rank 500, 205s
+  column 601, rank 600, 294s
+  column 701, rank 700, 368s
+  column 801, rank 800, 463s
+  column 901, rank 900, 544s
+  column 1004, rank 1000, 627s
+  column 1106, rank 1100, 724s
+  column 1206, rank 1200, 824s
+  column 1306, rank 1300, 919s

@@ -1,0 +1,119 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8032, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 4s
+  step 0: pivot col 130, row 5843, residual nnz 48  (4s)
+  step 50: pivot col 1030, row 12408, residual nnz 18  (19s)
+  step 100: pivot col 1220, row 12413, residual nnz 24  (43s)
+  step 150: pivot col 1894, row 12103, residual nnz 8  (79s)
+  step 200: pivot col 255, row 11238, residual nnz 40  (99s)
+  step 250: pivot col 381, row 8324, residual nnz 37  (140s)
+  step 300: pivot col 1151, row 9370, residual nnz 41  (174s)
+  step 350: pivot col 1611, row 12683, residual nnz 17  (235s)
+  step 400: pivot col 2012, row 12685, residual nnz 18  (291s)
+  step 450: pivot col 585, row 12477, residual nnz 41  (342s)
+  step 500: pivot col 1919, row 1242, residual nnz 49  (430s)
+  step 550: pivot col 153, row 7920, residual nnz 40  (528s)
+phase 1: 600 rows selected, residual nnz 55  (632s)
+the target row is NOT in the span of the selection
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8033, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 4s
+  step 0: pivot col 130, row 5409, residual nnz 64  (4s)
+  step 50: pivot col 1057, row 5843, residual nnz 15  (18s)
+  step 100: pivot col 1091, row 12661, residual nnz 15  (45s)
+  step 150: pivot col 362, row 11813, residual nnz 22  (78s)
+  step 200: pivot col 132, row 472, residual nnz 23  (134s)
+  step 250: pivot col 1222, row 12565, residual nnz 11  (186s)
+  step 300: pivot col 1141, row 12404, residual nnz 55  (234s)
+  step 350: pivot col 442, row 9458, residual nnz 46  (308s)
+  step 400: pivot col 2220, row 11113, residual nnz 9  (371s)
+  step 450: pivot col 1027, row 12384, residual nnz 20  (454s)
+  step 500: pivot col 724, row 12115, residual nnz 31  (531s)
+  step 550: pivot col 458, row 12287, residual nnz 15  (627s)
+phase 1: 600 rows selected, residual nnz 37  (715s)
+the target row is NOT in the span of the selection
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8037, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 4s
+  step 0: pivot col 130, row 8038, residual nnz 11  (4s)
+  step 50: pivot col 434, row 9326, residual nnz 32  (17s)
+  step 100: pivot col 580, row 11640, residual nnz 63  (46s)
+  step 150: pivot col 353, row 8324, residual nnz 33  (63s)
+  step 200: pivot col 255, row 9808, residual nnz 45  (90s)
+  step 250: pivot col 1560, row 8399, residual nnz 72  (134s)
+  step 300: pivot col 1219, row 8344, residual nnz 66  (201s)
+  step 350: pivot col 567, row 9346, residual nnz 70  (280s)
+  step 400: pivot col 535, row 12250, residual nnz 74  (384s)
+  step 450: pivot col 279, row 12593, residual nnz 55  (515s)
+  step 500: pivot col 282, row 12314, residual nnz 51  (660s)
+  step 550: pivot col 690, row 2067, residual nnz 69  (803s)
+phase 1: 600 rows selected, residual nnz 54  (972s)
+the target row is NOT in the span of the selection
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8025, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 6s
+  step 0: pivot col 130, row 8017, residual nnz 215  (6s)
+  step 50: pivot col 119, row 9599, residual nnz 160  (42s)
+  step 100: pivot col 869, row 12515, residual nnz 163  (97s)
+  step 150: pivot col 522, row 9019, residual nnz 208  (148s)
+  step 200: pivot col 232, row 11343, residual nnz 238  (189s)
+  step 250: pivot col 1040, row 7045, residual nnz 236  (238s)
+  step 300: pivot col 1234, row 696, residual nnz 259  (336s)
+  step 350: pivot col 1161, row 11203, residual nnz 263  (422s)
+  step 400: pivot col 1374, row 10238, residual nnz 309  (462s)
+  step 450: pivot col 627, row 11849, residual nnz 310  (499s)
+  step 500: pivot col 1163, row 11291, residual nnz 347  (545s)
+  step 550: pivot col 1244, row 9556, residual nnz 342  (589s)
+phase 1: 600 rows selected, residual nnz 382  (635s)
+the target row is NOT in the span of the selection
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 884, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 2s
+  step 0: pivot col 12, row 834, residual nnz 157  (2s)
+  step 50: pivot col 438, row 10262, residual nnz 58  (9s)
+  step 100: pivot col 1104, row 12364, residual nnz 84  (32s)
+  step 150: pivot col 387, row 8903, residual nnz 91  (74s)
+  step 200: pivot col 1738, row 5753, residual nnz 102  (152s)
+  step 250: pivot col 321, row 9329, residual nnz 72  (226s)
+  step 300: pivot col 681, row 12727, residual nnz 65  (314s)
+  step 350: pivot col 1094, row 7920, residual nnz 86  (377s)
+  step 400: pivot col 2103, row 10271, residual nnz 17  (408s)
+phase 1: 403 rows selected, residual nnz 0  (414s)
+columns checked: 2516, failures: 0
+support 404 rows, lambda . b = 0 (mod 101)  (420s)
+wrote shadow_candidate_884.json
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 962, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 3s
+  step 0: pivot col 13, row 911, residual nnz 168  (3s)
+  step 50: pivot col 1285, row 5396, residual nnz 84  (20s)
+  step 100: pivot col 86, row 5246, residual nnz 58  (47s)
+phase 1: 122 rows selected, residual nnz 0  (61s)
+columns checked: 2516, failures: 0
+support 123 rows, lambda . b = 0 (mod 101)  (63s)
+wrote shadow_candidate_962.json
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 5295, b = 86, 122 right-hand-side rows
+candidates 12732 rows (no same-value partner), built in 4s
+  step 0: pivot col 86, row 884, residual nnz 202  (4s)
+phase 1: 28 rows selected, residual nnz 0  (7s)
+columns checked: 2516, failures: 0
+support 29 rows, lambda . b = 0 (mod 101)  (7s)
+wrote shadow_candidate_5295.json
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row 8042, b = 43, 122 right-hand-side rows
+candidates 12724 rows (no same-value partner), built in 2s
+  step 0: pivot col 130, row 8038, residual nnz 13  (2s)
+  step 50: pivot col 1514, row 12500, residual nnz 33  (14s)
+  step 100: pivot col 1213, row 12137, residual nnz 45  (30s)
+  step 150: pivot col 717, row 1411, residual nnz 64  (64s)
+  step 200: pivot col 336, row 11263, residual nnz 84  (93s)
+  step 250: pivot col 1804, row 1210, residual nnz 81  (145s)
+  step 300: pivot col 357, row 7451, residual nnz 65  (215s)
+  step 350: pivot col 268, row 5754, residual nnz 55  (290s)
+  step 400: pivot col 2034, row 12590, residual nnz 109  (338s)
+  step 450: pivot col 464, row 12540, residual nnz 60  (387s)
+  step 500: pivot col 769, row 11341, residual nnz 86  (444s)
+  step 550: pivot col 2150, row 12464, residual nnz 30  (477s)
+phase 1: 600 rows selected, residual nnz 27  (513s)
+the target row is NOT in the span of the selection

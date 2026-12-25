@@ -1,0 +1,39 @@
+candidates: {'supports_0': 6, 'supports_420': 20, 'supports_840': 13, 'supports_1703': 29, 'supports_3009': 12, 'supports_3849': 4, 'supports_4269': 2, 'supports_5127': 77, 'supports_5971': 6, 'supports_6392': 11, 'supports_7244': 14, 'supports_7664': 2, 'supports_8102': 2, 'supports_8942': 2, 'supports_9782': 62, 'supports_10202': 2, 'supports_11462': 3, 'supports_11882': 5, 'rel25': 25, 'rel403': 403, 'union': 625}
+supports_0: 6 rows, rank 5 over F101 (4s)
+   right-hand-side rows inside the span: []
+supports_420: 20 rows, rank 19 over F101 (4s)
+   right-hand-side rows inside the span: []
+supports_840: 13 rows, rank 12 over F101 (4s)
+   right-hand-side rows inside the span: []
+supports_1703: 29 rows, rank 28 over F101 (4s)
+   right-hand-side rows inside the span: []
+supports_3009: 12 rows, rank 11 over F101 (5s)
+   right-hand-side rows inside the span: []
+supports_3849: 4 rows, rank 3 over F101 (5s)
+   right-hand-side rows inside the span: []
+supports_4269: 2 rows, rank 1 over F101 (5s)
+supports_5127: 77 rows, rank 76 over F101 (5s)
+   right-hand-side rows inside the span: []
+supports_5971: 6 rows, rank 5 over F101 (5s)
+   right-hand-side rows inside the span: []
+supports_6392: 11 rows, rank 10 over F101 (6s)
+   right-hand-side rows inside the span: []
+supports_7244: 14 rows, rank 13 over F101 (6s)
+   right-hand-side rows inside the span: []
+supports_7664: 2 rows, rank 1 over F101 (6s)
+supports_8102: 2 rows, rank 1 over F101 (6s)
+supports_8942: 2 rows, rank 1 over F101 (6s)
+supports_9782: 62 rows, rank 61 over F101 (6s)
+   right-hand-side rows inside the span: []
+supports_10202: 2 rows, rank 1 over F101 (7s)
+supports_11462: 3 rows, rank 2 over F101 (7s)
+   right-hand-side rows inside the span: []
+supports_11882: 5 rows, rank 4 over F101 (7s)
+   right-hand-side rows inside the span: []
+rel25: 24 rows, rank 24 over F101 (7s)
+   right-hand-side rows inside the span: []
+rel403: 394 rows, rank 394 over F101 (8s)
+   right-hand-side rows inside the span: []
+union: 615 rows, rank 580 over F101 (12s)
+   right-hand-side rows inside the span: []
+done (16s)

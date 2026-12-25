@@ -1,0 +1,8 @@
+A: 12745 x 2516, 728534 nonzeros, mod 101
+target row: 962 (a right-hand-side row)
+candidates 12744 rows, built in 2s
+  step 0: pivot col 13, row 911, residual nnz 168  2s
+phase 1: 38 rows selected, residual nnz 0  48s
+support 22  relation failures: 0  y . b = 0  48s
+wrote /run/csi/mount-root/nas/eab0d61a99b6696edb3d2aff87b585e8/_hxn_work/worktrees/88303bcf/cards/88303bcf/elimination/sparse_null_f101_t1.json  48s
+EXIT=0

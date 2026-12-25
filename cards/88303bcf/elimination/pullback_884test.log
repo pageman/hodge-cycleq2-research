@@ -1,0 +1,8 @@
+=== the pullback of the b-matching relation of target 884 (the pipeline must refuse it) ===
+lambda: 27 non-zero reduced rows, lambda . b = 0
+  80000 monomials, 3s
+omega: 27 non-zero raw monomials (5s)
+common denominator: 259200
+omega(rhs) = 0
+the pullback annihilates the right-hand side
+exit status: 1

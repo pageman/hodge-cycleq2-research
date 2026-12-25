@@ -1,0 +1,9 @@
+target 1622 (b = -576), free rows 12623
+built (3s)
+  step 0: pivot col 25, row 1623, residual nnz 195 (3s)
+  step 100: pivot col 152, row 2130, residual nnz 1593 (21s)
+  step 200: pivot col 105, row 2649, residual nnz 1816 (82s)
+  step 300: pivot col 274, row 2151, residual nnz 2052 (163s)
+  step 400: pivot col 400, row 12008, residual nnz 2030 (293s)
+  step 500: pivot col 500, row 11190, residual nnz 1974 (451s)
+  step 600: pivot col 602, row 4048, residual nnz 1889 (614s)

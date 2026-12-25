@@ -1,0 +1,19 @@
+{
+ "modulus": 101,
+ "target_row": 8102,
+ "support": [
+  8097,
+  8102
+ ],
+ "selected": [
+  8097
+ ],
+ "y": {
+  "8102": 1,
+  "8097": 1
+ },
+ "y_dot_b": 0,
+ "pool": "all",
+ "steps": 1,
+ "seconds": 0.9
+}

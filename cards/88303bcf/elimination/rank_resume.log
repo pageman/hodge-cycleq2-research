@@ -1,0 +1,27 @@
+[A|b]: 12745 x 2517 over F101
+  column 99, rank 100, 9s
+  column 199, rank 200, 41s
+  column 299, rank 300, 90s
+  column 399, rank 400, 149s
+  column 499, rank 500, 221s
+  column 599, rank 598, 263s
+  column 699, rank 698, 304s
+  column 799, rank 798, 340s
+  column 899, rank 898, 382s
+  column 999, rank 995, 416s
+  column 1099, rank 1093, 463s
+  column 1199, rank 1193, 507s
+  column 1299, rank 1293, 547s
+  column 1399, rank 1391, 585s
+  column 1499, rank 1470, 611s
+  column 1599, rank 1561, 657s
+  column 1699, rank 1661, 706s
+  column 1799, rank 1761, 746s
+  column 1899, rank 1860, 783s
+  column 2099, rank 2004, 849s
+  column 2199, rank 2104, 897s
+  column 2299, rank 2204, 943s
+rank(A) = 2316 of 2516 columns
+the right-hand side is OUTSIDE the image of A: the augmented column is a pivot at row 2316, so rank[A|b] = 2317
+the witness row has 0 non-zero entries; its first few: []
+done (992s)

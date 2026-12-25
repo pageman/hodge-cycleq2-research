@@ -1,0 +1,8 @@
+target 8032, support 621 rows (target + 620 selected)
+mod 1000000007: INCONSISTENT - the relation does not lift here
+mod 1000000009: INCONSISTENT - the relation does not lift here
+mod 999999937: INCONSISTENT - the relation does not lift here
+mod 100003: INCONSISTENT - the relation does not lift here
+mod 10007: INCONSISTENT - the relation does not lift here
+mod 1009: INCONSISTENT - the relation does not lift here
+the relation does not lift over the rationals

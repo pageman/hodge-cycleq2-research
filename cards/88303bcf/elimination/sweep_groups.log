@@ -1,0 +1,6 @@
+target  8032 (b =    43): support   22, failures 0, pairing   0  partners [(8042, 43)]  (2s)
+target  8033 (b =    43): support   31, failures 0, pairing   0  partners [(8032, 43)]  (5s)
+target  8034 (b =    43): support  515, failures 0, pairing   0  partners [(8042, 43)]  (445s)
+target  8037 (b =    43): support  127, failures 0, pairing   0  partners [(8042, 43)]  (34s)
+target  8025 (b =    43): support  322, failures 0, pairing   0  partners [(8032, 43), (5843, 86), (7075, 86), (8034, 43)]  (137s)
+target  1304 (b =    43): the pursuit did not converge  (358s)

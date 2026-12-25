@@ -1,0 +1,17 @@
+[sum] 12745 x 2516 + rhs, |entry|max = 27648
+  column 199, rank 200, 12s
+  column 399, rank 400, 57s
+  column 599, rank 600, 106s
+  column 799, rank 800, 202s
+  column 999, rank 1000, 338s
+  column 1199, rank 1200, 472s
+  column 1399, rank 1400, 603s
+  column 1599, rank 1600, 674s
+  column 1799, rank 1800, 721s
+  column 1999, rank 2000, 767s
+  column 2199, rank 2200, 813s
+  column 2399, rank 2400, 858s
+[sum] rank(A) over R = 2516 of 2516 columns   (883s)
+[sum] the augmented column is a pivot at row 2516: |pivot| = 1  (3.62e-05 of the largest entry)
+[sum] VERDICT: INCONSISTENT over R, hence over Q -- b is not in the image of A
+[sum] done (883s)

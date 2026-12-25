@@ -1,0 +1,9 @@
+{
+ "label": "sum",
+ "nrows": 12745,
+ "ncols": 2516,
+ "rank_R": 2516,
+ "aug_pivot_row": 2516,
+ "consistent": false,
+ "seconds": 883.4
+}

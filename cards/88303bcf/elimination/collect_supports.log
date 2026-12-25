@@ -1,0 +1,33 @@
+targets: [0, 420, 840, 1262, 1703, 2136, 2581, 3009, 3429, 3849, 4269, 4699, 5127, 5550, 5971, 6392, 6821, 7244, 7664, 8102, 8522, 8942, 9362, 9782, 10202, 10622, 11042, 11462, 11882, 12302]
+target 0: phase 1: 5 rows selected, residual nnz 0  5s | wrote sparse_null_f101_d0.json  y . b = 0  5s
+target 420: phase 1: 19 rows selected, residual nnz 0  9s | wrote sparse_null_f101_d420.json  y . b = 0  9s
+target 840: phase 1: 12 rows selected, residual nnz 0  7s | wrote sparse_null_f101_d840.json  y . b = 0  7s
+target 1262: phase 1: 400 rows selected, residual nnz 109  417s
+target 1703: phase 1: 28 rows selected, residual nnz 0  9s | wrote sparse_null_f101_d1703.json  y . b = 0  10s
+target 2136: phase 1: 400 rows selected, residual nnz 85  458s
+target 2581: phase 1: 400 rows selected, residual nnz 116  265s
+target 3009: phase 1: 11 rows selected, residual nnz 0  4s | wrote sparse_null_f101_d3009.json  y . b = 0  4s
+target 3429: phase 1: 400 rows selected, residual nnz 93  280s
+target 3849: phase 1: 3 rows selected, residual nnz 0  2s | wrote sparse_null_f101_d3849.json  y . b = 0  2s
+target 4269: phase 1: 1 rows selected, residual nnz 0  2s | wrote sparse_null_f101_d4269.json  y . b = 0  2s
+target 4699: phase 1: 400 rows selected, residual nnz 331  193s
+target 5127: phase 1: 76 rows selected, residual nnz 0  8s | wrote sparse_null_f101_d5127.json  y . b = 0  8s
+target 5550: phase 1: 400 rows selected, residual nnz 26  99s
+target 5971: phase 1: 5 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d5971.json  y . b = 0  1s
+target 6392: phase 1: 10 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d6392.json  y . b = 0  1s
+target 6821: phase 1: 400 rows selected, residual nnz 73  142s
+target 7244: phase 1: 13 rows selected, residual nnz 0  2s | wrote sparse_null_f101_d7244.json  y . b = 0  2s
+target 7664: phase 1: 1 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d7664.json  y . b = 0  1s
+target 8102: phase 1: 1 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d8102.json  y . b = 0  1s
+target 8522: phase 1: 400 rows selected, residual nnz 172  127s
+target 8942: phase 1: 1 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d8942.json  y . b = 0  1s
+target 9362: phase 1: 400 rows selected, residual nnz 171  124s
+target 9782: phase 1: 61 rows selected, residual nnz 0  7s | wrote sparse_null_f101_d9782.json  y . b = 0  7s
+target 10202: phase 1: 1 rows selected, residual nnz 0  1s | wrote sparse_null_f101_d10202.json  y . b = 0  1s
+target 10622: phase 1: 400 rows selected, residual nnz 22  167s
+target 11042: phase 1: 400 rows selected, residual nnz 19  488s
+target 11462: phase 1: 2 rows selected, residual nnz 0  4s | wrote sparse_null_f101_d11462.json  y . b = 0  4s
+target 11882: phase 1: 4 rows selected, residual nnz 0  4s | wrote sparse_null_f101_d11882.json  y . b = 0  4s
+target 12302: phase 1: 400 rows selected, residual nnz 26  336s
+supports: 18, distinct rows: 268
+wrote supports.json

@@ -67,10 +67,13 @@ otin operatorname{im}(A)) | witness row |
 | (19)   | 2316 | 2317 | yes | 2316 |
 | (23)   | 2316 | 2317 | yes | 2316 |
 | (101)  | 2316 | 2317 | yes | 2316 |
+| (1000003) | 2316 | 2317 | yes | 2316 |
 
 The rank progression is identical column by column over all six primes (rank
 2104 at column 2199 in each), so the drop from 2516 to 2316 is structural, not
-a prime artefact.  The inference "the rank over (mathbb Q) dominates the
+a prime artefact.  A seventh prime, the large and random one 1000003, agrees
+(`elimination/rank_f1000003.json`, 973 s): rank(A) = 2316, rank[A|b] = 2317,
+the augmented column a pivot at row 2316.  The inference "the rank over (mathbb Q) dominates the
 rank over (mathbb F_p), and (A) has 2516 columns, so
 (operatorname{rank}_{mathbb Q}(A) = 2516)" does **not** follow from a rank
 of 2316 over (mathbb F_{101}): the conclusion needs the rank over (mathbb Q),
@@ -371,6 +374,7 @@ acceptance test forbids, so the redesign has to stay inside the kernel.
     elimination/farkas_lp.py, farkas_lp2.py   the L1 Farkas program (does not converge)
     elimination/relation_reduced*.json   the six lifted relations, exactly
     elimination/rank_f19.json, rank_f23.json     the ranks at two more primes
+    elimination/rank_f1000003.json, .log         the rank at a large random prime
     elimination/slot_system.py           the slot conditions of a certificate (raw form)
     elimination/slot_findings.json       the run of slot_system.py --findings
     elimination/exact_rhs_space.py       the relation space of the right-hand-side rows

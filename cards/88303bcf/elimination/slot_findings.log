@@ -1,0 +1,30 @@
+== the slot conditions of the sum instance ==
+-- the sibling certificates, recomputed from the model --
+J0: S = [0, 0, 0, 0, 3, 0], 131 certificate rows
+  slots computed: 136 chart, 31 f2
+  chart slots with a non-zero total: 0
+  f2 slots with a non-zero total: 0
+  stored chart slots: 136
+  slots that agree with the stored certificate: 136 of 136
+  f2 slots that agree with the stored certificate: 31 of 31
+J9: S = [3, 0, 0, 0, 0, 0], 151 certificate rows
+  slots computed: 143 chart, 41 f2
+  chart slots with a non-zero total: 0
+  f2 slots with a non-zero total: 0
+  stored chart slots: 143
+  slots that agree with the stored certificate: 143 of 143
+  f2 slots that agree with the stored certificate: 41 of 41
+-- the slot matrix of the sum on the sibling supports --
+  J0: support 131, slots 1079, rank 131, kernel dimension 0
+  J1: support 97, slots 819, rank 97, kernel dimension 0
+  J2: support 152, slots 1165, rank 152, kernel dimension 0
+  J3: support 154, slots 1395, rank 154, kernel dimension 0
+  J4: support 130, slots 1107, rank 130, kernel dimension 0
+  J5: support 157, slots 1435, rank 157, kernel dimension 0
+  J6: support 190, slots 1508, rank 190, kernel dimension 0
+  J7: support 174, slots 1447, rank 174, kernel dimension 0
+  J8: support 156, slots 1419, rank 156, kernel dimension 0
+  J9: support 151, slots 1287, rank 151, kernel dimension 0
+  union of the ten supports: support 912, slots 2596, rank 912, kernel dimension 0
+done (20s)
+wrote slot_findings.json

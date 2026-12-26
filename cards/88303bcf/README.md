@@ -67,10 +67,13 @@ otin operatorname{im}(A)) | witness row |
 | (19)   | 2316 | 2317 | yes | 2316 |
 | (23)   | 2316 | 2317 | yes | 2316 |
 | (101)  | 2316 | 2317 | yes | 2316 |
+| (1000003) | 2316 | 2317 | yes | 2316 |
 
 The rank progression is identical column by column over all six primes (rank
 2104 at column 2199 in each), so the drop from 2516 to 2316 is structural, not
-a prime artefact.  The inference "the rank over (mathbb Q) dominates the
+a prime artefact.  A seventh prime, the large and random one 1000003, agrees
+(`elimination/rank_f1000003.json`, 973 s): rank(A) = 2316, rank[A|b] = 2317,
+the augmented column a pivot at row 2316.  The inference "the rank over (mathbb Q) dominates the
 rank over (mathbb F_p), and (A) has 2516 columns, so
 (operatorname{rank}_{mathbb Q}(A) = 2516)" does **not** follow from a rank
 of 2316 over (mathbb F_{101}): the conclusion needs the rank over (mathbb Q),
@@ -217,6 +220,17 @@ packaging pipeline of this card is therefore ready the moment a certificate
 of a workable size exists.
 
 ### 5. This attempt: an exact lift, the relations that survive it, and a bug it exposed
+
+> **Correction (section 7 of this file):** the sentence below that reads "A
+> certificate therefore has to combine right-hand-side rows from DIFFERENT
+> classes" is WRONG, and the figure it rests on ("the 122 right-hand-side rows
+> reduced modulo the span of the free rows leave rank 119") was measured against
+> a POOL of 641 free rows, not against the span of the 12 623 free rows.  Over
+> the full free-row span every right-hand-side row lies in the span and each one
+> alone is the right-hand side of a relation with a non-zero pairing
+> (`elimination/quotient_space_f101.json`), and the seven primes give
+> `rank_Q[A|b] >= 2317 > 2316 >= rank_Q[A]`, so a certificate over the
+> rationals EXISTS.  Section 7 gives the correction and the evidence.
 
 **The lift now exists, and it is decisive.** `elimination/lift_relation.py` takes a
 relation found over a prime and decides, exactly, whether it lifts over (Q):
@@ -371,27 +385,142 @@ acceptance test forbids, so the redesign has to stay inside the kernel.
     elimination/farkas_lp.py, farkas_lp2.py   the L1 Farkas program (does not converge)
     elimination/relation_reduced*.json   the six lifted relations, exactly
     elimination/rank_f19.json, rank_f23.json     the ranks at two more primes
+    elimination/rank_f1000003.json, .log         the rank at a large random prime
+    elimination/slot_system.py           the slot conditions of a certificate (raw form)
+    elimination/slot_findings.json       the run of slot_system.py --findings
+    elimination/exact_rhs_space.py       the relation space of the right-hand-side rows
     independent/independent_check.py, independent/independent_check.log
-                                        the independent check of this section
+                                        the independent check of section 5
+    independent/lean_check.py, independent/lean_check.log
+                                        the independent check of section 7 (a
+                                        separate implementation, on the model's
+                                        own algebra)
+    independent/VERDICT2.md             its verdict, and the disclosure that the
+                                        two spawned Verifier subagents produced
+                                        no work and were stopped
     lean/gen_sum.py                      the Lean generator (sum instance)
     lean/package_modular.py, lean/build_mod.sh   the modular build driver
 
+## 7. This attempt: the certificate conditions in raw form, and what they say
+
+**The certificate conditions have a second, raw formulation, and it is the one the
+Lean proof uses.**  The template does not check the 2516 chart columns one by one:
+it collects the contributions of the certificate rows into *slots* (the
+monomials of the normal-form space) and checks that each slot balances.  For a
+certificate `omega` with weights `w_r` on raw degree-22 monomials `r`:
+
+    chart slot (j, m):  sum_r w_r * contrib(hExp, r, j+1)          at m
+                      - sum_r w_r * contrib(h2Exp j, r, 0)          at m
+                      + sum_r w_r * contrib0(cExp j, r)             at m  = 0
+    f2 slot (m):       sum_r w_r * contrib0(f2Exp, r)                at m  = 0
+
+with `hExp = (normal F)^2 S`, `h2Exp j = normal F S pderiv (j+1) F`, `cExp j`
+the bracket coefficient of the chart divergence and `f2Exp = F^2`; the second
+summand carries a MINUS sign because the chart divergence subtracts it.  The
+closing value `omega(S_0^2 Delta)` must not vanish.
+`elimination/slot_system.py` computes exactly these conditions from the model.
+
+**The machinery is validated against the VERIFIED sibling certificates.**  The
+slots of the certificates of card 3f8b747a, recomputed from the model, agree
+with the stored ones term by term:
+
+| certificate | chart slots | f2 slots | agreement |
+|---|---|---|---|
+| `shadow_J0.json` (S = X4^3) | 136 | 31 | 136 of 136, 31 of 31 |
+| `shadow_J9.json` (S = X0^3) | 143 | 41 | 143 of 143, 41 of 41 |
+
+Two details are load-bearing and were both got wrong in the first attempt at
+this script: the second summand of the chart divergence is SUBTRACTED, and the
+terms of one family are merged while the families are kept apart.  This is an
+independent re-derivation, from the Lean template and the platform model, of the
+conditions that the machine-checked proof of card 3f8b747a verifies - and it is
+the instrument the search for the sum's certificate needs.
+
+**No certificate of the sum instance lives on the supports of the ten sibling
+certificates.**  The slot matrix of the sum instance over each of the ten
+sibling supports, and over their union, has FULL COLUMN RANK over F_{1000003}:
+
+| support | rows | slots | rank | kernel |
+|---|---|---|---|---|
+| J0 | 131 | 1079 | 131 | 0 |
+| J1 | 97 | 819 | 97 | 0 |
+| J2 | 152 | 1165 | 152 | 0 |
+| J3 | 154 | 1395 | 154 | 0 |
+| J4 | 130 | 1107 | 130 | 0 |
+| J5 | 157 | 1435 | 157 | 0 |
+| J6 | 190 | 1508 | 190 | 0 |
+| J7 | 174 | 1447 | 174 | 0 |
+| J8 | 156 | 1419 | 156 | 0 |
+| J9 | 151 | 1287 | 151 | 0 |
+| union | 912 | 2596 | 912 | 0 |
+
+This is the slot-level form of the result of section 3 (the ten violation vectors
+are linearly independent), now with a rank instead of a count, and it says more:
+the certificate of the sum instance is not a linear combination of the ten
+sibling certificates AND is not supported on any of their supports.  It has to
+use rows outside those supports (it may still use some of their rows, but not
+those alone).
+
+**A correction to section 5: the "rank 119" was measured against a pool of 641
+free rows, not against the free-row span.**  Section 5 concluded that the
+right-hand-side rows reduced modulo the span of the free rows leave rank 119,
+and hence that "a certificate has to combine right-hand-side rows from DIFFERENT
+classes".  The script behind that figure (`elimination/exact_rhs_space.py`)
+reduces the 122 right-hand-side rows modulo the span of a POOL of free rows -
+the 394 free rows of the d884 relation, the pool of `supports.json` and the rows
+of the modular `sparse_null` candidates, 641 rows in all - not modulo the span of
+the 12 623 free rows.  Modulo that pool the rank is 119 and the three relations
+are the proportional ones; the conclusion about the value classes does not carry
+over.  The repository already contains the computation that shows it does not
+carry over: `elimination/quotient_space.py`, run over `F_101` on the FULL
+free-row span, reports
+
+    rank_free   = 2316      (the free rows span a 2316-dimensional space)
+    quotient_dim = 200      (the quotient by that space)
+    rhs_rank    = 0         (ALL 122 right-hand-side rows lie in that space)
+    relation_dim = 122      (the relation space among them is 122-dimensional)
+    122 relations with a NON-ZERO pairing, one for each right-hand-side row
+    (`elimination/quotient_space_f101.json`, `elimination/quotient_101.log`)
+
+so over that prime a SINGLE right-hand-side row is the right-hand side of a
+relation with a non-zero pairing, and the relation space of the right-hand-side
+rows has dimension 122, not 3: the dimension depends on the span it is taken
+against, and the figure 119 of section 5 is a statement about a 641-row pool.
+The six primes settle the rational question, and they settle it the other way:
+`rank_p[A|b] = 2317 > 2316 = rank_p[A]` at six primes gives
+`rank_Q[A|b] >= 2317 > 2316 >= rank_Q[A]`, so `b` is NOT in the image of `A`
+over the rationals and a certificate EXISTS.  Its right-hand side may be a single
+right-hand-side row; the obstruction is the LENGTH of the free-row expansion of
+that row, not the value class it belongs to.
+
+**What this leaves, and what it costs.**  The certificate of the sum instance
+must be supported on the free-row expansion of a right-hand-side row, and the
+free-row pursuit reaches no such expansion in fewer than 800 steps (section 5).
+The Lean packaging emits 16 activity lemmas per certificate row: 800 rows would
+be 12 800 lemmas, a file of several megabytes and a build of several hours,
+which is beyond what the modular build of this machine can carry.  So the
+redesign of section 6 - a packaging whose size does not grow with the
+certificate - is the binding prerequisite for this card, not the search.
+
 ## What the next attempt should do
 
-1. **Compute the certificate over the rationals, not over a prime.**  The exact
-   lift (`elimination/lift_relation.py`) now decides any modular candidate, and
-   it says that the generic relations found over F_101 do not lift: the certificate
-   has to come from an exact elimination of the reduced system, where the
-   fraction-free solve on a support of a few hundred rows is the affordable step
-   and a support of a thousand rows or more is not.  The instrument to try next is
-   a free-row pursuit whose candidates are short enough to lift (the six that lift
-   have supports 16-143; the two that do not have 139 and 620 coefficients, and
-   the free-row pursuit needs at least 800 steps).
-2. **Then package it.**  With a certificate of a few hundred rows the existing
-   generator suffices (it was validated end to end on a synthetic certificate);
-   with more, the per-row activity structure has to be replaced by something
-   whose size does not grow with the certificate.
+1. **Redesign the Lean packaging first, then search.**  The certificate's rows
+   are raw degree-22 monomials and the generator's cost is linear in them (16
+   `rfl` activity lemmas per row).  A packaging that states the slot balances
+   per slot, instead of the per-row contribution lists, would have a size
+   proportional to the number of slots and not to the number of rows; the
+   arithmetic must stay inside the kernel (`native_decide` would add
+   `Lean.ofReduceBool` to the axiom receipt).
+2. **Search in the slot system, on a support the monomial instances do not
+   use.**  The instrument is `elimination/slot_system.py`: the conditions are
+   explicit, the families are the ten-term ones, and the rank of the slot
+   matrix on a candidate support is a cheap test (`--findings`).  The ten
+   sibling supports and their union are ruled out (section 7).
 3. **Keep the pullback's index translation and sign convention.**  The reduced
    rows are indexed by integers and the pullback is indexed by exponent vectors;
    the translation and the sign of the selected rows are both load-bearing, and a
    certificate written with the wrong sign would annihilate nothing.
+4. **Keep the slot conventions.**  The second summand of the chart divergence is
+   subtracted, the terms of one family are merged and the families are kept
+   apart; both are checked against the verified sibling certificates by
+   `slot_system.py --validate`.

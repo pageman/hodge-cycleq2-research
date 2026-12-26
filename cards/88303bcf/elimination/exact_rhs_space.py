@@ -58,6 +58,9 @@ def main():
     for r, c, v in d["entries"]:
         byrow.setdefault(r, []).append((c, int(v)))
     rhs_rows = sorted(rhs)
+    rowindex = {}
+    for i, s in enumerate(d["rows"]):
+        rowindex[tuple(int(x) for x in s.split())] = i
 
     rel = json.loads((HERE / "exact_relation_d884.json").read_text())
     sup = rel["support"]
@@ -73,8 +76,27 @@ def main():
         tgt = int(j.get("target_row", -1))
         everything |= {int(r) for r in j.get("support", [])
                        if int(r) != tgt and int(r) not in rhs}
+    # the reduced rows of the ten verified sibling certificates (card
+    # 3f8b747a): the raw monomials of their supports with X_0 <= 11 ARE
+    # reduced rows of this system, and they are free rows (their right-hand
+    # side vanishes), so they enlarge the pool.
+    chart_rows = set()
+    sib = HERE.parent.parent / "3f8b747a" / "certificates"
+    for J in range(10):
+        p2 = sib / ("shadow_J%d.json" % J)
+        if not p2.exists():
+            continue
+        sh = json.loads(p2.read_text())
+        for e in sh["cert_rows"]:
+            x = tuple(int(v) for v in e["exp"])
+            if x[0] <= 11 and x in rowindex:
+                r2 = rowindex[x]
+                if r2 not in rhs:
+                    chart_rows.add(r2)
     F = {"d884": d884, "supports": sorted(supports),
-         "all": sorted(everything)}[which]
+         "all": sorted(everything),
+         "chart": sorted(everything | chart_rows),
+         "chartonly": sorted(chart_rows)}[which]
     log("the span %r has %d free rows" % (which, len(F)))
 
     # --- exact echelon of the span over Q ---

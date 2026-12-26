@@ -1,0 +1,46 @@
+== independent check of card 88303bcf, attempt 2 ==
+path: the model's own polynomial algebra and a re-implementation of
+       contrib/contrib0; the prover's elimination/slot_system.py is
+       NOT imported.
+
+-- A. the sibling certificates, slot conditions --
+   J0: 136 chart slots (stored 136), 31 f2 slots (stored 31);
+        totals zero: True / True; terms agree: 136 / 136 and 31 / 31
+   J9: 143 chart slots (stored 143), 41 f2 slots (stored 41);
+        totals zero: True / True; terms agree: 143 / 143 and 41 / 41
+   J5: 155 chart slots (stored 155), 36 f2 slots (stored 36);
+        totals zero: True / True; terms agree: 155 / 155 and 36 / 36
+
+-- A2. the sibling certificates against the model's own columns --
+   J0: 2516 chart columns, 0 violated (max |value| 0); the
+        pairing on the reduced right-hand side is -12/110591
+   J9: 2516 chart columns, 0 violated (max |value| 0); the
+        pairing on the reduced right-hand side is -3
+
+-- B. the slot matrix of the sum on the sibling supports (prime 10007) --
+   J0     support  131, slots  1079, rank  131, kernel 0
+   J1     support   97, slots   819, rank   97, kernel 0
+   J2     support  152, slots  1165, rank  152, kernel 0
+   J3     support  154, slots  1395, rank  154, kernel 0
+   J4     support  130, slots  1107, rank  130, kernel 0
+   J5     support  157, slots  1435, rank  157, kernel 0
+   J6     support  190, slots  1508, rank  190, kernel 0
+   J7     support  174, slots  1447, rank  174, kernel 0
+   J8     support  156, slots  1419, rank  156, kernel 0
+   J9     support  151, slots  1287, rank  151, kernel 0
+   union  support  912, slots  2596, rank  912, kernel 0
+
+-- C. the ranks of the card --
+   prime 7        rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 13       rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 17       rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 19       rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 23       rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 101      rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   prime 1000003  rank(A) = 2316, rank[A|b] = 2317, b outside: True
+   the pool exact_rhs_space.py reduces against: 394 d884 rows, 268
+   supports.json rows, 641 in all (122 right-hand-side rows in the system)
+   quotient_space_f101.json: rank_free = 2316, rhs_rank = 0, relation_dim = 122
+
+VERDICT: PASS
+(9s)

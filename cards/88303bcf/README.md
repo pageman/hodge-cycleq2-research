@@ -221,6 +221,17 @@ of a workable size exists.
 
 ### 5. This attempt: an exact lift, the relations that survive it, and a bug it exposed
 
+> **Correction (section 7 of this file):** the sentence below that reads "A
+> certificate therefore has to combine right-hand-side rows from DIFFERENT
+> classes" is WRONG, and the figure it rests on ("the 122 right-hand-side rows
+> reduced modulo the span of the free rows leave rank 119") was measured against
+> a POOL of 641 free rows, not against the span of the 12 623 free rows.  Over
+> the full free-row span every right-hand-side row lies in the span and each one
+> alone is the right-hand side of a relation with a non-zero pairing
+> (`elimination/quotient_space_f101.json`), and the seven primes give
+> `rank_Q[A|b] >= 2317 > 2316 >= rank_Q[A]`, so a certificate over the
+> rationals EXISTS.  Section 7 gives the correction and the evidence.
+
 **The lift now exists, and it is decisive.** `elimination/lift_relation.py` takes a
 relation found over a prime and decides, exactly, whether it lifts over (Q):
 
@@ -379,7 +390,14 @@ acceptance test forbids, so the redesign has to stay inside the kernel.
     elimination/slot_findings.json       the run of slot_system.py --findings
     elimination/exact_rhs_space.py       the relation space of the right-hand-side rows
     independent/independent_check.py, independent/independent_check.log
-                                        the independent check of this section
+                                        the independent check of section 5
+    independent/lean_check.py, independent/lean_check.log
+                                        the independent check of section 7 (a
+                                        separate implementation, on the model's
+                                        own algebra)
+    independent/VERDICT2.md             its verdict, and the disclosure that the
+                                        two spawned Verifier subagents produced
+                                        no work and were stopped
     lean/gen_sum.py                      the Lean generator (sum instance)
     lean/package_modular.py, lean/build_mod.sh   the modular build driver
 

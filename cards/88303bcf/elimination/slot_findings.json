@@ -1,0 +1,91 @@
+{
+ "prime": 1000003,
+ "validate_J0": {
+  "chart_slots": 136,
+  "f2_slots": 31,
+  "chart_totals_zero": true,
+  "f2_totals_zero": true,
+  "chart_agree": 136,
+  "f2_agree": 31,
+  "chart_differences": 0,
+  "f2_differences": 0
+ },
+ "validate_J9": {
+  "chart_slots": 143,
+  "f2_slots": 41,
+  "chart_totals_zero": true,
+  "f2_totals_zero": true,
+  "chart_agree": 143,
+  "f2_agree": 41,
+  "chart_differences": 0,
+  "f2_differences": 0
+ },
+ "slot_matrix": {
+  "J0": {
+   "support": 131,
+   "slots": 1079,
+   "rank": 131,
+   "kernel": 0
+  },
+  "J1": {
+   "support": 97,
+   "slots": 819,
+   "rank": 97,
+   "kernel": 0
+  },
+  "J2": {
+   "support": 152,
+   "slots": 1165,
+   "rank": 152,
+   "kernel": 0
+  },
+  "J3": {
+   "support": 154,
+   "slots": 1395,
+   "rank": 154,
+   "kernel": 0
+  },
+  "J4": {
+   "support": 130,
+   "slots": 1107,
+   "rank": 130,
+   "kernel": 0
+  },
+  "J5": {
+   "support": 157,
+   "slots": 1435,
+   "rank": 157,
+   "kernel": 0
+  },
+  "J6": {
+   "support": 190,
+   "slots": 1508,
+   "rank": 190,
+   "kernel": 0
+  },
+  "J7": {
+   "support": 174,
+   "slots": 1447,
+   "rank": 174,
+   "kernel": 0
+  },
+  "J8": {
+   "support": 156,
+   "slots": 1419,
+   "rank": 156,
+   "kernel": 0
+  },
+  "J9": {
+   "support": 151,
+   "slots": 1287,
+   "rank": 151,
+   "kernel": 0
+  },
+  "union": {
+   "support": 912,
+   "slots": 2596,
+   "rank": 912,
+   "kernel": 0
+  }
+ }
+}

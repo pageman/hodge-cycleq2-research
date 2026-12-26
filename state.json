@@ -2,13 +2,13 @@
   "loop": {
     "objective": "settle every open CycleQ2 theorem obligation, with independent verification; start from the certificates already computed",
     "backlog_repo": "pageman/hodge-cycleq2-research",
-    "last_scan": "2026-12-24T03:17:42Z",
+    "last_scan": "2026-12-26T03:17:21Z",
     "next_task": {
       "card_id": "88303bcf-a6f3-5a2c-89d3-6452c799b347",
       "issue": 1,
       "action": "prove",
       "name": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible",
-      "selected": "2026-12-24T03:17:47Z"
+      "selected": "2026-12-26T03:17:21Z"
     },
     "runs": [
       {
@@ -64,6 +64,12 @@
         "status": "failed",
         "note": "DISCOVERY: the certificate of the sum instance is a rational functional on the reduced rows with lambda.A = 0 and lambda.b != 0, and the pullback to the raw degree-22 monomials makes the F^2 descent condition automatic. The pullback stage had a real bug (it looked the weights up by exponent vector while the certificate is indexed by the row of the reduced system, and the sign of the selected rows was wrong): both are fixed, and the pipeline is now tested end to end - it correctly REFUSES a right-hand-side matching relation. A new exact-lift tool (elimination/lift_relation.py) decides any modular relation: it reproduces the known d884 relation (denominator 259200, 0 failures over all 2516 columns) and it proves that the two generic F_101 relations (620 and 139 coefficients) do NOT lift - they are artefacts of the prime, so the F_101 route cannot produce this certificate. Six further relations lift and ALL of them pair to zero: the right-hand-side rows fall into classes that are equivalent up to a short correction whose coefficient is always the ratio of the two right-hand-side values, so a certificate must combine rows from DIFFERENT classes, whose free-row expansion is long (the free-row pursuit needs 800+ steps). The certificate of the sum instance is therefore intrinsically much larger than the ten monomial certificates, and the per-row Lean packaging (16 activity lemmas per certificate row) has to be replaced before it can be built. The L1 Farkas program does not terminate on this matrix and the free-row pursuit diverges over a generic prime: both routes are closed and recorded. The theorem itself is confirmed: rank(A) = 2316 of 2516 and rank[A|b] = 2317 over F_7, F_13, F_17, F_19, F_23 and F_101, so the right-hand side is outside the image and the card's earlier float-based rank 2516 is withdrawn. The Lean generator is validated; no certificate is packaged, so this attempt fails and attempt 2 should start from the exact-lift tool and the class structure.",
         "at": "2026-12-25T12:15:25Z"
+      },
+      {
+        "card_id": "88303bcf-a6f3-5a2c-89d3-6452c799b347",
+        "status": "in_progress",
+        "note": "attempt 2 selected on 2026-12-26T03:17:21Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible (action prove, readiness needs_rederivation)",
+        "at": "2026-12-26T03:17:21Z"
       }
     ],
     "priority_policy": "readiness first (a computed certificate before an instance that needs re-derivation, before an untouched card), then the polarity class (a negation to be proved before an existence claim to be disproved), then the issue number",
@@ -73,10 +79,10 @@
     "88303bcf-a6f3-5a2c-89d3-6452c799b347": {
       "issue": 1,
       "action": "prove",
-      "status": "failed",
-      "attempts": 1,
-      "last_update": "2026-12-25T12:15:25Z",
-      "note": "DISCOVERY: the certificate of the sum instance is a rational functional on the reduced rows with lambda.A = 0 and lambda.b != 0, and the pullback to the raw degree-22 monomials makes the F^2 descent condition automatic. The pullback stage had a real bug (it looked the weights up by exponent vector while the certificate is indexed by the row of the reduced system, and the sign of the selected rows was wrong): both are fixed, and the pipeline is now tested end to end - it correctly REFUSES a right-hand-side matching relation. A new exact-lift tool (elimination/lift_relation.py) decides any modular relation: it reproduces the known d884 relation (denominator 259200, 0 failures over all 2516 columns) and it proves that the two generic F_101 relations (620 and 139 coefficients) do NOT lift - they are artefacts of the prime, so the F_101 route cannot produce this certificate. Six further relations lift and ALL of them pair to zero: the right-hand-side rows fall into classes that are equivalent up to a short correction whose coefficient is always the ratio of the two right-hand-side values, so a certificate must combine rows from DIFFERENT classes, whose free-row expansion is long (the free-row pursuit needs 800+ steps). The certificate of the sum instance is therefore intrinsically much larger than the ten monomial certificates, and the per-row Lean packaging (16 activity lemmas per certificate row) has to be replaced before it can be built. The L1 Farkas program does not terminate on this matrix and the free-row pursuit diverges over a generic prime: both routes are closed and recorded. The theorem itself is confirmed: rank(A) = 2316 of 2516 and rank[A|b] = 2317 over F_7, F_13, F_17, F_19, F_23 and F_101, so the right-hand side is outside the image and the card's earlier float-based rank 2516 is withdrawn. The Lean generator is validated; no certificate is packaged, so this attempt fails and attempt 2 should start from the exact-lift tool and the class structure.",
+      "status": "in_progress",
+      "attempts": 2,
+      "last_update": "2026-12-26T03:17:21Z",
+      "note": "DISCOVERY: the certificate of the sum instance is a rational functional on the reduced rows with lambda.A = 0 and lambda.b != 0, and the pullback to the raw degree-22 monomials makes the F^2 descent condition automatic. The pullback stage had a real bug (it looked the weights up by exponent vector while the certificate is indexed by the row of the reduced system, and the sign of the selected rows was wrong): both are fixed, and the pipeline is now tested end to end - it correctly REFUSES a right-hand-side matching relation. A new exact-lift tool (elimination/lift_relation.py) decides any modular relation: it reproduces the known d884 relation (denominator 259200, 0 failures over all 2516 columns) and it proves that the two generic F_101 relations (620 and 139 coefficients) do NOT lift - they are artefacts of the prime, so the F_101 route cannot produce this certificate. Six further relations lift and ALL of them pair to zero: the right-hand-side rows fall into classes that are equivalent up to a short correction whose coefficient is always the ratio of the two right-hand-side values, so a certificate must combine rows from DIFFERENT classes, whose free-row expansion is long (the free-row pursuit needs 800+ steps). The certificate of the sum instance is therefore intrinsically much larger than the ten monomial certificates, and the per-row Lean packaging (16 activity lemmas per certificate row) has to be replaced before it can be built. The L1 Farkas program does not terminate on this matrix and the free-row pursuit diverges over a generic prime: both routes are closed and recorded. The theorem itself is confirmed: rank(A) = 2316 of 2516 and rank[A|b] = 2317 over F_7, F_13, F_17, F_19, F_23 and F_101, so the right-hand side is outside the image and the card's earlier float-based rank 2516 is withdrawn. The Lean generator is validated; no certificate is packaged, so this attempt fails and attempt 2 should start from the exact-lift tool and the class structure. | attempt 2 selected on 2026-12-26T03:17:21Z by the orchestrator: HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_sum_impossible (action prove, readiness needs_rederivation)",
       "readiness": "needs_rederivation"
     },
     "cbdcdbc9-3698-53f6-b431-49d4c4342407": {
